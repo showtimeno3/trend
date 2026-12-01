@@ -1,0 +1,320 @@
+{
+ "date": "2026-12-01",
+ "github": {
+  "repos": [
+   {
+    "rank": 1,
+    "name": "backnotprop/plannotator",
+    "desc": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+    "lang": "TypeScript",
+    "stars": 15978,
+    "stars_week": 1258,
+    "desc_ko": "상황을 지속적으로 파악하고 agent를 완벽히 관리할 수 있는 워크스페이스 - 구상, 결정, 계획, 주석 달기, 코드 리뷰, 팀 공유 및 클릭 한 번으로 모든 피드백을 agent에 전송까지 가능합니다."
+   },
+   {
+    "rank": 2,
+    "name": "google-labs-code/stitch-skills",
+    "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+    "lang": "TypeScript",
+    "stars": 15067,
+    "stars_week": 2555,
+    "desc_ko": "Stitch MCP 서버와 연동되도록 설계된 Agent Skills 라이브러리. 각 스킬은 Antigravity, Gemini CLI, Claude Code, Cursor와 같은 코딩 에이전트와의 호환성을 위해 Agent Skills 오픈 표준을 따릅니다."
+   },
+   {
+    "rank": 3,
+    "name": "GoogleChrome/modern-web-guidance-src",
+    "desc": "Keep your coding agent up to date with the latest web best practices",
+    "lang": "TypeScript",
+    "stars": 12148,
+    "stars_week": 1547,
+    "desc_ko": "코딩 에이전트를 최신 웹 모범 사례로 최신 상태로 유지하세요"
+   },
+   {
+    "rank": 4,
+    "name": "n8n-io/nod",
+    "desc": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+    "lang": "TypeScript",
+    "stars": 5808,
+    "stars_week": 2264,
+    "desc_ko": "자체 컴퓨터를 갖춘 오픈소스 개인용 에이전트. 실제 웹사이트에서 청구서를 추적하고, 통화를 준비하며, 무료 체험을 취소하고, 실행하기 전에 확인을 요청합니다. 선택한 모델로 사용자의 기기에서 실행됩니다. n8n 제작."
+   },
+   {
+    "rank": 5,
+    "name": "alibaba/open-code-review",
+    "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+    "lang": "Go",
+    "stars": 57624,
+    "stars_week": 1889,
+    "desc_ko": "Alibaba 규모에서 검증된 안전하고 빠르고 효율적인 도구. 하이브리드 아키텍처 코드 리뷰 도구: 결정론적 파이프라인 + LLM Agent, 정확한 줄 단위 주석, 내장 다국어 규칙 세트 (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic 호환."
+   },
+   {
+    "rank": 6,
+    "name": "mvanhorn/last30days-skill",
+    "desc": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+    "lang": "Python",
+    "stars": 78592,
+    "stars_week": 4887,
+    "desc_ko": "Reddit, X, YouTube, HN, Polymarket 및 웹에서 모든 주제를 조사한 후 사실에 기반한 요약을 종합하는 AI 에이전트 스킬"
+   },
+   {
+    "rank": 7,
+    "name": "ChromeDevTools/chrome-devtools-mcp",
+    "desc": "Chrome DevTools for coding agents",
+    "lang": "TypeScript",
+    "stars": 60047,
+    "stars_week": 1006,
+    "desc_ko": "코딩 에이전트를 위한 Chrome DevTools"
+   },
+   {
+    "rank": 8,
+    "name": "tradermonty/claude-trading-skills",
+    "desc": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+    "lang": "Python",
+    "stars": 9297,
+    "stars_week": 1300,
+    "desc_ko": "주식 투자자와 트레이더를 위한 Claude Code 스킬 — 시장 분석, 기술적 차팅, 경제 캘린더, 스크리너 및 트레이딩 전략 개발."
+   },
+   {
+    "rank": 9,
+    "name": "ag-ui-protocol/ag-ui",
+    "desc": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+    "lang": "TypeScript",
+    "stars": 22339,
+    "stars_week": 947,
+    "desc_ko": "AG-UI: 에이전트-사용자 상호작용 프로토콜. 프론트엔드 애플리케이션에 에이전트를 도입하세요."
+   },
+   {
+    "rank": 10,
+    "name": "meta/astryx",
+    "desc": "An open source design system that's fully customizable and agent ready",
+    "lang": "TypeScript",
+    "stars": 34223,
+    "stars_week": 1655,
+    "desc_ko": "완전히 커스텀할 수 있으며 agent 적용이 준비된 오픈소스 디자인 시스템"
+   },
+   {
+    "rank": 11,
+    "name": "pookjw/HermesEnabler",
+    "desc": "Enable Hermès Watch Faces on any Apple Watch devices",
+    "lang": "Objective-C",
+    "stars": 2717,
+    "stars_week": 259,
+    "desc_ko": "모든 Apple Watch 기기에서 Hermès 워치 페이스 활성화하기"
+   },
+   {
+    "rank": 12,
+    "name": "we-promise/sure",
+    "desc": "The personal finance app for everyone (by everyone)",
+    "lang": "Ruby",
+    "stars": 18657,
+    "stars_week": 1105,
+    "desc_ko": "모두를 위한 (모두에 의한) 개인 자산 관리 앱"
+   },
+   {
+    "rank": 13,
+    "name": "obsidianmd/obsidian-skills",
+    "desc": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+    "lang": "Shell",
+    "stars": 55482,
+    "stars_week": 1722,
+    "desc_ko": "Obsidian과 Markdown, Bases, JSON Canvas를 포함한 오픈 포맷을 사용하도록 에이전트를 가르치세요."
+   },
+   {
+    "rank": 14,
+    "name": "dream-num/univer",
+    "desc": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
+    "lang": "TypeScript",
+    "stars": 32288,
+    "stars_week": 975,
+    "desc_ko": "Univer Office SDK로 나만의 AI 오피스를 구축하세요. 사람과 AI 에이전트를 위해 편집, 계산, 협업, 파일 처리를 제품에 도입할 수 있습니다. 확장 가능한 오픈소스 코어를 기반으로 구축되었습니다."
+   },
+   {
+    "rank": 15,
+    "name": "kajisho5/ffmpeg-skill",
+    "desc": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+    "lang": "Python",
+    "stars": 13234,
+    "stars_week": 2904,
+    "desc_ko": "코딩 에이전트를 위한 로컬 비디오 에디터: Claude Code, Cursor, Codex를 위한 기기 읽기 가능한 계약과 MCP 서버를 갖춘 42개의 FFmpeg 도구. 자르기, 자막, 리프레임, 음량, 플랫폼 내보내기 지원. 클라우드 없음, API 키 없음."
+   }
+  ]
+ },
+ "hn": {
+  "items": [
+   {
+    "title": "Bob's Company",
+    "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+    "domain": "lucumr.pocoo.org",
+    "points": 108,
+    "comments": 46,
+    "hn_url": "https://news.ycombinator.com/item?id=50712373",
+    "title_ko": "밥스 컴퍼니"
+   },
+   {
+    "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+    "url": "https://cirg.org/statements/1/",
+    "domain": "cirg.org",
+    "points": 686,
+    "comments": 344,
+    "hn_url": "https://news.ycombinator.com/item?id=50707834",
+    "title_ko": "격자 암호학에 대한 Anthropic 연구 결과의 초기 평가"
+   },
+   {
+    "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+    "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+    "domain": "mediaplaynews.com",
+    "points": 457,
+    "comments": 312,
+    "hn_url": "https://news.ycombinator.com/item?id=50707866",
+    "title_ko": "베스트바이, 4K UHD 디스크를 매장 진열대에 다시 진열하다"
+   },
+   {
+    "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+    "url": "https://blog.cloudflare.com/open-clairic/",
+    "domain": "blog.cloudflare.com",
+    "points": 182,
+    "comments": 41,
+    "hn_url": "https://news.ycombinator.com/item?id=50710269",
+    "title_ko": "Cloudflare Clairic System One 추출 모델이 이제 오픈 웨이트로 공개됩니다"
+   },
+   {
+    "title": "Hetzner Inference API",
+    "url": "https://www.hetzner.com/ai/inference-api/",
+    "domain": "hetzner.com",
+    "points": 214,
+    "comments": 77,
+    "hn_url": "https://news.ycombinator.com/item?id=50712416",
+    "title_ko": "Hetzner Inference API"
+   },
+   {
+    "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+    "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+    "domain": "health.clevelandclinic.org",
+    "points": 192,
+    "comments": 107,
+    "hn_url": "https://news.ycombinator.com/item?id=50709211",
+    "title_ko": "빨간 머리는 마취에 저항력을 갖게 하는 유전자 변이와 연관되어 있다 (2024)"
+   },
+   {
+    "title": "CrowdGPT – A Collaboratively Trained AI",
+    "url": "https://www.crowdgpt.net/",
+    "domain": "crowdgpt.net",
+    "points": 488,
+    "comments": 191,
+    "hn_url": "https://news.ycombinator.com/item?id=50705136",
+    "title_ko": "CrowdGPT – 협업으로 학습된 AI"
+   },
+   {
+    "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+    "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+    "domain": "github.com",
+    "points": 276,
+    "comments": 136,
+    "hn_url": "https://news.ycombinator.com/item?id=50707904",
+    "title_ko": "적분 및 모듈 격자를 위한 은하계 준다항식 양자 알고리즘 [pdf]"
+   },
+   {
+    "title": "The Exponential Rise of Agent Instruction Files",
+    "url": "https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-instruction-files.html",
+    "domain": "homes.cs.washington.edu",
+    "points": 13,
+    "comments": 1,
+    "hn_url": "https://news.ycombinator.com/item?id=50688056",
+    "title_ko": "에이전트 지침 파일의 기하급수적 증가"
+   },
+   {
+    "title": "Chez Scheme from a Clojurian Perspective",
+    "url": "https://get-aksh.com/blog/chez-from-a-clojurian-perspective",
+    "domain": "get-aksh.com",
+    "points": 18,
+    "comments": 26,
+    "hn_url": "https://news.ycombinator.com/item?id=50685007",
+    "title_ko": "Clojure 개발자의 시선으로 본 Chez Scheme"
+   }
+  ]
+ },
+ "arxiv": {
+  "papers": [
+   {
+    "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+    "first_author": "Chenchen Jing",
+    "n_authors": 7,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2611.41910v1",
+    "title_ko": "SelfGuard: 멀티모달 탈옥 탐지를 위한 자기 지도 학습 기반 편차 모델링"
+   },
+   {
+    "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+    "first_author": "Xueyi Liu",
+    "n_authors": 5,
+    "cat": "cs.RO",
+    "url": "https://arxiv.org/abs/2611.41908v1",
+    "title_ko": "RoboPSer: 가이드된 모델-투-정책 개선을 통한 신뢰할 수 있고 다양한 로봇 펜 돌리기"
+   },
+   {
+    "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
+    "first_author": "Hongyi Tao",
+    "n_authors": 4,
+    "cat": "cs.LG",
+    "url": "https://arxiv.org/abs/2611.41906v1",
+    "title_ko": "Muon이 승리하는 시기와 이유: SGD와의 복잡도 이론적 분리"
+   },
+   {
+    "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+    "first_author": "Zisu Huang",
+    "n_authors": 13,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2611.41901v1",
+    "title_ko": "EnvOpt: 에이전트 사후 학습을 위한 폐루프 환경 최적화"
+   },
+   {
+    "title": "The Emergence of Action Spaces in Reinforcement Learning",
+    "first_author": "Dengzhe Hou",
+    "n_authors": 4,
+    "cat": "cs.LG",
+    "url": "https://arxiv.org/abs/2611.41888v1",
+    "title_ko": "강화학습에서 행동 공간의 등장"
+   },
+   {
+    "title": "Perception Before Simulation: Sketch-Based Generation of Multibody Simulation Code With Vision Language Models",
+    "first_author": "Tobias Möltner",
+    "n_authors": 4,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2611.41871v1",
+    "title_ko": "시뮬레이션 전 지각: 비전 언어 모델을 활용한 스케치 기반 다물체 시뮬레이션 코드 생성"
+   },
+   {
+    "title": "MExAS: Measuring Exhaustive Agentic Search",
+    "first_author": "Lyuxin David Zhang",
+    "n_authors": 3,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2611.41869v1",
+    "title_ko": "MExAS: 철저한 에이전트 검색 측정"
+   },
+   {
+    "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
+    "first_author": "Milad Aghajohari",
+    "n_authors": 6,
+    "cat": "cs.LG",
+    "url": "https://arxiv.org/abs/2611.41862v1",
+    "title_ko": "샘플러 리플레이: 검증 가능한 보상이 있는 강화학습에서 트레이너가 아닌 샘플러를 학습시키기"
+   },
+   {
+    "title": "In Search of Machine Normativity: Towards an Approach to Study Normativity in Large Language Models",
+    "first_author": "Stavros Anangou",
+    "n_authors": 2,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2611.41836v1",
+    "title_ko": "기계 규범성의 탐구: 거대 언어 모델의 규범성을 연구하기 위한 접근법을 향하여"
+   },
+   {
+    "title": "Reciprocal World Models: Mutual Refinement of Planning and Imagination",
+    "first_author": "Yifei Dong",
+    "n_authors": 9,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2611.41827v1",
+    "title_ko": "상호적 세계 모델: 계획과 상상의 상호 개선"
+   }
+  ]
+ }
+}
