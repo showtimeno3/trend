@@ -1,0 +1,320 @@
+{
+ "date": "2026-12-03",
+ "github": {
+  "repos": [
+   {
+    "rank": 1,
+    "name": "backnotprop/plannotator",
+    "desc": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+    "lang": "TypeScript",
+    "stars": 16176,
+    "stars_week": 1222,
+    "desc_ko": "상황을 지속적으로 파악하고 agent를 완벽히 관리할 수 있는 워크스페이스 - 구상, 결정, 계획, 주석 달기, 코드 리뷰, 팀 공유 및 클릭 한 번으로 모든 피드백을 agent에 전송까지 가능합니다."
+   },
+   {
+    "rank": 2,
+    "name": "google-labs-code/stitch-skills",
+    "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+    "lang": "TypeScript",
+    "stars": 15612,
+    "stars_week": 2622,
+    "desc_ko": "Stitch MCP 서버와 연동되도록 설계된 Agent Skills 라이브러리. 각 스킬은 Antigravity, Gemini CLI, Claude Code, Cursor와 같은 코딩 에이전트와의 호환성을 위해 Agent Skills 오픈 표준을 따릅니다."
+   },
+   {
+    "rank": 3,
+    "name": "GoogleChrome/modern-web-guidance-src",
+    "desc": "Keep your coding agent up to date with the latest web best practices",
+    "lang": "TypeScript",
+    "stars": 12376,
+    "stars_week": 1487,
+    "desc_ko": "코딩 에이전트를 최신 웹 모범 사례로 최신 상태로 유지하세요"
+   },
+   {
+    "rank": 4,
+    "name": "n8n-io/nod",
+    "desc": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+    "lang": "TypeScript",
+    "stars": 6175,
+    "stars_week": 2504,
+    "desc_ko": "자체 컴퓨터를 갖춘 오픈소스 개인용 에이전트. 실제 웹사이트에서 청구서를 추적하고, 통화를 준비하며, 무료 체험을 취소하고, 실행하기 전에 확인을 요청합니다. 선택한 모델로 사용자의 기기에서 실행됩니다. n8n 제작."
+   },
+   {
+    "rank": 5,
+    "name": "alibaba/open-code-review",
+    "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+    "lang": "Go",
+    "stars": 57875,
+    "stars_week": 1761,
+    "desc_ko": "Alibaba 규모에서 검증된 안전하고 빠르고 효율적인 도구. 하이브리드 아키텍처 코드 리뷰 도구: 결정론적 파이프라인 + LLM Agent, 정확한 줄 단위 주석, 내장 다국어 규칙 세트 (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic 호환."
+   },
+   {
+    "rank": 6,
+    "name": "mvanhorn/last30days-skill",
+    "desc": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+    "lang": "Python",
+    "stars": 79429,
+    "stars_week": 4939,
+    "desc_ko": "Reddit, X, YouTube, HN, Polymarket 및 웹에서 모든 주제를 조사한 후 사실에 기반한 요약을 종합하는 AI 에이전트 스킬"
+   },
+   {
+    "rank": 7,
+    "name": "ChromeDevTools/chrome-devtools-mcp",
+    "desc": "Chrome DevTools for coding agents",
+    "lang": "TypeScript",
+    "stars": 60186,
+    "stars_week": 969,
+    "desc_ko": "코딩 에이전트를 위한 Chrome DevTools"
+   },
+   {
+    "rank": 8,
+    "name": "tradermonty/claude-trading-skills",
+    "desc": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+    "lang": "Python",
+    "stars": 9485,
+    "stars_week": 1116,
+    "desc_ko": "주식 투자자와 트레이더를 위한 Claude Code 스킬 — 시장 분석, 기술적 차팅, 경제 캘린더, 스크리너 및 트레이딩 전략 개발."
+   },
+   {
+    "rank": 9,
+    "name": "ag-ui-protocol/ag-ui",
+    "desc": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+    "lang": "TypeScript",
+    "stars": 22474,
+    "stars_week": 883,
+    "desc_ko": "AG-UI: 에이전트-사용자 상호작용 프로토콜. 프론트엔드 애플리케이션에 에이전트를 도입하세요."
+   },
+   {
+    "rank": 10,
+    "name": "meta/astryx",
+    "desc": "An open source design system that's fully customizable and agent ready",
+    "lang": "TypeScript",
+    "stars": 34436,
+    "stars_week": 1529,
+    "desc_ko": "완전히 커스텀할 수 있으며 agent 적용이 준비된 오픈소스 디자인 시스템"
+   },
+   {
+    "rank": 11,
+    "name": "pookjw/HermesEnabler",
+    "desc": "Enable Hermès Watch Faces on any Apple Watch devices",
+    "lang": "Objective-C",
+    "stars": 2755,
+    "stars_week": 253,
+    "desc_ko": "모든 Apple Watch 기기에서 Hermès 워치 페이스 활성화하기"
+   },
+   {
+    "rank": 12,
+    "name": "we-promise/sure",
+    "desc": "The personal finance app for everyone (by everyone)",
+    "lang": "Ruby",
+    "stars": 18804,
+    "stars_week": 1015,
+    "desc_ko": "모두를 위한 (모두에 의한) 개인 자산 관리 앱"
+   },
+   {
+    "rank": 13,
+    "name": "obsidianmd/obsidian-skills",
+    "desc": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+    "lang": "Shell",
+    "stars": 55806,
+    "stars_week": 1935,
+    "desc_ko": "Obsidian과 Markdown, Bases, JSON Canvas를 포함한 오픈 포맷을 사용하도록 에이전트를 가르치세요."
+   },
+   {
+    "rank": 14,
+    "name": "dream-num/univer",
+    "desc": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
+    "lang": "TypeScript",
+    "stars": 32397,
+    "stars_week": 826,
+    "desc_ko": "Univer Office SDK로 나만의 AI 오피스를 구축하세요. 사람과 AI 에이전트를 위해 편집, 계산, 협업, 파일 처리를 제품에 도입할 수 있습니다. 확장 가능한 오픈소스 코어를 기반으로 구축되었습니다."
+   },
+   {
+    "rank": 15,
+    "name": "kajisho5/ffmpeg-skill",
+    "desc": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+    "lang": "Python",
+    "stars": 13636,
+    "stars_week": 2804,
+    "desc_ko": "코딩 에이전트를 위한 로컬 비디오 에디터: Claude Code, Cursor 및 Codex를 위해 기계가 읽을 수 있는 계약과 MCP 서버를 갖춘 41개의 FFmpeg 툴. 자르기, 자막, 리프레임, 라우드니스, 플랫폼 내보내기 지원. 클라우드 없음, API 키 없음."
+   }
+  ]
+ },
+ "hn": {
+  "items": [
+   {
+    "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+    "domain": "nsa.gov",
+    "points": 632,
+    "comments": 400,
+    "hn_url": "https://news.ycombinator.com/item?id=50730738",
+    "title_ko": "NSA, 양자후 암호(Post-Quantum Cryptography)로의 즉각적인 전환 권고"
+   },
+   {
+    "title": "Subminute CI",
+    "url": "https://engineering.moab.com/posts/subminute-ci/",
+    "domain": "engineering.moab.com",
+    "points": 27,
+    "comments": 3,
+    "hn_url": "https://news.ycombinator.com/item?id=50732761",
+    "title_ko": "1분 미만의 CI"
+   },
+   {
+    "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+    "url": "https://deepmind.google/models/gemma/cellgemma/",
+    "domain": "deepmind.google",
+    "points": 497,
+    "comments": 104,
+    "hn_url": "https://news.ycombinator.com/item?id=50726701",
+    "title_ko": "CellGemma – 새로운 암 치료제 발견 가속화를 돕기 위해 구축된 모델"
+   },
+   {
+    "title": "Finding faster quantum algorithms with agents and formal verification",
+    "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+    "domain": "deepmind.google",
+    "points": 31,
+    "comments": 4,
+    "hn_url": "https://news.ycombinator.com/item?id=50731215",
+    "title_ko": "에이전트와 형식 검증을 통해 더 빠른 양자 알고리즘 찾기"
+   },
+   {
+    "title": "Don't Trust People Who Talk Like This",
+    "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+    "domain": "honest-broker.com",
+    "points": 658,
+    "comments": 302,
+    "hn_url": "https://news.ycombinator.com/item?id=50728302",
+    "title_ko": "이렇게 말하는 사람들을 믿지 마라"
+   },
+   {
+    "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
+    "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+    "domain": "praveenperera.com",
+    "points": 31,
+    "comments": 2,
+    "hn_url": "https://news.ycombinator.com/item?id=50730725",
+    "title_ko": "Show HN: Warpspec – TLC보다 4,600배 빠른 GPU 기반 TLA+ 모델 체킹"
+   },
+   {
+    "title": "The Michigan Left Is a Clever Highway Fix for Cutting Left-Turn Crashes",
+    "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
+    "domain": "jalopnik.com",
+    "points": 13,
+    "comments": 6,
+    "hn_url": "https://news.ycombinator.com/item?id=50719276",
+    "title_ko": "미시간 레프트(Michigan Left)는 좌회전 사고를 줄이기 위한 영리한 고속도로 개선책이다"
+   },
+   {
+    "title": "AI 'Prepping' for the Medium Term",
+    "url": "https://anil.recoil.org/notes/ai-prepping",
+    "domain": "anil.recoil.org",
+    "points": 98,
+    "comments": 90,
+    "hn_url": "https://news.ycombinator.com/item?id=50730923",
+    "title_ko": "중기적 관점에서의 AI '프레핑(Prepping)'"
+   },
+   {
+    "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "domain": "aboutamazon.com",
+    "points": 1732,
+    "comments": 668,
+    "hn_url": "https://news.ycombinator.com/item?id=50718402",
+    "title_ko": "Amazon Ergo: 빠르고 비용 효율적인 open-weights 모델"
+   },
+   {
+    "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+    "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+    "domain": "gamemaker.io",
+    "points": 155,
+    "comments": 130,
+    "hn_url": "https://news.ycombinator.com/item?id=50729675",
+    "title_ko": "GameMaker, 일관성 확립을 위해 Godot의 AI 정책 채택"
+   }
+  ]
+ },
+ "arxiv": {
+  "papers": [
+   {
+    "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+    "first_author": "John Lau",
+    "n_authors": 8,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.02456v1",
+    "title_ko": "위치를 아는 것만으로는 부족하다: 검색 에이전트의 멀티모달 증거 수집 평가"
+   },
+   {
+    "title": "WASD: Writing Agents Steer Dreams",
+    "first_author": "Xi Lin",
+    "n_authors": 6,
+    "cat": "cs.RO",
+    "url": "https://arxiv.org/abs/2612.02446v1",
+    "title_ko": "WASD: 글쓰기 에이전트가 꿈을 이끈다 (Writing Agents Steer Dreams)"
+   },
+   {
+    "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+    "first_author": "Minkyeong Jeon",
+    "n_authors": 12,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.02447v1",
+    "title_ko": "SpatialPaw: 빠르고 경량화된 훈련 미필요(Training-Free) 에이전트를 위한 공간 추론 위임"
+   },
+   {
+    "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+    "first_author": "Zezi Zeng",
+    "n_authors": 10,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.02442v1",
+    "title_ko": "Freehand: 에이전트 하네스에 찾아온 씁쓸한 교훈(The Bitter Lesson)"
+   },
+   {
+    "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+    "first_author": "Caroline Choi",
+    "n_authors": 7,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.02437v1",
+    "title_ko": "LLM-as-Environment를 활용한 개방형 의사결정 평가"
+   },
+   {
+    "title": "When Budget Forcing Fails: Forced \"Wait\" Extensions Add Little Beyond the Token Cap and Run-to-Run Noise",
+    "first_author": "Luis Leal",
+    "n_authors": 1,
+    "cat": "cs.CL",
+    "url": "https://arxiv.org/abs/2612.02436v1",
+    "title_ko": "예산 강제가 실패할 때: 강제 \"대기\" 연장은 토큰 캡과 실행 간 노이즈 외에는 거의 추가 효과를 주지 못한다"
+   },
+   {
+    "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+    "first_author": "Muzhao Tian",
+    "n_authors": 16,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.02431v1",
+    "title_ko": "EvalOpt: 인간 피드백을 통해 개방형 작업용 평가자 진화시키기"
+   },
+   {
+    "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+    "first_author": "Xinye Li",
+    "n_authors": 42,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.02428v1",
+    "title_ko": "생성형 렌더러로서의 비디오 모델: 기초, 인터페이스, 시스템 및 그 너머"
+   },
+   {
+    "title": "Understanding how Island Connectivity Effects Lineage in Evolutionary Quantum Circuit Search",
+    "first_author": "Devroop Kar",
+    "n_authors": 3,
+    "cat": "cs.NE",
+    "url": "https://arxiv.org/abs/2612.02426v1",
+    "title_ko": "진화적 양자 회로 검색에서 섬 연결성(Island Connectivity)이 계통에 미치는 영향 이해하기"
+   },
+   {
+    "title": "Characterizing Latent Reasoning Dynamics in LLMs",
+    "first_author": "Prateek Humane",
+    "n_authors": 5,
+    "cat": "cs.LG",
+    "url": "https://arxiv.org/abs/2612.02425v1",
+    "title_ko": "LLM의 잠재적 추론 역학 규명"
+   }
+  ]
+ }
+}
