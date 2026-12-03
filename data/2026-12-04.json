@@ -1,0 +1,329 @@
+{
+ "date": "2026-12-04",
+ "github": {
+  "repos": [
+   {
+    "rank": 1,
+    "name": "backnotprop/plannotator",
+    "desc": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+    "lang": "TypeScript",
+    "stars": 16341,
+    "stars_week": 1177,
+    "desc_ko": "상황을 지속적으로 파악하고 agent를 완벽히 관리할 수 있는 워크스페이스 - 구상, 결정, 계획, 주석 달기, 코드 리뷰, 팀 공유 및 클릭 한 번으로 모든 피드백을 agent에 전송까지 가능합니다."
+   },
+   {
+    "rank": 2,
+    "name": "google-labs-code/stitch-skills",
+    "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+    "lang": "TypeScript",
+    "stars": 16087,
+    "stars_week": 2668,
+    "desc_ko": "Stitch MCP 서버와 연동되도록 설계된 Agent Skills 라이브러리. 각 스킬은 Antigravity, Gemini CLI, Claude Code, Cursor와 같은 코딩 에이전트와의 호환성을 위해 Agent Skills 오픈 표준을 따릅니다."
+   },
+   {
+    "rank": 3,
+    "name": "GoogleChrome/modern-web-guidance-src",
+    "desc": "Keep your coding agent up to date with the latest web best practices",
+    "lang": "TypeScript",
+    "stars": 12505,
+    "stars_week": 1420,
+    "desc_ko": "코딩 에이전트를 최신 웹 모범 사례로 최신 상태로 유지하세요"
+   },
+   {
+    "rank": 4,
+    "name": "n8n-io/nod",
+    "desc": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+    "lang": "TypeScript",
+    "stars": 6535,
+    "stars_week": 2709,
+    "desc_ko": "자체 컴퓨터를 갖춘 오픈소스 개인용 에이전트. 실제 웹사이트에서 청구서를 추적하고, 통화를 준비하며, 무료 체험을 취소하고, 실행하기 전에 확인을 요청합니다. 선택한 모델로 사용자의 기기에서 실행됩니다. n8n 제작."
+   },
+   {
+    "rank": 5,
+    "name": "alibaba/open-code-review",
+    "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+    "lang": "Go",
+    "stars": 58040,
+    "stars_week": 1678,
+    "desc_ko": "Alibaba 규모에서 검증된 안전하고 빠르고 효율적인 도구. 하이브리드 아키텍처 코드 리뷰 도구: 결정론적 파이프라인 + LLM Agent, 정확한 줄 단위 주석, 내장 다국어 규칙 세트 (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic 호환."
+   },
+   {
+    "rank": 6,
+    "name": "mvanhorn/last30days-skill",
+    "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+    "lang": "Python",
+    "stars": 80187,
+    "stars_week": 4684,
+    "desc_ko": "업계 1위 에이전틱 소셜 검색 엔진. Reddit, X, YouTube, TikTok, HN, Polymarket을 포함한 15개 이상의 소스에서 모든 주제를 조사하는 AI 에이전트 스킬."
+   },
+   {
+    "rank": 7,
+    "name": "ChromeDevTools/chrome-devtools-mcp",
+    "desc": "Chrome DevTools for coding agents",
+    "lang": "TypeScript",
+    "stars": 60352,
+    "stars_week": 922,
+    "desc_ko": "코딩 에이전트를 위한 Chrome DevTools"
+   },
+   {
+    "rank": 8,
+    "name": "tradermonty/claude-trading-skills",
+    "desc": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+    "lang": "Python",
+    "stars": 9634,
+    "stars_week": 1076,
+    "desc_ko": "주식 투자자와 트레이더를 위한 Claude Code 스킬 — 시장 분석, 기술적 차팅, 경제 캘린더, 스크리너 및 트레이딩 전략 개발."
+   },
+   {
+    "rank": 9,
+    "name": "ag-ui-protocol/ag-ui",
+    "desc": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+    "lang": "TypeScript",
+    "stars": 22566,
+    "stars_week": 808,
+    "desc_ko": "AG-UI: 에이전트-사용자 상호작용 프로토콜. 프론트엔드 애플리케이션에 에이전트를 도입하세요."
+   },
+   {
+    "rank": 10,
+    "name": "meta/astryx",
+    "desc": "An open source design system that's fully customizable and agent ready",
+    "lang": "TypeScript",
+    "stars": 34715,
+    "stars_week": 1429,
+    "desc_ko": "완전히 커스텀할 수 있으며 agent 적용이 준비된 오픈소스 디자인 시스템"
+   },
+   {
+    "rank": 11,
+    "name": "pookjw/HermesEnabler",
+    "desc": "Enable Hermès Watch Faces on any Apple Watch devices",
+    "lang": "Objective-C",
+    "stars": 2780,
+    "stars_week": 251,
+    "desc_ko": "모든 Apple Watch 기기에서 Hermès 워치 페이스 활성화하기"
+   },
+   {
+    "rank": 12,
+    "name": "we-promise/sure",
+    "desc": "The personal finance app for everyone (by everyone)",
+    "lang": "Ruby",
+    "stars": 18992,
+    "stars_week": 945,
+    "desc_ko": "모두를 위한 (모두에 의한) 개인 자산 관리 앱"
+   },
+   {
+    "rank": 13,
+    "name": "obsidianmd/obsidian-skills",
+    "desc": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+    "lang": "Shell",
+    "stars": 56074,
+    "stars_week": 2082,
+    "desc_ko": "Obsidian과 Markdown, Bases, JSON Canvas를 포함한 오픈 포맷을 사용하도록 에이전트를 가르치세요."
+   },
+   {
+    "rank": 14,
+    "name": "dream-num/univer",
+    "desc": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
+    "lang": "TypeScript",
+    "stars": 32486,
+    "stars_week": 731,
+    "desc_ko": "Univer Office SDK로 나만의 AI 오피스를 구축하세요. 사람과 AI 에이전트를 위해 편집, 계산, 협업, 파일 처리를 제품에 도입할 수 있습니다. 확장 가능한 오픈소스 코어를 기반으로 구축되었습니다."
+   },
+   {
+    "rank": 15,
+    "name": "kajisho5/ffmpeg-skill",
+    "desc": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+    "lang": "Python",
+    "stars": 13990,
+    "stars_week": 2675,
+    "desc_ko": "코딩 에이전트를 위한 로컬 비디오 에디터: Claude Code, Cursor 및 Codex를 위해 기계가 읽을 수 있는 계약과 MCP 서버를 갖춘 41개의 FFmpeg 툴. 자르기, 자막, 리프레임, 라우드니스, 플랫폼 내보내기 지원. 클라우드 없음, API 키 없음."
+   },
+   {
+    "rank": 16,
+    "name": "jiwoochris/artex-global",
+    "desc": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
+    "lang": "Go",
+    "stars": 5786,
+    "stars_week": 658,
+    "desc_ko": "ARTEX 글로벌 에디션 — LLM 멀티 에이전트 자율 모의 해킹 프레임워크. 영어 기본, 한국어/중국어/스페인어/일본어 전환 가능. 승인된 방어 및 탐지 용도로만 사용 가능. (업스트림: Autumn-27/ARTEX, AGPL-3.0)"
+   }
+  ]
+ },
+ "hn": {
+  "items": [
+   {
+    "title": "Prelude 9B open European model",
+    "url": "https://openeurollm.eu/blog/prelude-announcement",
+    "domain": "openeurollm.eu",
+    "points": 608,
+    "comments": 148,
+    "hn_url": "https://news.ycombinator.com/item?id=50749376",
+    "title_ko": "Prelude 9B 오픈 유럽 모델"
+   },
+   {
+    "title": "NixOS 26.11",
+    "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+    "domain": "nixos.org",
+    "points": 228,
+    "comments": 87,
+    "hn_url": "https://news.ycombinator.com/item?id=50751083",
+    "title_ko": "NixOS 26.11"
+   },
+   {
+    "title": "Redmond WA Police secretly implemented AI mass surveillance",
+    "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+    "domain": "eastsidewatch.com",
+    "points": 76,
+    "comments": 41,
+    "hn_url": "https://news.ycombinator.com/item?id=50752383",
+    "title_ko": "미국 워싱턴주 레드먼드 경찰, 비밀리에 AI 대규모 감시 도입"
+   },
+   {
+    "title": "How Far Behind Are Open-Weight Models?",
+    "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+    "domain": "sebastianraschka.com",
+    "points": 405,
+    "comments": 329,
+    "hn_url": "https://news.ycombinator.com/item?id=50748168",
+    "title_ko": "오픈 웨이트 모델은 얼마나 뒤처져 있는가?"
+   },
+   {
+    "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+    "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+    "domain": "axel-labs.com",
+    "points": 49,
+    "comments": 13,
+    "hn_url": "https://news.ycombinator.com/item?id=50751970",
+    "title_ko": "단일 RTX 4090에서의 수정되지 않은 748B DeepSeek-v4.1-Flash"
+   },
+   {
+    "title": "Rex is now available to everyone",
+    "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+    "domain": "superlogical.com",
+    "points": 478,
+    "comments": 190,
+    "hn_url": "https://news.ycombinator.com/item?id=50749139",
+    "title_ko": "이제 모든 사용자가 Rex를 이용할 수 있습니다"
+   },
+   {
+    "title": "Post-quantum key exchange in Tailscale v1.106",
+    "url": "https://tailscale.com/blog/pqc-key-exchange",
+    "domain": "tailscale.com",
+    "points": 202,
+    "comments": 32,
+    "hn_url": "https://news.ycombinator.com/item?id=50750276",
+    "title_ko": "Tailscale v1.106의 포스트 양자 키 교환"
+   },
+   {
+    "title": "Vitalik Buterin: How to hard-fork to save most funds in a quantum emergency (2024)",
+    "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+    "domain": "ethresear.ch",
+    "points": 77,
+    "comments": 16,
+    "hn_url": "https://news.ycombinator.com/item?id=50751763",
+    "title_ko": "비탈릭 부테린: 양자 비상 상황에서 대부분의 자금을 구하기 위해 하드포크하는 방법 (2024)"
+   },
+   {
+    "title": "Laravel for COBOL",
+    "url": "https://github.com/pihedy/laravel-cobol",
+    "domain": "github.com",
+    "points": 328,
+    "comments": 108,
+    "hn_url": "https://news.ycombinator.com/item?id=50748433",
+    "title_ko": "COBOL을 위한 Laravel"
+   },
+   {
+    "title": "Cloudflare will be fully post-quantum in 2027",
+    "url": "https://blog.cloudflare.com/project-quantum-leap/",
+    "domain": "blog.cloudflare.com",
+    "points": 686,
+    "comments": 385,
+    "hn_url": "https://news.ycombinator.com/item?id=50744609",
+    "title_ko": "Cloudflare, 2027년에 완전한 포스트 양자 보안 체계 구축 예정"
+   }
+  ]
+ },
+ "arxiv": {
+  "papers": [
+   {
+    "title": "Grounded Policy Learning for Computer Use Agents",
+    "first_author": "Hyunseo Yang",
+    "n_authors": 4,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.04357v1",
+    "title_ko": "컴퓨터 사용 에이전트를 위한 그라운디드 정책 학습"
+   },
+   {
+    "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
+    "first_author": "Hongbo Chen",
+    "n_authors": 2,
+    "cat": "cs.LG",
+    "url": "https://arxiv.org/abs/2612.04353v1",
+    "title_ko": "FLIP: 대규모 피드포워드 네트워크를 위한 빠르고 정확한 전역 립시츠 추정"
+   },
+   {
+    "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
+    "first_author": "Adolfo Gonzalez",
+    "n_authors": 2,
+    "cat": "cs.LG",
+    "url": "https://arxiv.org/abs/2612.04348v1",
+    "title_ko": "이중 조건화 아키텍처: 다중 시점 수요 예측 정정을 위한 하이브리드 신경망 접근법"
+   },
+   {
+    "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+    "first_author": "Shwetha Ram",
+    "n_authors": 3,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.04338v1",
+    "title_ko": "SpatialDarwin: 공간 추론을 위한 진화 활용"
+   },
+   {
+    "title": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
+    "first_author": "Sounak Banerjee",
+    "n_authors": 7,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.04336v1",
+    "title_ko": "인지 조건화된 심층 역계획을 통한 인지 프로필 추론"
+   },
+   {
+    "title": "AfterMath: Predicting 3D World Motion from Human and Robot Actions",
+    "first_author": "Suyu Ye",
+    "n_authors": 4,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.04328v1",
+    "title_ko": "AfterMath: 인간과 로봇의 행동을 통한 3D 월드 모션 예측"
+   },
+   {
+    "title": "Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks",
+    "first_author": "Shubham Sanjeev Kolhe",
+    "n_authors": 2,
+    "cat": "cs.RO",
+    "url": "https://arxiv.org/abs/2612.04327v1",
+    "title_ko": "메트릭 시제 논리 작업을 위한 액터-크리틱 신경망 제어 장벽 함수"
+   },
+   {
+    "title": "Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching",
+    "first_author": "Guangyuan Dong",
+    "n_authors": 14,
+    "cat": "cs.MM",
+    "url": "https://arxiv.org/abs/2612.04324v1",
+    "title_ko": "검색을 위한 리밸런스: 이미지-텍스트 매칭을 위한 폐루프 시맨틱 보완"
+   },
+   {
+    "title": "What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA",
+    "first_author": "Jekaterina Novikova",
+    "n_authors": 5,
+    "cat": "cs.CL",
+    "url": "https://arxiv.org/abs/2612.04322v1",
+    "title_ko": "판사가 보는 것이 측정하는 것을 결정한다: 검증 가능한 금융 QA에서 LLM 판사를 통한 학습 레이블 검증"
+   },
+   {
+    "title": "Counterfeit Agency and Counterfeit Assessment of Authorship on Both Sides of the Artifact in Frontline Encounters of the AI Kind",
+    "first_author": "Mauricio Manhaes",
+    "n_authors": 3,
+    "cat": "cs.CY",
+    "url": "https://arxiv.org/abs/2612.04312v1",
+    "title_ko": "AI 시대의 최전선 조우에서 나타나는 인공물 양측의 가짜 에이전시와 저작권의 가짜 평가"
+   }
+  ]
+ }
+}
