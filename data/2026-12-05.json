@@ -1,0 +1,310 @@
+{
+ "date": "2026-12-05",
+ "github": {
+  "repos": [
+   {
+    "rank": 1,
+    "name": "anthropics/formal-math",
+    "desc": "",
+    "lang": "Lean",
+    "stars": 1942,
+    "stars_week": 761
+   },
+   {
+    "rank": 2,
+    "name": "p-e-w/heretic",
+    "desc": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+    "lang": "Python",
+    "stars": 45534,
+    "stars_week": 2050,
+    "desc_ko": "별도의 학습이 필요 없는 언어 모델 수정: 검열 제거, 저품질 콘텐츠(slop) 억제, 아첨(sycophancy) 감소 등"
+   },
+   {
+    "rank": 3,
+    "name": "elementalsouls/Claude-BugHunter",
+    "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+    "lang": "Python",
+    "stars": 35369,
+    "stars_week": 9864,
+    "desc_ko": "버그 탐지 및 외부 레드팀 작업을 위한 Claude Code 스킬 번들 - 24개 핵심 취약점 클래스에 걸쳐 엄선된 85개 스킬, 16개 슬래시 명령, 681개 공개 리포트 패턴과 엔터프라이즈 아이덴티티 + 인프라 공격 매트릭스 제공."
+   },
+   {
+    "rank": 4,
+    "name": "zhouxiaoka/autoclip",
+    "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+    "lang": "Python",
+    "stars": 22136,
+    "stars_week": 4676,
+    "desc_ko": "AutoClip｜오픈소스 OpusClip 대체재 — 로컬 우선 AI 클리핑 & MCP 서버, 구독료 0원. 링크 하나로 원클릭 숏폼 제작. 팟캐스트, 인터뷰, 강의 등 긴 비디오를 자동으로 숏폼 비디오로 잘라내고 자막, 커버 이미지, 게시글 문구를 생성하는 오픈소스 AI 비디오 편집 데스크톱 도구, Douyin, Xiaohongshu, TikTok, Reels 및 YouTube Shorts 지원."
+   },
+   {
+    "rank": 5,
+    "name": "mvanhorn/last30days-skill",
+    "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+    "lang": "Python",
+    "stars": 80745,
+    "stars_week": 4550,
+    "desc_ko": "업계 1위 에이전틱 소셜 검색 엔진. Reddit, X, YouTube, TikTok, HN, Polymarket을 포함한 15개 이상의 소스에서 모든 주제를 조사하는 AI 에이전트 스킬."
+   },
+   {
+    "rank": 6,
+    "name": "VoltAgent/awesome-design-md",
+    "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "lang": "",
+    "stars": 133615,
+    "stars_week": 3289,
+    "desc_ko": "인기 브랜드 디자인 시스템 분석 기반 DESIGN.md 파일 모음. 프로젝트에 파일 하나만 추가하면 코딩 에이전트가 이에 맞는 UI를 생성합니다."
+   },
+   {
+    "rank": 7,
+    "name": "cathrynlavery/diagram-design",
+    "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+    "lang": "HTML",
+    "stars": 79231,
+    "stars_week": 4880,
+    "desc_ko": "Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, Pi를 위한 에디토리얼 다이어그램 디자인. 54가지 다이어그램 유형. 자립형 HTML + SVG. 그림자 없음. 조잡한 Mermaid 방식 없음."
+   },
+   {
+    "rank": 8,
+    "name": "HKUDS/CLI-Anything",
+    "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+    "lang": "Python",
+    "stars": 71042,
+    "stars_week": 4236,
+    "desc_ko": "\"CLI-Anything: 모든 소프트웨어를 에이전트 네이티브로 만들기\" -- CLI-Hub: https://clianything.cc/"
+   },
+   {
+    "rank": 9,
+    "name": "obra/superpowers",
+    "desc": "An agentic skills framework & software development methodology that works.",
+    "lang": "Shell",
+    "stars": 332900,
+    "stars_week": 6175,
+    "desc_ko": "실효성이 입증된 행위자 중심 기술 프레임워크 및 소프트웨어 개발 방법론."
+   },
+   {
+    "rank": 10,
+    "name": "google-labs-code/stitch-skills",
+    "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+    "lang": "TypeScript",
+    "stars": 16518,
+    "stars_week": 2963,
+    "desc_ko": "Stitch MCP 서버와 연동되도록 설계된 Agent Skills 라이브러리. 각 스킬은 Antigravity, Gemini CLI, Claude Code, Cursor와 같은 코딩 에이전트와의 호환성을 위해 Agent Skills 오픈 표준을 따릅니다."
+   },
+   {
+    "rank": 11,
+    "name": "stablyai/orca",
+    "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "lang": "TypeScript",
+    "stars": 156731,
+    "stars_week": 14211,
+    "desc_ko": "Orca를 사용하면 기존 구독 서비스(예: Claude Code, Grok, Agy, Codex)로 복수의 봇을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다."
+   },
+   {
+    "rank": 12,
+    "name": "toeverything/AFFiNE",
+    "desc": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+    "lang": "TypeScript",
+    "stars": 82416,
+    "stars_week": 3257,
+    "desc_ko": "Notion과 Miro 그 이상이 될 수 있습니다. AFFiNE([ə‘fain]으로 발음)은 기획, 정리, 창작을 하나로 아우르는 차세대 지식 베이스입니다. 개인정보 보호 최우선, 오픈소스, 맞춤 설정 가능하며 즉시 사용할 수 있습니다."
+   },
+   {
+    "rank": 13,
+    "name": "yc-software/qm",
+    "desc": "Multiplayer agent harness for teams",
+    "lang": "TypeScript",
+    "stars": 16285,
+    "stars_week": 440,
+    "desc_ko": "팀을 위한 멀티플레이어 에이전트 하네스"
+   },
+   {
+    "rank": 14,
+    "name": "cursor/plugins",
+    "desc": "Cursor plugin specification and official plugins",
+    "lang": "TypeScript",
+    "stars": 21694,
+    "stars_week": 1667,
+    "desc_ko": "Cursor 플러그인 사양 및 공식 플러그인"
+   }
+  ]
+ },
+ "hn": {
+  "items": [
+   {
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "url": "https://echo.ls/dots-cwc/",
+    "domain": "echo.ls",
+    "points": 316,
+    "comments": 131,
+    "hn_url": "https://news.ycombinator.com/item?id=50768834",
+    "title_ko": "내가 요청하지도 않았는데 내 OpenAI Dot이 무언가를 발견했다"
+   },
+   {
+    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+    "domain": "github.com",
+    "points": 108,
+    "comments": 64,
+    "hn_url": "https://news.ycombinator.com/item?id=50769342",
+    "title_ko": "OpenAI: 매끄러운 4차원 푸앵카레 추측이 반증됨 [pdf]"
+   },
+   {
+    "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+    "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+    "domain": "sethmlarson.dev",
+    "points": 172,
+    "comments": 63,
+    "hn_url": "https://news.ycombinator.com/item?id=50767789",
+    "title_ko": "P‑256, ED25519 및 Curve25519를 사용하여 SSH 및 PGP 키를 찾고 업그레이드하는 방법"
+   },
+   {
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "url": "https://an.dywa.ng/ecc.html",
+    "domain": "an.dywa.ng",
+    "points": 810,
+    "comments": 576,
+    "hn_url": "https://news.ycombinator.com/item?id=50762585",
+    "title_ko": "AI는 NSA가 2015년부터 알고 있던 암호학적 공격을 재발견했는가?"
+   },
+   {
+    "title": "Tinybrowser: A browser running directly in the browser",
+    "url": "https://tinybrowser.ericc.ch/",
+    "domain": "tinybrowser.ericc.ch",
+    "points": 50,
+    "comments": 31,
+    "hn_url": "https://news.ycombinator.com/item?id=50769304",
+    "title_ko": "Tinybrowser: 브라우저 안에서 직접 실행되는 브라우저"
+   },
+   {
+    "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+    "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+    "domain": "newscientist.com",
+    "points": 114,
+    "comments": 15,
+    "hn_url": "https://news.ycombinator.com/item?id=50767519",
+    "title_ko": "OpenAI의 행렬 곱셈 논문이 컴퓨터 과학의 더 어려운 문제를 해결했다"
+   },
+   {
+    "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+    "url": "https://cleanyour.tv",
+    "domain": "cleanyour.tv",
+    "points": 445,
+    "comments": 162,
+    "hn_url": "https://news.ycombinator.com/item?id=50762368",
+    "title_ko": "CleanYourTV: Android TV 및 Google TV에서 광고와 불필요한 소프트웨어 제거하기"
+   },
+   {
+    "title": "Claude still falls for old jailbreak exploits",
+    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "domain": "spectrum.ieee.org",
+    "points": 326,
+    "comments": 186,
+    "hn_url": "https://news.ycombinator.com/item?id=50764475",
+    "title_ko": "Claude는 여전히 예전 탈옥 익스플로잇에 당하고 있다"
+   },
+   {
+    "title": "Into which trinitarian heresy hath ye fallen?",
+    "url": "https://blesswrong.com",
+    "domain": "blesswrong.com",
+    "points": 406,
+    "comments": 312,
+    "hn_url": "https://news.ycombinator.com/item?id=50764235",
+    "title_ko": "그대는 어떤 삼위일체 이단에 빠졌는가?"
+   },
+   {
+    "title": "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
+    "url": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html",
+    "domain": "dbreunig.com",
+    "points": 19,
+    "comments": 9,
+    "hn_url": "https://news.ycombinator.com/item?id=50739109",
+    "title_ko": "Boris와 Tibo: 실리콘밸리가 프랜차이즈 플레이어를 수용하는 방식"
+   }
+  ]
+ },
+ "arxiv": {
+  "papers": [
+   {
+    "title": "Agentic Geometric Perception",
+    "first_author": "Seokju Cho",
+    "n_authors": 16,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.06322v1",
+    "title_ko": "에이전틱 기하학적 지각 (Agentic Geometric Perception)"
+   },
+   {
+    "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+    "first_author": "Mian-Heng Shan",
+    "n_authors": 6,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.06318v1",
+    "title_ko": "LiteCa: 디퓨전 가속을 위한 메모리 효율적인 특징 캐싱"
+   },
+   {
+    "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+    "first_author": "Jerry Xiong",
+    "n_authors": 3,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.06312v1",
+    "title_ko": "50 GPU 시간 미만으로 처음부터 표현력 높은 비디오 디퓨전 월드 모델 학습하기"
+   },
+   {
+    "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+    "first_author": "Ziyao Shangguan",
+    "n_authors": 3,
+    "cat": "cs.RO",
+    "url": "https://arxiv.org/abs/2612.06308v1",
+    "title_ko": "Vision-Language-Action 모델의 실패 예측을 위한 자기성찰적 특징"
+   },
+   {
+    "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
+    "first_author": "Florent Chiaroni",
+    "n_authors": 2,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.06304v1",
+    "title_ko": "MINDI: 비전 파운데이션 모델에서 누락된 인스턴스 차원"
+   },
+   {
+    "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+    "first_author": "Maya Vishnevsky",
+    "n_authors": 5,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.06302v1",
+    "title_ko": "디퓨전 생성 모델에서의 자기 강화적 창의성"
+   },
+   {
+    "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
+    "first_author": "Mingfei Chen",
+    "n_authors": 11,
+    "cat": "cs.RO",
+    "url": "https://arxiv.org/abs/2612.06297v1",
+    "title_ko": "RoboLINE: 에고센트릭 인간 비디오로부터 상호작용 인식 내비게이션 학습"
+   },
+   {
+    "title": "Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning",
+    "first_author": "Saman Motamed",
+    "n_authors": 4,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.06293v1",
+    "title_ko": "모든 토큰이 볼 가치가 있는 것은 아니다: 객체 중심 비디오 추론에서 배경 토큰의 역할"
+   },
+   {
+    "title": "FireAnt: Efficient on-device agentic phone control",
+    "first_author": "Amir Jalalirad",
+    "n_authors": 16,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.06285v1",
+    "title_ko": "FireAnt: 효율적인 온디바이스 에이전트 기반 스마트폰 제어"
+   },
+   {
+    "title": "Language to Co-Design (L2D): Towards Self Evolving Robots",
+    "first_author": "Kehlani Fay",
+    "n_authors": 4,
+    "cat": "cs.RO",
+    "url": "https://arxiv.org/abs/2612.06259v1",
+    "title_ko": "Language to Co-Design (L2D): 자율 진화 로봇을 향하여"
+   }
+  ]
+ }
+}
