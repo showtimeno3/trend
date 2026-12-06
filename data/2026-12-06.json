@@ -1,0 +1,301 @@
+{
+ "date": "2026-12-06",
+ "github": {
+  "repos": [
+   {
+    "rank": 1,
+    "name": "anthropics/formal-math",
+    "desc": "",
+    "lang": "Lean",
+    "stars": 2042,
+    "stars_week": 864
+   },
+   {
+    "rank": 2,
+    "name": "p-e-w/heretic",
+    "desc": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+    "lang": "Python",
+    "stars": 45738,
+    "stars_week": 2158,
+    "desc_ko": "별도의 학습이 필요 없는 언어 모델 수정: 검열 제거, 저품질 콘텐츠(slop) 억제, 아첨(sycophancy) 감소 등"
+   },
+   {
+    "rank": 3,
+    "name": "VoltAgent/awesome-design-md",
+    "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "lang": "",
+    "stars": 134972,
+    "stars_week": 4625,
+    "desc_ko": "인기 브랜드 디자인 시스템 분석 기반 DESIGN.md 파일 모음. 프로젝트에 파일 하나만 추가하면 코딩 에이전트가 이에 맞는 UI를 생성합니다."
+   },
+   {
+    "rank": 4,
+    "name": "mvanhorn/last30days-skill",
+    "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+    "lang": "Python",
+    "stars": 81107,
+    "stars_week": 4425,
+    "desc_ko": "업계 1위 에이전틱 소셜 검색 엔진. Reddit, X, YouTube, TikTok, HN, Polymarket을 포함한 15개 이상의 소스에서 모든 주제를 조사하는 AI 에이전트 스킬."
+   },
+   {
+    "rank": 5,
+    "name": "zhouxiaoka/autoclip",
+    "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+    "lang": "Python",
+    "stars": 22391,
+    "stars_week": 4478,
+    "desc_ko": "AutoClip｜오픈소스 OpusClip 대체재 — 로컬 우선 AI 클리핑 & MCP 서버, 구독료 0원. 링크 하나로 원클릭 숏폼 제작. 팟캐스트, 인터뷰, 강의 등 긴 비디오를 자동으로 숏폼 비디오로 잘라내고 자막, 커버 이미지, 게시글 문구를 생성하는 오픈소스 AI 비디오 편집 데스크톱 도구, Douyin, Xiaohongshu, TikTok, Reels 및 YouTube Shorts 지원."
+   },
+   {
+    "rank": 6,
+    "name": "cathrynlavery/diagram-design",
+    "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+    "lang": "HTML",
+    "stars": 79602,
+    "stars_week": 4816,
+    "desc_ko": "Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, Pi를 위한 에디토리얼 다이어그램 디자인. 54가지 다이어그램 유형. 자립형 HTML + SVG. 그림자 없음. 조잡한 Mermaid 방식 없음."
+   },
+   {
+    "rank": 7,
+    "name": "stablyai/orca",
+    "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "lang": "TypeScript",
+    "stars": 158513,
+    "stars_week": 14537,
+    "desc_ko": "Orca를 사용하면 기존 구독 서비스(예: Claude Code, Grok, Agy, Codex)로 복수의 봇을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다."
+   },
+   {
+    "rank": 8,
+    "name": "obra/superpowers",
+    "desc": "An agentic skills framework & software development methodology that works.",
+    "lang": "Shell",
+    "stars": 333393,
+    "stars_week": 5922,
+    "desc_ko": "실효성이 입증된 행위자 중심 기술 프레임워크 및 소프트웨어 개발 방법론."
+   },
+   {
+    "rank": 9,
+    "name": "google-labs-code/stitch-skills",
+    "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+    "lang": "TypeScript",
+    "stars": 16753,
+    "stars_week": 2930,
+    "desc_ko": "Stitch MCP 서버와 연동되도록 설계된 Agent Skills 라이브러리. 각 스킬은 Antigravity, Gemini CLI, Claude Code, Cursor와 같은 코딩 에이전트와의 호환성을 위해 Agent Skills 오픈 표준을 따릅니다."
+   },
+   {
+    "rank": 10,
+    "name": "yc-software/qm",
+    "desc": "Multiplayer agent harness for teams",
+    "lang": "TypeScript",
+    "stars": 16369,
+    "stars_week": 530,
+    "desc_ko": "팀을 위한 멀티플레이어 에이전트 하네스"
+   },
+   {
+    "rank": 11,
+    "name": "cursor/plugins",
+    "desc": "Cursor plugin specification and official plugins",
+    "lang": "TypeScript",
+    "stars": 21938,
+    "stars_week": 1728,
+    "desc_ko": "Cursor 플러그인 사양 및 공식 플러그인"
+   },
+   {
+    "rank": 12,
+    "name": "thesysdev/openui",
+    "desc": "The Open Standard for Generative UI",
+    "lang": "TypeScript",
+    "stars": 18355,
+    "stars_week": 2111,
+    "desc_ko": "Generative UI를 위한 개방형 표준"
+   },
+   {
+    "rank": 13,
+    "name": "mjmirza/app-store-compliance",
+    "desc": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+    "lang": "Shell",
+    "stars": 11262,
+    "stars_week": 3008,
+    "desc_ko": "흔한 App Store 및 Google Play 거절을 방지하세요. 문서화된 128가지 거절 패턴 및 해결책, privacy manifest 및 Data safety 점검, 117개의 추적된 마감일(EU AI Act, DSA, COPPA, 연령 관련 법률), 그리고 AI 코딩 에이전트를 위한 스킬을 갖춘 오픈 플레이북 및 제출 전 가드입니다."
+   }
+  ]
+ },
+ "hn": {
+  "items": [
+   {
+    "title": "Owls in Towels",
+    "url": "https://owlsintowels.org/",
+    "domain": "owlsintowels.org",
+    "points": 261,
+    "comments": 29,
+    "hn_url": "https://news.ycombinator.com/item?id=50761662",
+    "title_ko": "수건을 두른 부엉이들"
+   },
+   {
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "domain": "anthropic.com",
+    "points": 965,
+    "comments": 692,
+    "hn_url": "https://news.ycombinator.com/item?id=50775641",
+    "title_ko": "최근 암호학 발전에 대한 Anthropic과 OpenAI의 공동 성명"
+   },
+   {
+    "title": "The bitter lesson for agent memory",
+    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "domain": "hatchery.build",
+    "points": 160,
+    "comments": 50,
+    "hn_url": "https://news.ycombinator.com/item?id=50779419",
+    "title_ko": "에이전트 메모리에 대한 쓰라린 교훈"
+   },
+   {
+    "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+    "url": "https://github.com/ActionRetro/nugget-linux",
+    "domain": "github.com",
+    "points": 75,
+    "comments": 20,
+    "hn_url": "https://news.ycombinator.com/item?id=50779630",
+    "title_ko": "순정 4 MB Macintosh Plus에서 구동되는 Linux 7.3"
+   },
+   {
+    "title": "I gave Claude a $100 drone and some instructions",
+    "url": "https://oleksgorpynich.com/blog/claude-drone",
+    "domain": "oleksgorpynich.com",
+    "points": 72,
+    "comments": 18,
+    "hn_url": "https://news.ycombinator.com/item?id=50778976",
+    "title_ko": "Claude에게 100달러짜리 드론과 몇 가지 지시 사항을 주었다"
+   },
+   {
+    "title": "Open Music Theory",
+    "url": "https://viva.pressbooks.pub/openmusictheory/",
+    "domain": "viva.pressbooks.pub",
+    "points": 42,
+    "comments": 9,
+    "hn_url": "https://news.ycombinator.com/item?id=50780145",
+    "title_ko": "개방형 음악 이론 (Open Music Theory)"
+   },
+   {
+    "title": "OpenBridge, a modern standard for industrial UIs",
+    "url": "https://www.openbridge.no",
+    "domain": "openbridge.no",
+    "points": 224,
+    "comments": 38,
+    "hn_url": "https://news.ycombinator.com/item?id=50778049",
+    "title_ko": "산업용 UI를 위한 현대적 표준, OpenBridge"
+   },
+   {
+    "title": "NSF – Accelerated Bachelor's to PhD (AccelPhD)",
+    "url": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
+    "domain": "nsf.gov",
+    "points": 25,
+    "comments": 22,
+    "hn_url": "https://news.ycombinator.com/item?id=50780292",
+    "title_ko": "NSF – 학사에서 박사 패스트트랙 (AccelPhD)"
+   },
+   {
+    "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+    "domain": "esa.int",
+    "points": 13,
+    "comments": 0,
+    "hn_url": "https://news.ycombinator.com/item?id=50780204",
+    "title_ko": "Gaia, 우리 은하 및 그 너머의 20억 개 별 지도 공개"
+   },
+   {
+    "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+    "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+    "domain": "hazyresearch.stanford.edu",
+    "points": 12,
+    "comments": 0,
+    "hn_url": "https://news.ycombinator.com/item?id=50780294",
+    "title_ko": "Plato's Key - 회전과 전역 스케일을 통해 LLM이 다른 모델의 표현을 활용할 수 있게 하다"
+   }
+  ]
+ },
+ "arxiv": {
+  "papers": [
+   {
+    "title": "Agentic Geometric Perception",
+    "first_author": "Seokju Cho",
+    "n_authors": 16,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.06322v1",
+    "title_ko": "에이전틱 기하학적 지각 (Agentic Geometric Perception)"
+   },
+   {
+    "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+    "first_author": "Mian-Heng Shan",
+    "n_authors": 6,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.06318v1",
+    "title_ko": "LiteCa: 디퓨전 가속을 위한 메모리 효율적인 특징 캐싱"
+   },
+   {
+    "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+    "first_author": "Jerry Xiong",
+    "n_authors": 3,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.06312v1",
+    "title_ko": "50 GPU 시간 미만으로 처음부터 표현력 높은 비디오 디퓨전 월드 모델 학습하기"
+   },
+   {
+    "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+    "first_author": "Ziyao Shangguan",
+    "n_authors": 3,
+    "cat": "cs.RO",
+    "url": "https://arxiv.org/abs/2612.06308v1",
+    "title_ko": "Vision-Language-Action 모델의 실패 예측을 위한 자기성찰적 특징"
+   },
+   {
+    "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
+    "first_author": "Florent Chiaroni",
+    "n_authors": 2,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.06304v1",
+    "title_ko": "MINDI: 비전 파운데이션 모델에서 누락된 인스턴스 차원"
+   },
+   {
+    "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+    "first_author": "Maya Vishnevsky",
+    "n_authors": 5,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.06302v1",
+    "title_ko": "디퓨전 생성 모델에서의 자기 강화적 창의성"
+   },
+   {
+    "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
+    "first_author": "Mingfei Chen",
+    "n_authors": 11,
+    "cat": "cs.RO",
+    "url": "https://arxiv.org/abs/2612.06297v1",
+    "title_ko": "RoboLINE: 에고센트릭 인간 비디오로부터 상호작용 인식 내비게이션 학습"
+   },
+   {
+    "title": "Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning",
+    "first_author": "Saman Motamed",
+    "n_authors": 4,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.06293v1",
+    "title_ko": "모든 토큰이 볼 가치가 있는 것은 아니다: 객체 중심 비디오 추론에서 배경 토큰의 역할"
+   },
+   {
+    "title": "FireAnt: Efficient on-device agentic phone control",
+    "first_author": "Amir Jalalirad",
+    "n_authors": 16,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.06285v1",
+    "title_ko": "FireAnt: 효율적인 온디바이스 에이전트 기반 스마트폰 제어"
+   },
+   {
+    "title": "Language to Co-Design (L2D): Towards Self Evolving Robots",
+    "first_author": "Kehlani Fay",
+    "n_authors": 4,
+    "cat": "cs.RO",
+    "url": "https://arxiv.org/abs/2612.06259v1",
+    "title_ko": "Language to Co-Design (L2D): 자율 진화 로봇을 향하여"
+   }
+  ]
+ }
+}
