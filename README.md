@@ -19,6 +19,10 @@ Actions 탭에서 수동 실행(workflow_dispatch)도 된다. 코드만 push 하
 
 처음 한 번: 레포 Settings › Pages › Source 를 **GitHub Actions** 로 설정.
 
+GitHub 예약 실행은 몇 시간씩 늦게 도는 일이 잦아서, 서버폰(Termux)이 매일 08:17 KST에 `workflow_dispatch`로 실행을 요청한다.
+스크립트는 `scripts/run-trend-trigger.sh` (폰의 `~/bin/run-trend-trigger.sh`), 토큰은 폰의 `~/trend-trigger/.env` 에 `GH_TOKEN=...`
+(fine-grained PAT, 이 레포 하나, Actions 읽기·쓰기만). 기록은 폰의 `~/trend-trigger/trigger.log`. 폰이 꺼진 날은 예약 실행이 메운다.
+
 ## 설정
 
 - arXiv 분야, 개수: `collect.py` 상단 `ARXIV_CATEGORY`, `HN_COUNT`, `ARXIV_COUNT`
