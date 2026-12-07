@@ -9,9 +9,19 @@ URL=https://api.github.com/repos/showtimeno3/trend/actions/workflows/daily.yml/d
 dispatch() {
   [ -f "$DIR/.env" ] && . "$DIR/.env"
   if [ -z "$GH_TOKEN" ]; then echo "$(date '+%F %T') 토큰 없음: $DIR/.env" >> "$LOG"; return 2; fi
-  curl -s -o /dev/null -w '%{http_code}' --max-time 30 -X POST \
-    -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
-    "$URL" -d '{"ref":"main"}'
+  # Termux의 curl은 라이브러리 버전 불일치로 깨질 때가 있어 python으로 보낸다.
+  GH_TOKEN="$GH_TOKEN" python - "$URL" <<'EOF'
+import os, sys, urllib.error, urllib.request
+req = urllib.request.Request(sys.argv[1], data=b'{"ref":"main"}', method="POST", headers={
+    "Authorization": "Bearer " + os.environ["GH_TOKEN"],
+    "Accept": "application/vnd.github+json", "User-Agent": "trend-trigger"})
+try:
+    print(urllib.request.urlopen(req, timeout=30).status)
+except urllib.error.HTTPError as e:
+    print(e.code)
+except Exception:
+    print("000")
+EOF
 }
 
 echo "$(date '+%F %T') 시작 (매일 $AT)" >> "$LOG"
