@@ -7,7 +7,7 @@
     "name": "anthropics/formal-math",
     "desc": "",
     "lang": "Lean",
-    "stars": 2150,
+    "stars": 2196,
     "stars_week": 949
    },
    {
@@ -15,304 +15,295 @@
     "name": "VoltAgent/awesome-design-md",
     "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
     "lang": "",
-    "stars": 135984,
+    "stars": 136460,
     "stars_week": 5939,
     "desc_ko": "인기 브랜드 디자인 시스템 분석 기반 DESIGN.md 파일 모음. 프로젝트에 파일 하나만 추가하면 코딩 에이전트가 이에 맞는 UI를 생성합니다."
    },
    {
     "rank": 3,
-    "name": "p-e-w/heretic",
-    "desc": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-    "lang": "Python",
-    "stars": 46090,
-    "stars_week": 2057,
-    "desc_ko": "별도의 학습이 필요 없는 언어 모델 수정: 검열 제거, 저품질 콘텐츠(slop) 억제, 아첨(sycophancy) 감소 등"
-   },
-   {
-    "rank": 4,
-    "name": "mvanhorn/last30days-skill",
-    "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-    "lang": "Python",
-    "stars": 81531,
-    "stars_week": 4233,
-    "desc_ko": "업계 1위 에이전틱 소셜 검색 엔진. Reddit, X, YouTube, TikTok, HN, Polymarket을 포함한 15개 이상의 소스에서 모든 주제를 조사하는 AI 에이전트 스킬."
-   },
-   {
-    "rank": 5,
-    "name": "zhouxiaoka/autoclip",
-    "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-    "lang": "Python",
-    "stars": 22745,
-    "stars_week": 4162,
-    "desc_ko": "AutoClip｜오픈소스 OpusClip 대체재 — 로컬 우선 AI 클리핑 & MCP 서버, 구독료 0원. 링크 하나로 원클릭 숏폼 제작. 팟캐스트, 인터뷰, 강의 등 긴 비디오를 자동으로 숏폼 비디오로 잘라내고 자막, 커버 이미지, 게시글 문구를 생성하는 오픈소스 AI 비디오 편집 데스크톱 도구, Douyin, Xiaohongshu, TikTok, Reels 및 YouTube Shorts 지원."
-   },
-   {
-    "rank": 6,
-    "name": "stablyai/orca",
-    "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-    "lang": "TypeScript",
-    "stars": 160895,
-    "stars_week": 15240,
-    "desc_ko": "Orca를 사용하면 기존 구독 서비스(예: Claude Code, Grok, Agy, Codex)로 복수의 봇을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다."
-   },
-   {
-    "rank": 7,
     "name": "thesysdev/openui",
     "desc": "The Open Standard for Generative UI",
     "lang": "TypeScript",
-    "stars": 19526,
+    "stars": 20103,
     "stars_week": 3232,
     "desc_ko": "Generative UI를 위한 개방형 표준"
    },
    {
-    "rank": 8,
-    "name": "elementalsouls/Claude-BugHunter",
-    "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-    "lang": "Python",
-    "stars": 35976,
-    "stars_week": 7983,
-    "desc_ko": "버그 탐지 및 외부 레드팀 작업을 위한 Claude Code 스킬 번들 - 24개 핵심 취약점 클래스에 걸쳐 엄선된 85개 스킬, 16개 슬래시 명령, 681개 공개 리포트 패턴과 엔터프라이즈 아이덴티티 + 인프라 공격 매트릭스 제공."
+    "rank": 4,
+    "name": "stablyai/orca",
+    "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "lang": "TypeScript",
+    "stars": 162319,
+    "stars_week": 15240,
+    "desc_ko": "Orca를 사용하면 기존 구독 서비스(예: Claude Code, Grok, Agy, Codex)로 복수의 봇을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다."
    },
    {
-    "rank": 9,
+    "rank": 5,
+    "name": "p-e-w/heretic",
+    "desc": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+    "lang": "Python",
+    "stars": 46202,
+    "stars_week": 2057,
+    "desc_ko": "별도의 학습이 필요 없는 언어 모델 수정: 검열 제거, 저품질 콘텐츠(slop) 억제, 아첨(sycophancy) 감소 등"
+   },
+   {
+    "rank": 6,
     "name": "kunkundi/crossdesk",
     "desc": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
     "lang": "C++",
-    "stars": 12128,
+    "stars": 12294,
     "stars_week": 2822,
     "desc_ko": "Web Client 접근을 지원하는 경량 크로스 플랫폼 원격 데스크톱 소프트웨어"
    },
    {
-    "rank": 10,
+    "rank": 7,
+    "name": "zhouxiaoka/autoclip",
+    "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+    "lang": "Python",
+    "stars": 22903,
+    "stars_week": 4162,
+    "desc_ko": "AutoClip｜오픈소스 OpusClip 대체재 — 로컬 우선 AI 클리핑 & MCP 서버, 구독료 0원. 링크 하나로 원클릭 숏폼 제작. 팟캐스트, 인터뷰, 강의 등 긴 비디오를 자동으로 숏폼 비디오로 잘라내고 자막, 커버 이미지, 게시글 문구를 생성하는 오픈소스 AI 비디오 편집 데스크톱 도구, Douyin, Xiaohongshu, TikTok, Reels 및 YouTube Shorts 지원."
+   },
+   {
+    "rank": 8,
+    "name": "mvanhorn/last30days-skill",
+    "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+    "lang": "Python",
+    "stars": 81738,
+    "stars_week": 4233,
+    "desc_ko": "업계 1위 에이전틱 소셜 검색 엔진. Reddit, X, YouTube, TikTok, HN, Polymarket을 포함한 15개 이상의 소스에서 모든 주제를 조사하는 AI 에이전트 스킬."
+   },
+   {
+    "rank": 9,
     "name": "cathrynlavery/diagram-design",
     "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
     "lang": "HTML",
-    "stars": 79998,
+    "stars": 80186,
     "stars_week": 4658,
     "desc_ko": "Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, Pi를 위한 에디토리얼 다이어그램 디자인. 54가지 다이어그램 유형. 자립형 HTML + SVG. 그림자 없음. 조잡한 Mermaid 방식 없음."
    },
    {
+    "rank": 10,
+    "name": "jesdga95/basalt",
+    "desc": "Local inference engine optimized for NVIDIA Blackwell",
+    "lang": "C++",
+    "stars": 3813,
+    "stars_week": 973,
+    "desc_ko": "NVIDIA Blackwell에 최적화된 로컬 추론 엔진"
+   },
+   {
     "rank": 11,
-    "name": "obra/superpowers",
-    "desc": "An agentic skills framework & software development methodology that works.",
-    "lang": "Shell",
-    "stars": 334020,
-    "stars_week": 5642,
-    "desc_ko": "실효성이 입증된 행위자 중심 기술 프레임워크 및 소프트웨어 개발 방법론."
+    "name": "elementalsouls/Claude-BugHunter",
+    "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+    "lang": "Python",
+    "stars": 36156,
+    "stars_week": 7983,
+    "desc_ko": "버그 탐지 및 외부 레드팀 작업을 위한 Claude Code 스킬 번들 - 24개 핵심 취약점 클래스에 걸쳐 엄선된 85개 스킬, 16개 슬래시 명령, 681개 공개 리포트 패턴과 엔터프라이즈 아이덴티티 + 인프라 공격 매트릭스 제공."
    },
    {
     "rank": 12,
-    "name": "yc-software/qm",
-    "desc": "Multiplayer agent harness for teams",
-    "lang": "TypeScript",
-    "stars": 16444,
-    "stars_week": 405,
-    "desc_ko": "팀을 위한 멀티플레이어 에이전트 하네스"
-   },
-   {
-    "rank": 13,
     "name": "cursor/plugins",
     "desc": "Cursor plugin specification and official plugins",
     "lang": "TypeScript",
-    "stars": 22159,
+    "stars": 22221,
     "stars_week": 1798,
     "desc_ko": "Cursor 플러그인 사양 및 공식 플러그인"
    },
    {
-    "rank": 14,
-    "name": "bitcoin/bitcoin",
-    "desc": "Bitcoin Core integration/staging tree",
-    "lang": "C++",
-    "stars": 91787,
-    "stars_week": 724,
-    "desc_ko": "Bitcoin Core 통합/스테이징 트리"
-   },
-   {
-    "rank": 15,
+    "rank": 13,
     "name": "google-labs-code/stitch-skills",
     "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
     "lang": "TypeScript",
-    "stars": 17006,
+    "stars": 17119,
     "stars_week": 2853,
     "desc_ko": "Stitch MCP 서버와 연동되도록 설계된 Agent Skills 라이브러리. 각 스킬은 Antigravity, Gemini CLI, Claude Code, Cursor와 같은 코딩 에이전트와의 호환성을 위해 Agent Skills 오픈 표준을 따릅니다."
+   },
+   {
+    "rank": 14,
+    "name": "obra/superpowers",
+    "desc": "An agentic skills framework & software development methodology that works.",
+    "lang": "Shell",
+    "stars": 334241,
+    "stars_week": 5642,
+    "desc_ko": "실효성이 입증된 행위자 중심 기술 프레임워크 및 소프트웨어 개발 방법론."
    }
   ]
  },
  "hn": {
   "items": [
    {
-    "title": "Anonymous Lean proof of resolution of singularities",
-    "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
-    "domain": "math.ias.edu",
-    "points": 172,
-    "comments": 68,
-    "hn_url": "https://news.ycombinator.com/item?id=50790089",
-    "title_ko": "특이점 해소에 대한 익명의 Lean 증명"
+    "title": "RCE Exploit in TeamViewer",
+    "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+    "domain": "teamviewer.com",
+    "points": 196,
+    "comments": 46,
+    "hn_url": "https://news.ycombinator.com/item?id=50793983",
+    "title_ko": "TeamViewer의 RCE 익스플로잇"
    },
    {
-    "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-    "url": "https://chetaslua.github.io/pelican-ride/",
-    "domain": "chetaslua.github.io",
-    "points": 26,
-    "comments": 4,
-    "hn_url": "https://news.ycombinator.com/item?id=50790743",
-    "title_ko": "Pelican Ride – 단일 <pre>에 렌더링된 자전거를 탄 3D ASCII 펠리컨"
+    "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+    "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+    "domain": "jakobmaier.at",
+    "points": 166,
+    "comments": 41,
+    "hn_url": "https://news.ycombinator.com/item?id=50793627",
+    "title_ko": "인터넷이 없어도 문제없음: 오프그리드 산장을 위한 LoRa"
    },
    {
-    "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
-    "url": "https://www.cnas.org/publications/reports/sovereign-agents",
-    "domain": "cnas.org",
-    "points": 34,
-    "comments": 13,
-    "hn_url": "https://news.ycombinator.com/item?id=50790538",
-    "title_ko": "주권 에이전트: 되돌릴 수 없는 통제력 상실로 가는 길"
+    "title": "The smooth 4D Poincaré conjecture is false",
+    "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
+    "domain": "kim-em.github.io",
+    "points": 58,
+    "comments": 22,
+    "hn_url": "https://news.ycombinator.com/item?id=50794140",
+    "title_ko": "매끄러운 4차원 푸앵카레 추측은 거짓이다"
    },
    {
-    "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-    "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-    "domain": "lesswrong.com",
-    "points": 31,
-    "comments": 0,
-    "hn_url": "https://news.ycombinator.com/item?id=50790598",
-    "title_ko": "LessWrong 코퍼스를 사용해 Pangram 바운티를 받으려다 715달러를 썼습니다"
-   },
-   {
-    "title": "Making open-source models reliable research assistants for mathematicians",
-    "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-    "domain": "hy.tencent.ai",
-    "points": 823,
-    "comments": 298,
-    "hn_url": "https://news.ycombinator.com/item?id=50784883",
-    "title_ko": "오픈소스 모델을 수학자를 위한 신뢰할 수 있는 연구 보조자로 만들기"
+    "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+    "url": "https://wasmdroid.dev/",
+    "domain": "wasmdroid.dev",
+    "points": 92,
+    "comments": 21,
+    "hn_url": "https://news.ycombinator.com/item?id=50792971",
+    "title_ko": "WebAssembly로 컴파일된 Linux 상에서 브라우저 탭으로 실행되는 Android 17 (unkernel)"
    },
    {
     "title": "Hardware design rules you should never break",
     "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
     "domain": "predictabledesigns.com",
-    "points": 13,
-    "comments": 2,
+    "points": 389,
+    "comments": 111,
     "hn_url": "https://news.ycombinator.com/item?id=50753954",
     "title_ko": "절대로 어겨서는 안 되는 하드웨어 설계 규칙"
    },
    {
-    "title": "NSA weighing restrictions on AI-powered cryptography work",
-    "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-    "domain": "reuters.com",
-    "points": 214,
-    "comments": 195,
-    "hn_url": "https://news.ycombinator.com/item?id=50787397",
-    "title_ko": "NSA, AI 기반 암호학 연구에 대한 제한 검토 중"
-   },
-   {
-    "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
-    "url": "https://github.com/matu6968/open-mt7601u-fw",
+    "title": "Z86_PC – Full PC Platform and FPGA SoC for Z86",
+    "url": "https://github.com/nand2mario/z86_pc",
     "domain": "github.com",
-    "points": 133,
-    "comments": 38,
-    "hn_url": "https://news.ycombinator.com/item?id=50788025",
-    "title_ko": "MediaTek MT7601U USB WiFi 카드를 위한 오픈소스 펌웨어"
+    "points": 20,
+    "comments": 3,
+    "hn_url": "https://news.ycombinator.com/item?id=50723401",
+    "title_ko": "Z86_PC – Z86을 위한 전체 PC 플랫폼 및 FPGA SoC"
    },
    {
-    "title": "Cracking the cryptogram in a Zürich law firm's window",
-    "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-    "domain": "dogatekin.com",
-    "points": 458,
-    "comments": 76,
-    "hn_url": "https://news.ycombinator.com/item?id=50785014",
-    "title_ko": "취리히의 한 로펌 창문에 적힌 암호 해독하기"
+    "title": "When your kids cut snowflakes this December, teach them prime factorization",
+    "url": "https://moultano.wordpress.com/2026/05/01/cutting-snowflakes-and-prime-factorization/",
+    "domain": "moultano.wordpress.com",
+    "points": 46,
+    "comments": 25,
+    "hn_url": "https://news.ycombinator.com/item?id=50724117",
+    "title_ko": "이번 12월 아이들이 눈송이를 오릴 때 소인수분해를 가르쳐 보세요"
    },
    {
-    "title": "I randomly started caring about coconut water",
-    "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
-    "domain": "natewooding.com",
-    "points": 374,
-    "comments": 246,
-    "hn_url": "https://news.ycombinator.com/item?id=50716851",
-    "title_ko": "어쩌다 보니 코코넛 워터에 관심이 생겼다"
+    "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
+    "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
+    "domain": "dashbit.co",
+    "points": 80,
+    "comments": 9,
+    "hn_url": "https://news.ycombinator.com/item?id=50761432",
+    "title_ko": "임베디드 Lean 증명을 활용한 Erlang/Elixir 프로그램의 형식 검증"
+   },
+   {
+    "title": "Tesla, SpaceX Call Off Merger Talks",
+    "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV",
+    "domain": "wsj.com",
+    "points": 54,
+    "comments": 17,
+    "hn_url": "https://news.ycombinator.com/item?id=50794338",
+    "title_ko": "Tesla와 SpaceX, 합병 협상 중단"
+   },
+   {
+    "title": "FreeCAD 26.3 released, moving to three releases a year",
+    "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+    "domain": "github.com",
+    "points": 219,
+    "comments": 122,
+    "hn_url": "https://news.ycombinator.com/item?id=50790663",
+    "title_ko": "FreeCAD 26.3 출시, 연간 3회 릴리스 체제로 전환"
    }
   ]
  },
  "arxiv": {
   "papers": [
    {
-    "title": "UrbanAtlas: An Agentic Vision-Language Model for Spatio-Temporal Reasoning in Dynamic Urban Sensing",
-    "first_author": "Tianhui Liu",
+    "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+    "first_author": "Jaden Park",
+    "n_authors": 4,
+    "cat": "cs.RO",
+    "url": "https://arxiv.org/abs/2612.07980v1",
+    "title_ko": "AOPSI: World Action Models를 위한 Assisted On-Policy Self-Improvement"
+   },
+   {
+    "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+    "first_author": "Raphaël Couronné",
+    "n_authors": 24,
+    "cat": "cs.CR",
+    "url": "https://arxiv.org/abs/2612.07943v1",
+    "title_ko": "PANAME: AI 모델의 개인정보 보호 평가를 위한 오픈소스 라이브러리"
+   },
+   {
+    "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+    "first_author": "Dongwon Kim",
     "n_authors": 7,
-    "cat": "cs.AI",
-    "url": "https://arxiv.org/abs/2612.07530v1",
-    "title_ko": "UrbanAtlas: 동적 도시 센싱에서 시공간 추론을 위한 에이전틱 비전-언어 모델"
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.07941v1",
+    "title_ko": "Denoising Predictive Coding: 엔드투엔드 생성형 월드 모델"
    },
    {
-    "title": "InterLat: Editable and Composable Reasoning Workspaces with Dependency-Driven Local Re-execution",
-    "first_author": "Qun Xu",
-    "n_authors": 2,
-    "cat": "cs.AI",
-    "url": "https://arxiv.org/abs/2612.07510v1",
-    "title_ko": "InterLat: 의존성 기반 로컬 재실행 기능을 갖춘 편집 및 조합 가능한 추론 워크스페이스"
-   },
-   {
-    "title": "CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents",
-    "first_author": "Qun Xu",
-    "n_authors": 2,
-    "cat": "cs.AI",
-    "url": "https://arxiv.org/abs/2612.07503v1",
-    "title_ko": "CORE-MAS: 협업 LLM 에이전트를 위한 반사실적, 작업 인지적 복구 가능 메모리"
-   },
-   {
-    "title": "Three Types of Cost-Aware LLM Routing",
-    "first_author": "Guannan Lai",
+    "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+    "first_author": "Xinyu Guo",
     "n_authors": 4,
     "cat": "cs.AI",
-    "url": "https://arxiv.org/abs/2612.07500v1",
-    "title_ko": "비용 인지형 LLM 라우팅의 세 가지 유형"
+    "url": "https://arxiv.org/abs/2612.07926v1",
+    "title_ko": "UnderPar: Lean 증명 최적화를 위한 예산 제한 LLM 에이전트 하네스"
    },
    {
-    "title": "JoyTwin: Acting While Thinking in Real-Time 3D Games",
-    "first_author": "Xunlan Zhou",
-    "n_authors": 6,
-    "cat": "cs.AI",
-    "url": "https://arxiv.org/abs/2612.07498v1",
-    "title_ko": "JoyTwin: 실시간 3D 게임에서 생각하며 행동하기"
-   },
-   {
-    "title": "Jev-Medical: Evaluating a System-One Model on Medical Multiple-Choice Questions",
-    "first_author": "Xiangyu Zheng",
-    "n_authors": 10,
-    "cat": "cs.AI",
-    "url": "https://arxiv.org/abs/2612.07479v1",
-    "title_ko": "Jev-Medical: 의학 객관식 문제에서 시스템 1 모델 평가하기"
-   },
-   {
-    "title": "CausalNarrative: Benchmarking Counterfactual Reasoning in Large Language Models with Corresponding Rules and Narratives",
-    "first_author": "Bowen Deng",
-    "n_authors": 3,
+    "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+    "first_author": "Amartya Hatua",
+    "n_authors": 1,
     "cat": "cs.CL",
-    "url": "https://arxiv.org/abs/2612.07472v1",
-    "title_ko": "CausalNarrative: 대응하는 규칙 및 서사를 활용한 대형 언어 모델의 반사실적 추론 벤치마킹"
+    "url": "https://arxiv.org/abs/2612.07921v1",
+    "title_ko": "새로운 데이터 모달리티로서의 신경망 아티팩트 워크숍 서식 지침"
    },
    {
-    "title": "Lean-Blockchain Agentic Coding: Certifying Existing Python in Lean 4",
-    "first_author": "Leo Brunswic",
-    "n_authors": 4,
+    "title": "AI Agents Can Self-Govern",
+    "first_author": "Davide Paglieri",
+    "n_authors": 9,
     "cat": "cs.AI",
-    "url": "https://arxiv.org/abs/2612.07467v1",
-    "title_ko": "Lean-Blockchain 에이전틱 코딩: Lean 4에서 기존 Python 검증하기"
+    "url": "https://arxiv.org/abs/2612.07908v1",
+    "title_ko": "AI 에이전트는 자율 규제가 가능하다"
    },
    {
-    "title": "Robot morphology bridges task intent and robot-native action for embodied intelligence",
-    "first_author": "Yunpeng Wang",
-    "n_authors": 13,
+    "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+    "first_author": "Amartya Hatua",
+    "n_authors": 3,
+    "cat": "cs.LG",
+    "url": "https://arxiv.org/abs/2612.07896v1",
+    "title_ko": "Sparse Autoencoder 피처가 활성 부위 토큰 예측에 인과적 영향을 미친다"
+   },
+   {
+    "title": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
+    "first_author": "Jungwon Choi",
+    "n_authors": 2,
+    "cat": "cs.LG",
+    "url": "https://arxiv.org/abs/2612.07894v1",
+    "title_ko": "누락된 모달리티 시나리오에서 강건한 멀티모달 학습을 위한 문맥 인식 생성형 대치"
+   },
+   {
+    "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
+    "first_author": "Yi-Chia Chen",
+    "n_authors": 2,
     "cat": "cs.AI",
-    "url": "https://arxiv.org/abs/2612.07456v1",
-    "title_ko": "로봇 형태학은 체화된 지능을 위해 작업 의도와 로봇 고유의 행동을 연결한다"
+    "url": "https://arxiv.org/abs/2612.07885v1",
+    "title_ko": "최상위 ARC-AGI-2 & 3 에이전트에 은탄환은 없다"
    },
    {
-    "title": "Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents",
-    "first_author": "Guangyuan Wang",
-    "n_authors": 5,
-    "cat": "cs.SE",
-    "url": "https://arxiv.org/abs/2612.07455v1",
-    "title_ko": "안전하고 빠른 자가 진화형 코딩 에이전트를 위한 검증된 경험과 공유된 기술"
+    "title": "General-purpose language models predict variant effects across molecular systems",
+    "first_author": "Yanjie Huang",
+    "n_authors": 12,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.07874v1",
+    "title_ko": "범용 언어 모델은 분자 시스템 전반에 걸친 변이 효과를 예측한다"
    }
   ]
  }
