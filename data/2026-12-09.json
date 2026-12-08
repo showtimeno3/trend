@@ -1,0 +1,318 @@
+{
+ "date": "2026-12-09",
+ "github": {
+  "repos": [
+   {
+    "rank": 1,
+    "name": "VoltAgent/awesome-design-md",
+    "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "lang": "",
+    "stars": 137501,
+    "stars_week": 6680,
+    "desc_ko": "인기 브랜드 디자인 시스템 분석 기반 DESIGN.md 파일 모음. 프로젝트에 파일 하나만 추가하면 코딩 에이전트가 이에 맞는 UI를 생성합니다."
+   },
+   {
+    "rank": 2,
+    "name": "anthropics/formal-math",
+    "desc": "",
+    "lang": "Lean",
+    "stars": 2312,
+    "stars_week": 1039
+   },
+   {
+    "rank": 3,
+    "name": "p-e-w/heretic",
+    "desc": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+    "lang": "Python",
+    "stars": 46433,
+    "stars_week": 2245,
+    "desc_ko": "별도의 학습이 필요 없는 언어 모델 수정: 검열 제거, 저품질 콘텐츠(slop) 억제, 아첨(sycophancy) 감소 등"
+   },
+   {
+    "rank": 4,
+    "name": "jesdga95/basalt",
+    "desc": "Local inference engine optimized for NVIDIA Blackwell",
+    "lang": "C++",
+    "stars": 4567,
+    "stars_week": 1296,
+    "desc_ko": "NVIDIA Blackwell에 최적화된 로컬 추론 엔진"
+   },
+   {
+    "rank": 5,
+    "name": "stablyai/orca",
+    "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "lang": "TypeScript",
+    "stars": 166347,
+    "stars_week": 15894,
+    "desc_ko": "Orca를 사용하면 기존 구독 서비스(예: Claude Code, Grok, Agy, Codex)로 복수의 봇을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다."
+   },
+   {
+    "rank": 6,
+    "name": "andrewyng/openworker",
+    "desc": "",
+    "lang": "Python",
+    "stars": 22155,
+    "stars_week": 2146
+   },
+   {
+    "rank": 7,
+    "name": "magnitudedev/magnitude",
+    "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "lang": "Rust",
+    "stars": 13004,
+    "stars_week": 2079,
+    "desc_ko": "GPU, RAM, SSD에 모델을 분산하여 일반 Mac과 PC에서도 실행되도록 하는 오픈소스 추론 엔진입니다. Apple Silicon, NVIDIA, AMD, Intel 또는 CPU만으로도 작동합니다."
+   },
+   {
+    "rank": 8,
+    "name": "bitcoin/bitcoin",
+    "desc": "Bitcoin Core integration/staging tree",
+    "lang": "C++",
+    "stars": 92221,
+    "stars_week": 1243,
+    "desc_ko": "Bitcoin Core 통합/스테이징 트리"
+   },
+   {
+    "rank": 9,
+    "name": "jundot/omlx",
+    "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "lang": "Python",
+    "stars": 25158,
+    "stars_week": 867,
+    "desc_ko": "Apple Silicon을 위한 연속 배치(continuous batching) 및 SSD 캐싱 기능을 갖춘 LLM 추론 서버 — macOS 메뉴 바에서 관리"
+   },
+   {
+    "rank": 10,
+    "name": "mvanhorn/last30days-skill",
+    "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+    "lang": "Python",
+    "stars": 82380,
+    "stars_week": 3959,
+    "desc_ko": "업계 1위 에이전틱 소셜 검색 엔진. Reddit, X, YouTube, TikTok, HN, Polymarket을 포함한 15개 이상의 소스에서 모든 주제를 조사하는 AI 에이전트 스킬."
+   },
+   {
+    "rank": 11,
+    "name": "kunkundi/crossdesk",
+    "desc": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+    "lang": "C++",
+    "stars": 12744,
+    "stars_week": 2738,
+    "desc_ko": "Web Client 접근을 지원하는 경량 크로스 플랫폼 원격 데스크톱 소프트웨어"
+   },
+   {
+    "rank": 12,
+    "name": "zhouxiaoka/autoclip",
+    "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+    "lang": "Python",
+    "stars": 23348,
+    "stars_week": 3834,
+    "desc_ko": "AutoClip｜오픈소스 OpusClip 대체재 — 로컬 우선 AI 클리핑 & MCP 서버, 구독료 0원. 링크 하나로 원클릭 숏폼 제작. 팟캐스트, 인터뷰, 강의 등 긴 비디오를 자동으로 숏폼 비디오로 잘라내고 자막, 커버 이미지, 게시글 문구를 생성하는 오픈소스 AI 비디오 편집 데스크톱 도구, Douyin, Xiaohongshu, TikTok, Reels 및 YouTube Shorts 지원."
+   },
+   {
+    "rank": 13,
+    "name": "cursor/plugins",
+    "desc": "Cursor plugin specification and official plugins",
+    "lang": "TypeScript",
+    "stars": 22543,
+    "stars_week": 1750,
+    "desc_ko": "Cursor 플러그인 사양 및 공식 플러그인"
+   },
+   {
+    "rank": 14,
+    "name": "cathrynlavery/diagram-design",
+    "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+    "lang": "HTML",
+    "stars": 80788,
+    "stars_week": 4403,
+    "desc_ko": "Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, Pi를 위한 에디토리얼 다이어그램 디자인. 54가지 다이어그램 유형. 자립형 HTML + SVG. 그림자 없음. 조잡한 Mermaid 방식 없음."
+   },
+   {
+    "rank": 15,
+    "name": "Infisical/infisical",
+    "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+    "lang": "TypeScript",
+    "stars": 33373,
+    "stars_week": 1977,
+    "desc_ko": "Infisical은 비밀 정보(secrets), 인증서, 액세스 권한 및 AI Agent를 보호하기 위한 오픈소스 플랫폼입니다."
+   }
+  ]
+ },
+ "hn": {
+  "items": [
+   {
+    "title": "After the Lead Detonation in Iowa",
+    "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+    "domain": "science.org",
+    "points": 197,
+    "comments": 87,
+    "hn_url": "https://news.ycombinator.com/item?id=50814491",
+    "title_ko": "아이오와에서의 납 폭발 사건 이후"
+   },
+   {
+    "title": "Nano Banana 3",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "domain": "blog.google",
+    "points": 744,
+    "comments": 367,
+    "hn_url": "https://news.ycombinator.com/item?id=50810966",
+    "title_ko": "Nano Banana 3"
+   },
+   {
+    "title": "Vega",
+    "url": "https://www.nianticspatial.com/blog/vega",
+    "domain": "nianticspatial.com",
+    "points": 226,
+    "comments": 47,
+    "hn_url": "https://news.ycombinator.com/item?id=50813095",
+    "title_ko": "Vega"
+   },
+   {
+    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+    "domain": "web.eecs.umich.edu",
+    "points": 116,
+    "comments": 29,
+    "hn_url": "https://news.ycombinator.com/item?id=50813672",
+    "title_ko": "Un cri de Cœur chiffré: 암호학 연구를 위한 LLM 사용을 제한하는 것은 옳지 않다"
+   },
+   {
+    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+    "domain": "lesswrong.com",
+    "points": 578,
+    "comments": 439,
+    "hn_url": "https://news.ycombinator.com/item?id=50809071",
+    "title_ko": "도널드 커누스(Donald Knuth)의 강연 “Claude and The Art of Computer Programming”에 대하여"
+   },
+   {
+    "title": "State of AI, 2026",
+    "url": "https://openrouter.ai/state-of-ai/2026",
+    "domain": "openrouter.ai",
+    "points": 254,
+    "comments": 95,
+    "hn_url": "https://news.ycombinator.com/item?id=50810899",
+    "title_ko": "2026년 AI의 현주소"
+   },
+   {
+    "title": "The New Autodidacts",
+    "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
+    "domain": "yalereview.org",
+    "points": 78,
+    "comments": 40,
+    "hn_url": "https://news.ycombinator.com/item?id=50804628",
+    "title_ko": "새로운 독학자들"
+   },
+   {
+    "title": "Life has seven secrets but I can only remember one at a time",
+    "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+    "domain": "experimental-history.com",
+    "points": 160,
+    "comments": 49,
+    "hn_url": "https://news.ycombinator.com/item?id=50810573",
+    "title_ko": "인생에는 7가지 비밀이 있지만 나는 한 번에 하나씩만 기억할 수 있다"
+   },
+   {
+    "title": "Why did big pharmaceutical companies abandon antibiotics?",
+    "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
+    "domain": "construction-physics.com",
+    "points": 55,
+    "comments": 43,
+    "hn_url": "https://news.ycombinator.com/item?id=50773150",
+    "title_ko": "대형 제약회사들은 왜 항생제를 포기했을까?"
+   },
+   {
+    "title": "Local LLM development is here?",
+    "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+    "domain": "blog.klabbet.com",
+    "points": 200,
+    "comments": 229,
+    "hn_url": "https://news.ycombinator.com/item?id=50806994",
+    "title_ko": "로컬 LLM 개발의 시대가 왔는가?"
+   }
+  ]
+ },
+ "arxiv": {
+  "papers": [
+   {
+    "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+    "first_author": "Ananta R. Bhattarai",
+    "n_authors": 4,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.11716v1",
+    "title_ko": "EVATalk: Empirical Variational Autoencoders를 활용한 정확하고 다양한 음성 기반 3D 얼굴 애니메이션 합성"
+   },
+   {
+    "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+    "first_author": "Yujie Guo",
+    "n_authors": 7,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.11717v1",
+    "title_ko": "PointSplatV2: 쿼리 기반 피드포워드 4D 가우시안 재구성"
+   },
+   {
+    "title": "Action Decision Models for Computer Use",
+    "first_author": "Zixian Ma",
+    "n_authors": 14,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.11711v1",
+    "title_ko": "컴퓨터 사용을 위한 행동 결정 모델"
+   },
+   {
+    "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+    "first_author": "Shantanu Jaiswal",
+    "n_authors": 8,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.11710v1",
+    "title_ko": "테스트 시점에 시각적 생성을 어떻게 확장해야 하는가? 깊이, 너비 및 하이브리드 전략"
+   },
+   {
+    "title": "Data-Aware Inductive Miner (Extended Version)",
+    "first_author": "Margarida Ferreira",
+    "n_authors": 4,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.11704v1",
+    "title_ko": "Data-Aware Inductive Miner (확장판)"
+   },
+   {
+    "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+    "first_author": "Liang Yue",
+    "n_authors": 5,
+    "cat": "cs.LG",
+    "url": "https://arxiv.org/abs/2612.11691v1",
+    "title_ko": "모방은 스승의 실수를 가져오고, 선택은 학생 자신의 실수를 고착화한다"
+   },
+   {
+    "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
+    "first_author": "Arjun Rao",
+    "n_authors": 2,
+    "cat": "cs.IR",
+    "url": "https://arxiv.org/abs/2612.11688v1",
+    "title_ko": "맥락 없는 공로: 검색 증강 Text-to-SQL에서의 실행 정확도 재고"
+   },
+   {
+    "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+    "first_author": "Amir Aghdam",
+    "n_authors": 3,
+    "cat": "cs.CL",
+    "url": "https://arxiv.org/abs/2612.11687v1",
+    "title_ko": "MedNav: 근거 기반 수술 절차 코딩을 위한 가이드라인 그래프 탐색"
+   },
+   {
+    "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
+    "first_author": "Surbhi Goel",
+    "n_authors": 5,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.11677v1",
+    "title_ko": "AI 효율적 시장 가설: 앙상블 차익 거래와 모델 단일 재배"
+   },
+   {
+    "title": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models",
+    "first_author": "Omer Haq",
+    "n_authors": 1,
+    "cat": "cs.LG",
+    "url": "https://arxiv.org/abs/2612.11675v1",
+    "title_ko": "HIVE: 협동형 다중 에이전트 언어 모델을 위한 그래프 값 확률적 잠재 기억"
+   }
+  ]
+ }
+}
