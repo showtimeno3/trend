@@ -7,338 +7,348 @@
     "name": "thesysdev/openui",
     "desc": "The Open Standard for Generative UI",
     "lang": "TypeScript",
-    "stars": 22052,
-    "stars_week": 5688,
+    "stars": 22287,
+    "stars_week": 6157,
     "desc_ko": "Generative UI를 위한 개방형 표준"
    },
    {
     "rank": 2,
-    "name": "VoltAgent/awesome-design-md",
-    "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-    "lang": "",
-    "stars": 138119,
-    "stars_week": 7273,
-    "desc_ko": "인기 브랜드 디자인 시스템 분석 기반 DESIGN.md 파일 모음. 프로젝트에 파일 하나만 추가하면 코딩 에이전트가 이에 맞는 UI를 생성합니다."
-   },
-   {
-    "rank": 3,
     "name": "magnitudedev/magnitude",
     "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
     "lang": "Rust",
-    "stars": 14723,
-    "stars_week": 3172,
+    "stars": 15656,
+    "stars_week": 4609,
     "desc_ko": "GPU, RAM, SSD에 모델을 분산하여 일반 Mac과 PC에서도 실행되도록 하는 오픈소스 추론 엔진입니다. Apple Silicon, NVIDIA, AMD, Intel 또는 CPU만으로도 작동합니다."
    },
    {
-    "rank": 4,
+    "rank": 3,
     "name": "jesdga95/basalt",
     "desc": "Local inference engine optimized for NVIDIA Blackwell",
     "lang": "C++",
-    "stars": 5097,
-    "stars_week": 1879,
+    "stars": 5400,
+    "stars_week": 2308,
     "desc_ko": "NVIDIA Blackwell에 최적화된 로컬 추론 엔진"
    },
    {
-    "rank": 5,
+    "rank": 4,
     "name": "andrewyng/openworker",
     "desc": "",
     "lang": "Python",
-    "stars": 22524,
-    "stars_week": 2300
+    "stars": 22739,
+    "stars_week": 2660
+   },
+   {
+    "rank": 5,
+    "name": "VoltAgent/awesome-design-md",
+    "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "lang": "",
+    "stars": 138442,
+    "stars_week": 7360,
+    "desc_ko": "인기 브랜드 디자인 시스템 분석 기반 DESIGN.md 파일 모음. 프로젝트에 파일 하나만 추가하면 코딩 에이전트가 이에 맞는 UI를 생성합니다."
    },
    {
     "rank": 6,
     "name": "Niko1221/Strata",
     "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
     "lang": "C++",
-    "stars": 58793,
-    "stars_week": 8036,
+    "stars": 59381,
+    "stars_week": 8593,
     "desc_ko": "모든 소비자용 하드웨어에서 작동하는 대형 AI 모델: Windows / Linux / Mac용 원클릭 설치. Strata 추론 엔진은 모든 Intel, AMD, Nvidia 및 Apple 하드웨어를 지원합니다."
    },
    {
     "rank": 7,
-    "name": "stablyai/orca",
-    "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-    "lang": "TypeScript",
-    "stars": 169303,
-    "stars_week": 17137,
-    "desc_ko": "Orca를 사용하면 기존 구독 서비스(예: Claude Code, Grok, Agy, Codex)로 복수의 봇을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다."
-   },
-   {
-    "rank": 8,
-    "name": "jundot/omlx",
-    "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-    "lang": "Python",
-    "stars": 25274,
-    "stars_week": 1007,
-    "desc_ko": "Apple Silicon을 위한 연속 배치(continuous batching) 및 SSD 캐싱 기능을 갖춘 LLM 추론 서버 — macOS 메뉴 바에서 관리"
-   },
-   {
-    "rank": 9,
     "name": "bitcoin/bitcoin",
     "desc": "Bitcoin Core integration/staging tree",
     "lang": "C++",
-    "stars": 92272,
-    "stars_week": 1486,
+    "stars": 92295,
+    "stars_week": 1541,
     "desc_ko": "Bitcoin Core 통합/스테이징 트리"
+   },
+   {
+    "rank": 8,
+    "name": "stablyai/orca",
+    "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "lang": "TypeScript",
+    "stars": 171328,
+    "stars_week": 17969,
+    "desc_ko": "Orca를 사용하면 기존 구독 서비스(예: Claude Code, Grok, Agy, Codex)로 복수의 봇을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다."
+   },
+   {
+    "rank": 9,
+    "name": "jundot/omlx",
+    "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "lang": "Python",
+    "stars": 25327,
+    "stars_week": 1097,
+    "desc_ko": "Apple Silicon을 위한 연속 배치(continuous batching) 및 SSD 캐싱 기능을 갖춘 LLM 추론 서버 — macOS 메뉴 바에서 관리"
    },
    {
     "rank": 10,
     "name": "Infisical/infisical",
     "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
     "lang": "TypeScript",
-    "stars": 33513,
-    "stars_week": 2408,
+    "stars": 33576,
+    "stars_week": 2562,
     "desc_ko": "Infisical은 비밀 정보(secrets), 인증서, 액세스 권한 및 AI Agent를 보호하기 위한 오픈소스 플랫폼입니다."
    },
    {
     "rank": 11,
-    "name": "anthropics/formal-math",
-    "desc": "",
-    "lang": "Lean",
-    "stars": 2374,
-    "stars_week": 804
+    "name": "laravel/rust",
+    "desc": "Laravel Rust is a full-stack web framework for ambitious applications.",
+    "lang": "TypeScript",
+    "stars": 3048,
+    "stars_week": 987,
+    "desc_ko": "Laravel Rust는 야심 찬 애플리케이션을 위한 풀스택 웹 프레임워크입니다."
    },
    {
     "rank": 12,
-    "name": "cursor/plugins",
-    "desc": "Cursor plugin specification and official plugins",
-    "lang": "TypeScript",
-    "stars": 22750,
-    "stars_week": 1782,
-    "desc_ko": "Cursor 플러그인 사양 및 공식 플러그인"
+    "name": "laravel/rust-framework",
+    "desc": "Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.",
+    "lang": "Rust",
+    "stars": 1177,
+    "stars_week": 366,
+    "desc_ko": "Laravel은 야심 찬 애플리케이션을 구축하기 위한 웹 애플리케이션 프레임워크입니다. 이것은 Rust로 구현된 프레임워크입니다."
    },
    {
     "rank": 13,
     "name": "ArnasDon/wacrm",
     "desc": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
     "lang": "TypeScript",
-    "stars": 4087,
-    "stars_week": 1051,
+    "stars": 4212,
+    "stars_week": 1118,
     "desc_ko": "WhatsApp용 셀프 호스팅 가능 CRM 템플릿 — 공유 수신함, 연락처, 영업 파이프라인, 브로드캐스트 및 노코드 자동화. 포크하고, 브랜딩하고, 직접 호스팅하세요."
    },
    {
     "rank": 14,
-    "name": "tt-a1i/archify",
-    "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-    "lang": "JavaScript",
-    "stars": 106862,
-    "stars_week": 4283,
-    "desc_ko": "모든 아이디어, 계획 또는 코드베이스를 대화형 다이어그램이나 한 페이지 답변으로 변환하세요: 10가지 다이어그램 유형, 아키텍처 진단, 스토리 비디오 및 PR 워크스루. Claude Code, Codex, Cursor 등을 위한 Agent Skill."
+    "name": "BitterSecurity/Decepticon",
+    "desc": "Autonomous Hacking Agent for Red Team",
+    "lang": "Python",
+    "stars": 10377,
+    "stars_week": 2642,
+    "desc_ko": "Red Team을 위한 자율 해킹 에이전트"
    },
    {
     "rank": 15,
-    "name": "mvanhorn/last30days-skill",
-    "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-    "lang": "Python",
-    "stars": 82815,
-    "stars_week": 3692,
-    "desc_ko": "업계 1위 에이전틱 소셜 검색 엔진. Reddit, X, YouTube, TikTok, HN, Polymarket을 포함한 15개 이상의 소스에서 모든 주제를 조사하는 AI 에이전트 스킬."
+    "name": "cursor/plugins",
+    "desc": "Cursor plugin specification and official plugins",
+    "lang": "TypeScript",
+    "stars": 22926,
+    "stars_week": 1758,
+    "desc_ko": "Cursor 플러그인 사양 및 공식 플러그인"
    },
    {
     "rank": 16,
-    "name": "figma/mcp-server-guide",
-    "desc": "A guide on how to use the Figma MCP server",
+    "name": "unslothai/unsloth",
+    "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
     "lang": "Python",
-    "stars": 2526,
-    "stars_week": 256,
-    "desc_ko": "Figma MCP 서버 사용 방법에 대한 가이드"
+    "stars": 83086,
+    "stars_week": 2189,
+    "desc_ko": "LLM 및 diffusion 모델을 실행하고 훈련하기 위한 로컬 UI. GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX 등을 지원합니다."
    },
    {
     "rank": 17,
-    "name": "Asymptote-Labs/agent-beacon",
-    "desc": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
-    "lang": "Go",
-    "stars": 4345,
-    "stars_week": 604,
-    "desc_ko": "AI 에이전트를 위한 크로스 하네스, 자가 개선 메모리 레이어. 커뮤니티에 참여하세요: https://discord.com/invite/zdNChS2fBu"
+    "name": "tt-a1i/archify",
+    "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+    "lang": "JavaScript",
+    "stars": 107200,
+    "stars_week": 4378,
+    "desc_ko": "모든 아이디어, 계획 또는 코드베이스를 대화형 다이어그램이나 한 페이지 답변으로 변환하세요: 10가지 다이어그램 유형, 아키텍처 진단, 스토리 비디오 및 PR 워크스루. Claude Code, Codex, Cursor 등을 위한 Agent Skill."
    },
    {
     "rank": 18,
-    "name": "kunkundi/crossdesk",
-    "desc": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
-    "lang": "C++",
-    "stars": 13064,
-    "stars_week": 2514,
-    "desc_ko": "Web Client 접근을 지원하는 경량 크로스 플랫폼 원격 데스크톱 소프트웨어"
+    "name": "figma/mcp-server-guide",
+    "desc": "A guide on how to use the Figma MCP server",
+    "lang": "Python",
+    "stars": 2548,
+    "stars_week": 268,
+    "desc_ko": "Figma MCP 서버 사용 방법에 대한 가이드"
+   },
+   {
+    "rank": 19,
+    "name": "langbot-app/LangBot",
+    "desc": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+    "lang": "Python",
+    "stars": 21075,
+    "stars_week": 1119,
+    "desc_ko": "에이전트형 IM 봇 구축을 위한 프로덕션급 플랫폼 - 상용급 다중 플랫폼 지능형 봇 개발 플랫폼 / Workflow, Agent, 지식 베이스 오케스트레이션, 플러그인 시스템 / Discord / Slack / LINE / Telegram / WeChat(기업용 WeChat, 企微 지능형 봇, 공식 계정) / Feishu / DingTalk / QQ / Matrix용 봇 (예: ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica와 연동)"
    }
   ]
  },
  "hn": {
   "items": [
    {
+    "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+    "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+    "domain": "blog.cloudflare.com",
+    "points": 175,
+    "comments": 95,
+    "hn_url": "https://news.ycombinator.com/item?id=50836021",
+    "title_ko": "Cloudflare의 벨기에 내 1.1.1.1 강제 철수"
+   },
+   {
+    "title": "Run iOS 27 as an App on Android",
+    "url": "https://github.com/tiann/iDroid",
+    "domain": "github.com",
+    "points": 310,
+    "comments": 115,
+    "hn_url": "https://news.ycombinator.com/item?id=50833569",
+    "title_ko": "Android에서 iOS 27을 앱으로 실행하기"
+   },
+   {
+    "title": "Apple tests locking iPhone apps over missed device payments",
+    "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+    "domain": "geekspin.co",
+    "points": 28,
+    "comments": 22,
+    "hn_url": "https://news.ycombinator.com/item?id=50835942",
+    "title_ko": "Apple, 기기 대금 미납 시 iPhone 앱을 잠그는 기능 테스트"
+   },
+   {
     "title": "The internet needs new locks. Don't let NSA pick them",
     "url": "https://soghoian.net/blog/internet-needs-new-locks/",
     "domain": "soghoian.net",
-    "points": 584,
-    "comments": 173,
+    "points": 1115,
+    "comments": 433,
     "hn_url": "https://news.ycombinator.com/item?id=50826306",
     "title_ko": "인터넷에는 새로운 자물쇠가 필요합니다. NSA가 자물쇠를 따게 두지 마세요."
    },
    {
-    "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
-    "url": "https://olo-desktop.com/",
-    "domain": "olo-desktop.com",
-    "points": 112,
-    "comments": 50,
-    "hn_url": "https://news.ycombinator.com/item?id=50829167",
-    "title_ko": "Olo – BeOS의 정신을 계승한 Linux용 전체 데스크톱 환경"
-   },
-   {
-    "title": "After Oakland installed classroom air purifiers, kids missed less school",
-    "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
-    "domain": "oaklandside.org",
-    "points": 139,
-    "comments": 66,
-    "hn_url": "https://news.ycombinator.com/item?id=50828982",
-    "title_ko": "오클랜드가 교실에 공기청정기를 설치한 후, 아이들의 결석이 줄었습니다."
-   },
-   {
-    "title": "HashiCorp has identified unauthorized access to HCP Terraform",
-    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
-    "domain": "discuss.hashicorp.com",
-    "points": 349,
-    "comments": 113,
-    "hn_url": "https://news.ycombinator.com/item?id=50825254",
-    "title_ko": "HashiCorp가 HCP Terraform에 대한 무단 접근을 확인했습니다."
-   },
-   {
-    "title": "How much water and electricity does AI use?",
-    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-    "domain": "openai.com",
-    "points": 83,
-    "comments": 110,
-    "hn_url": "https://news.ycombinator.com/item?id=50828791",
-    "title_ko": "AI는 물과 전기를 얼마나 사용할까?"
-   },
-   {
-    "title": "Theta – A foundation model trained on neural network weights directly",
-    "url": "https://weightspacelabs.ai/theta/",
-    "domain": "weightspacelabs.ai",
-    "points": 452,
-    "comments": 155,
-    "hn_url": "https://news.ycombinator.com/item?id=50823377",
-    "title_ko": "Theta – 신경망 가중치를 직접 학습한 파운데이션 모델"
-   },
-   {
-    "title": "Last Boring Slide",
-    "url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
-    "domain": "claude.ai",
-    "points": 60,
+    "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+    "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+    "domain": "rollingstone.com",
+    "points": 98,
     "comments": 53,
-    "hn_url": "https://news.ycombinator.com/item?id=50829626",
-    "title_ko": "마지막 지루한 슬라이드"
+    "hn_url": "https://news.ycombinator.com/item?id=50817238",
+    "title_ko": "Vevo가 운영을 종료하지만, 뮤직비디오는 그대로 유지됩니다"
    },
    {
-    "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
-    "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
-    "domain": "theregister.com",
-    "points": 277,
-    "comments": 84,
-    "hn_url": "https://news.ycombinator.com/item?id=50827884",
-    "title_ko": "유럽이 미국 기술을 경계함에 따라 LibreOffice 다운로드와 기부금이 급증하고 있습니다."
+    "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+    "url": "https://github.com/facebookresearch/universal-brain",
+    "domain": "github.com",
+    "points": 241,
+    "comments": 137,
+    "hn_url": "https://news.ycombinator.com/item?id=50832741",
+    "title_ko": "Meta의 Universal Brain Model: 5개의 뇌 기기를 위한 하나의 인코더, 113,000시간"
    },
    {
-    "title": "Proofs for Free",
-    "url": "https://elm-lang.org/news/proofs-for-free",
-    "domain": "elm-lang.org",
-    "points": 139,
-    "comments": 41,
-    "hn_url": "https://news.ycombinator.com/item?id=50826406",
-    "title_ko": "무료 증명"
+    "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+    "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+    "domain": "ollyconn.com",
+    "points": 26,
+    "comments": 8,
+    "hn_url": "https://news.ycombinator.com/item?id=50835309",
+    "title_ko": "Claude와의 러버덕 상담으로 모든 장벽을 넘어 7달러로 Google WiFi 퍽 6개의 벽돌 상태 해제하기"
    },
    {
-    "title": "GPUI Has Its Own Repository",
-    "url": "https://zed.dev/blog/gpui-own-repository",
-    "domain": "zed.dev",
-    "points": 93,
-    "comments": 16,
-    "hn_url": "https://news.ycombinator.com/item?id=50827147",
-    "title_ko": "GPUI가 자체 리포지토리를 갖게 되었습니다."
+    "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+    "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+    "domain": "blog.bosscher.ch",
+    "points": 188,
+    "comments": 55,
+    "hn_url": "https://news.ycombinator.com/item?id=50807851",
+    "title_ko": "RAMpocalypse에서 살아남기: Linux에서의 swap, zram 및 zswap"
+   },
+   {
+    "title": "Stolen ebike recovery, the FLIT way",
+    "url": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
+    "domain": "flit.bike",
+    "points": 25,
+    "comments": 20,
+    "hn_url": "https://news.ycombinator.com/item?id=50835779",
+    "title_ko": "도난당한 전기 자전거를 되찾는 FLIT 방식"
+   },
+   {
+    "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+    "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+    "domain": "fortiguard.com",
+    "points": 185,
+    "comments": 39,
+    "hn_url": "https://news.ycombinator.com/item?id=50831882",
+    "title_ko": "Fortinet, 실제 공격에 악용된 FortiManager 인증 우회 취약점 확인 (CVSS 9.6)"
    }
   ]
  },
  "arxiv": {
   "papers": [
    {
-    "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
-    "first_author": "Jiaqi Li",
-    "n_authors": 10,
-    "cat": "cs.CL",
-    "url": "https://arxiv.org/abs/2612.13684v1",
-    "title_ko": "AmphionLive: 오픈소스 Full-Duplex 음성 상호작용 에이전트"
-   },
-   {
-    "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
-    "first_author": "Niladri Shekhar Dutt",
-    "n_authors": 4,
-    "cat": "cs.CV",
-    "url": "https://arxiv.org/abs/2612.13678v1",
-    "title_ko": "Program2Video: 제어 가능한 비디오 생성을 위한 통합 어휘로서의 시각적 프로그램"
-   },
-   {
-    "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
-    "first_author": "Yaoyin Zhang",
-    "n_authors": 7,
-    "cat": "cs.AI",
-    "url": "https://arxiv.org/abs/2612.13675v1",
-    "title_ko": "OSCP: 에이전트 강화 학습을 위한 순서화된 상태 변화 예측"
-   },
-   {
-    "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
-    "first_author": "Laurentiu-Georgian Vasilescu",
-    "n_authors": 3,
-    "cat": "cs.LG",
-    "url": "https://arxiv.org/abs/2612.13673v1",
-    "title_ko": "AI 에이전트의 설득 및 협상 방식 측정: 전략적 대화의 결과 기반 프로세스 평가"
-   },
-   {
-    "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
-    "first_author": "Sweta Jena",
-    "n_authors": 7,
-    "cat": "cs.AI",
-    "url": "https://arxiv.org/abs/2612.13645v1",
-    "title_ko": "추론 시점의 로봇 행동 제어: Vision Language Action Model에서의 가중치 기반 SAE 스티어링"
-   },
-   {
-    "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
-    "first_author": "Donggang Li",
-    "n_authors": 7,
-    "cat": "cs.CV",
-    "url": "https://arxiv.org/abs/2612.13637v1",
-    "title_ko": "FORGE-Bench: 산업용 비디오 생성을 위한 공장 지향적 추론 및 생성 평가"
-   },
-   {
-    "title": "Safe Deployment-Time Learning from Untrusted Users",
-    "first_author": "Derda Kaymak",
-    "n_authors": 2,
-    "cat": "cs.LG",
-    "url": "https://arxiv.org/abs/2612.13633v1",
-    "title_ko": "신뢰할 수 없는 사용자로부터의 안전한 배포 시점 학습"
-   },
-   {
-    "title": "Noise Schedule Tuning for Flow Matching",
-    "first_author": "Maria-Florina Balcan",
+    "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+    "first_author": "Yunjae Won",
     "n_authors": 4,
     "cat": "cs.LG",
-    "url": "https://arxiv.org/abs/2612.13634v1",
-    "title_ko": "Flow Matching을 위한 노이즈 스케줄 튜닝"
+    "url": "https://arxiv.org/abs/2612.15491v1",
+    "title_ko": "단계별로 실패하기: 신뢰할 수 있는 더 나쁜 교사를 통한 더 뛰어난 대조 증류"
    },
    {
-    "title": "Not All Errors Are Final: Hallucination Mitigation as Trajectory Search in Diffusion Language Models",
-    "first_author": "Sike Xiang",
-    "n_authors": 5,
-    "cat": "cs.CL",
-    "url": "https://arxiv.org/abs/2612.13589v1",
-    "title_ko": "모든 오류가 최종적인 것은 아니다: Diffusion Language Model에서 궤적 탐색을 통한 환각 완화"
-   },
-   {
-    "title": "Reference-Free Skill-Based Self-Evolution for Professional Work",
-    "first_author": "Ziru Chen",
+    "title": "On the science of autonomous research and discovery I",
+    "first_author": "Tianze Jiang",
     "n_authors": 8,
     "cat": "cs.AI",
-    "url": "https://arxiv.org/abs/2612.13587v1",
-    "title_ko": "전문 작업을 위한 레퍼런스 프리 스킬 기반 자가 진화"
+    "url": "https://arxiv.org/abs/2612.15488v1",
+    "title_ko": "자율적 연구 및 발견의 과학에 대하여 I"
+   },
+   {
+    "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+    "first_author": "Congrong Xu",
+    "n_authors": 3,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.15487v1",
+    "title_ko": "AHa-3D: 에이전트형 Real2Sim을 위한 3D 기반 피드백 및 개선 루프"
+   },
+   {
+    "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+    "first_author": "Nidhal Jegham",
+    "n_authors": 4,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.15475v1",
+    "title_ko": "CLEER-Text: 프루닝된 프록시로부터 폐쇄형 모델 추론 에너지를 추정하기 위한 실증적 프레임워크"
+   },
+   {
+    "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+    "first_author": "Hongzhou Lin",
+    "n_authors": 2,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.15466v1",
+    "title_ko": "증명인가 편법인가? 편법은 전염성이 높지만, 지능은 그렇지 않다"
+   },
+   {
+    "title": "Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization",
+    "first_author": "Weibo Gao",
+    "n_authors": 3,
+    "cat": "cs.LG",
+    "url": "https://arxiv.org/abs/2612.15448v1",
+    "title_ko": "제약이 있는 다목적 최적화를 위한 일반화 가능한 최적화기 사전 학습"
+   },
+   {
+    "title": "Training LLMs to Guide Research by Studying AI Research Papers",
+    "first_author": "Yuxiao Qu",
+    "n_authors": 5,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.15445v1",
+    "title_ko": "AI 연구 논문 학습을 통해 연구를 지도하도록 LLM 훈련하기"
+   },
+   {
+    "title": "One-Step Feature Learning in Two-Layer Networks: Polynomial Features",
+    "first_author": "Ethan Young",
+    "n_authors": 3,
+    "cat": "stat.ML",
+    "url": "https://arxiv.org/abs/2612.15423v1",
+    "title_ko": "2계층 네트워크에서의 단계별 특징 학습: 다항식 특징"
+   },
+   {
+    "title": "When English Says Only \"You\": Script and Social Register in LLM Generation",
+    "first_author": "Madhu Sudhan Rao Beesetty",
+    "n_authors": 3,
+    "cat": "cs.CL",
+    "url": "https://arxiv.org/abs/2612.15419v1",
+    "title_ko": "영어가 \"You\"라고만 말할 때: LLM 생성에서의 스크립트와 사회적 레지스터"
+   },
+   {
+    "title": "From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail",
+    "first_author": "Sourish Dey",
+    "n_authors": 1,
+    "cat": "cs.LG",
+    "url": "https://arxiv.org/abs/2612.15411v1",
+    "title_ko": "예측에서 결정으로: 소매업 내 대화형 개입 분석을 위한 인과적 에이전트 프레임워크"
    }
   ]
  }
