@@ -7,8 +7,8 @@
     "name": "magnitudedev/magnitude",
     "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
     "lang": "Rust",
-    "stars": 17537,
-    "stars_week": 6347,
+    "stars": 17972,
+    "stars_week": 7587,
     "desc_ko": "GPU, RAM, SSD에 모델을 분산하여 일반 Mac과 PC에서도 실행되도록 하는 오픈소스 추론 엔진입니다. Apple Silicon, NVIDIA, AMD, Intel 또는 CPU만으로도 작동합니다."
    },
    {
@@ -16,246 +16,237 @@
     "name": "jesdga95/basalt",
     "desc": "Local inference engine optimized for NVIDIA Blackwell",
     "lang": "C++",
-    "stars": 6098,
-    "stars_week": 2859,
+    "stars": 6276,
+    "stars_week": 3232,
     "desc_ko": "NVIDIA Blackwell에 최적화된 로컬 추론 엔진"
    },
    {
     "rank": 3,
-    "name": "thesysdev/openui",
-    "desc": "The Open Standard for Generative UI",
-    "lang": "TypeScript",
-    "stars": 22763,
-    "stars_week": 5893,
-    "desc_ko": "Generative UI를 위한 개방형 표준"
-   },
-   {
-    "rank": 4,
-    "name": "Niko1221/Strata",
-    "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-    "lang": "C++",
-    "stars": 60656,
-    "stars_week": 9398,
-    "desc_ko": "모든 소비자용 하드웨어에서 작동하는 대형 AI 모델: Windows / Linux / Mac용 원클릭 설치. Strata 추론 엔진은 모든 Intel, AMD, Nvidia 및 Apple 하드웨어를 지원합니다."
-   },
-   {
-    "rank": 5,
-    "name": "andrewyng/openworker",
-    "desc": "",
-    "lang": "Python",
-    "stars": 23196,
-    "stars_week": 2909
-   },
-   {
-    "rank": 6,
-    "name": "VoltAgent/awesome-design-md",
-    "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-    "lang": "",
-    "stars": 139170,
-    "stars_week": 6790,
-    "desc_ko": "인기 브랜드 디자인 시스템 분석 기반 DESIGN.md 파일 모음. 프로젝트에 파일 하나만 추가하면 코딩 에이전트가 이에 맞는 UI를 생성합니다."
-   },
-   {
-    "rank": 7,
     "name": "BitterSecurity/Decepticon",
     "desc": "Autonomous Hacking Agent for Red Team",
     "lang": "Python",
-    "stars": 11022,
-    "stars_week": 3337,
+    "stars": 11158,
+    "stars_week": 3748,
     "desc_ko": "Red Team을 위한 자율 해킹 에이전트"
    },
    {
-    "rank": 8,
-    "name": "jundot/omlx",
-    "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "rank": 4,
+    "name": "langbot-app/LangBot",
+    "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
     "lang": "Python",
-    "stars": 25476,
-    "stars_week": 1179,
-    "desc_ko": "Apple Silicon을 위한 연속 배치(continuous batching) 및 SSD 캐싱 기능을 갖춘 LLM 추론 서버 — macOS 메뉴 바에서 관리"
+    "stars": 23522,
+    "stars_week": 3346,
+    "desc_ko": "채팅에서 작동하는 AI agent - 대화 속에서 AI가 일하도록 지원 / 워크플로우, Agent, 지식베이스 편성, 플러그인 시스템 / Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix용 봇 (예: ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica 연동)"
    },
    {
-    "rank": 9,
+    "rank": 5,
+    "name": "thesysdev/openui",
+    "desc": "The Open Standard for Generative UI",
+    "lang": "TypeScript",
+    "stars": 22940,
+    "stars_week": 5928,
+    "desc_ko": "Generative UI를 위한 개방형 표준"
+   },
+   {
+    "rank": 6,
+    "name": "Niko1221/Strata",
+    "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "lang": "C++",
+    "stars": 61082,
+    "stars_week": 9831,
+    "desc_ko": "모든 소비자용 하드웨어에서 작동하는 대형 AI 모델: Windows / Linux / Mac용 원클릭 설치. Strata 추론 엔진은 모든 Intel, AMD, Nvidia 및 Apple 하드웨어를 지원합니다."
+   },
+   {
+    "rank": 7,
+    "name": "andrewyng/openworker",
+    "desc": "",
+    "lang": "Python",
+    "stars": 23264,
+    "stars_week": 2919
+   },
+   {
+    "rank": 8,
     "name": "Infisical/infisical",
     "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
     "lang": "TypeScript",
-    "stars": 33767,
-    "stars_week": 2610,
+    "stars": 33822,
+    "stars_week": 2684,
     "desc_ko": "Infisical은 비밀 정보(secrets), 인증서, 액세스 권한 및 AI Agent를 보호하기 위한 오픈소스 플랫폼입니다."
    },
    {
-    "rank": 10,
-    "name": "langbot-app/LangBot",
-    "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-    "lang": "Python",
-    "stars": 23001,
-    "stars_week": 1916,
-    "desc_ko": "채팅에서 작동하는 AI agent - AI가 대화 속에서 일하게 만들기 / Workflow, Agent, 지식베이스 오케스트레이션, 플러그인 시스템 / Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix용 봇 (예: ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica와 연동)"
-   },
-   {
-    "rank": 11,
-    "name": "ArnasDon/wacrm",
-    "desc": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
-    "lang": "TypeScript",
-    "stars": 4395,
-    "stars_week": 1372,
-    "desc_ko": "WhatsApp용 셀프 호스팅 가능 CRM 템플릿 — 공유 수신함, 연락처, 영업 파이프라인, 브로드캐스트 및 노코드 자동화. 포크하고, 브랜딩하고, 직접 호스팅하세요."
-   },
-   {
-    "rank": 12,
+    "rank": 9,
     "name": "stablyai/orca",
     "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "lang": "TypeScript",
-    "stars": 175700,
-    "stars_week": 18651,
+    "stars": 176863,
+    "stars_week": 19578,
     "desc_ko": "Orca를 사용하면 기존 구독 서비스(예: Claude Code, Grok, Agy, Codex)로 복수의 봇을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다."
    },
    {
+    "rank": 10,
+    "name": "mksglu/context-mode",
+    "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "lang": "JavaScript",
+    "stars": 37390,
+    "stars_week": 1630,
+    "desc_ko": "코딩 agent의 컨텍스트 윈도우에서 도구 출력 결과를 제외해주는 무료 로컬 플러그인. 샌드박스 및 SQLite FTS5 검색으로 컨텍스트 바이트 99% 감소. Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI 및 4개 이상의 agent 지원. 텔레메트리 수집 없음."
+   },
+   {
+    "rank": 11,
+    "name": "jundot/omlx",
+    "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "lang": "Python",
+    "stars": 25535,
+    "stars_week": 1236,
+    "desc_ko": "Apple Silicon을 위한 연속 배치(continuous batching) 및 SSD 캐싱 기능을 갖춘 LLM 추론 서버 — macOS 메뉴 바에서 관리"
+   },
+   {
+    "rank": 12,
+    "name": "VoltAgent/awesome-design-md",
+    "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "lang": "",
+    "stars": 139408,
+    "stars_week": 6685,
+    "desc_ko": "인기 브랜드 디자인 시스템 분석 기반 DESIGN.md 파일 모음. 프로젝트에 파일 하나만 추가하면 코딩 에이전트가 이에 맞는 UI를 생성합니다."
+   },
+   {
     "rank": 13,
-    "name": "bitcoin/bitcoin",
-    "desc": "Bitcoin Core integration/staging tree",
-    "lang": "C++",
-    "stars": 92358,
-    "stars_week": 1566,
-    "desc_ko": "Bitcoin Core 통합/스테이징 트리"
+    "name": "PurpleDoubleD/locally-uncensored",
+    "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+    "lang": "TypeScript",
+    "stars": 8060,
+    "stars_week": 3083,
+    "desc_ko": "데스크톱을 위한 올인원 로컬 AI 스튜디오: 하나의 무료 오픈 소스 앱에서 채팅, 이미지 및 비디오 생성, 코딩 agent를 모두 제공합니다. Windows 및 Linux 지원. Docker, 터미널, 클라우드 필요 없음."
    },
    {
     "rank": 14,
-    "name": "jackwener/OpenCLI",
-    "desc": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-    "lang": "JavaScript",
-    "stars": 33165,
-    "stars_week": 1540,
-    "desc_ko": "어떤 웹사이트든 CLI로 만들고 AI 에이전트(Claude Code, Cursor, MCP)를 위해 로그인된 Chrome을 자동화하세요. 170개 이상의 내장 사이트 어댑터 + 일반 브라우저 프리미티브 제공."
-   },
-   {
-    "rank": 15,
     "name": "unslothai/unsloth",
     "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
     "lang": "Python",
-    "stars": 83400,
-    "stars_week": 2496,
+    "stars": 83550,
+    "stars_week": 2539,
     "desc_ko": "LLM 및 diffusion 모델을 실행하고 훈련하기 위한 로컬 UI. GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX 등을 지원합니다."
    },
    {
+    "rank": 15,
+    "name": "bitcoin/bitcoin",
+    "desc": "Bitcoin Core integration/staging tree",
+    "lang": "C++",
+    "stars": 92372,
+    "stars_week": 1547,
+    "desc_ko": "Bitcoin Core 통합/스테이징 트리"
+   },
+   {
     "rank": 16,
-    "name": "ethanplusai/sellbird",
-    "desc": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
-    "lang": "Python",
-    "stars": 10597,
-    "stars_week": 2255,
-    "desc_ko": "Sellbird (구 Harvey): 사용 중인 Claude 또는 ChatGPT 요금제에서 실행되는 오픈소스 아웃리치 플랫폼입니다. 기업과 의사결정자를 찾고, 이메일을 검증하며, 개인화된 콜드 이메일을 작성하여 발송하고 답장까지 처리합니다."
+    "name": "koala73/worldmonitor",
+    "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "lang": "TypeScript",
+    "stars": 93213,
+    "stars_week": 1372,
+    "desc_ko": "오픈소스 실시간 글로벌 인텔리전스 대시보드, REST API 및 MCP 서버 — 실시간 지정학, 분쟁, 해운 요충지, 시장, 국가 리스크 정보 제공."
    },
    {
     "rank": 17,
-    "name": "dmtrKovalenko/fframes",
-    "desc": "programmatic video rendering framework that is actually fast",
-    "lang": "Rust",
-    "stars": 6770,
-    "stars_week": 1789,
-    "desc_ko": "실제로 빠른 프로그래밍 방식 비디오 렌더링 프레임워크"
-   },
-   {
-    "rank": 18,
-    "name": "figma/mcp-server-guide",
-    "desc": "A guide on how to use the Figma MCP server",
-    "lang": "Python",
-    "stars": 2602,
-    "stars_week": 304,
-    "desc_ko": "Figma MCP 서버 사용 방법에 대한 가이드"
+    "name": "ArnasDon/wacrm",
+    "desc": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+    "lang": "TypeScript",
+    "stars": 4445,
+    "stars_week": 1497,
+    "desc_ko": "WhatsApp용 셀프 호스팅 가능 CRM 템플릿 — 공유 수신함, 연락처, 영업 파이프라인, 브로드캐스트 및 노코드 자동화. 포크하고, 브랜딩하고, 직접 호스팅하세요."
    }
   ]
  },
  "hn": {
   "items": [
    {
+    "title": "Search smuggling: AI rigs its research to prove its point",
+    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+    "domain": "danshapiro.com",
+    "points": 192,
+    "comments": 58,
+    "hn_url": "https://news.ycombinator.com/item?id=50863065",
+    "title_ko": "검색 편향 조작(Search smuggling): 자신의 주장을 입증하기 위해 조사 과정을 조작하는 AI"
+   },
+   {
     "title": "GPT-6.3 Astra",
     "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
     "domain": "openai.com",
-    "points": 901,
-    "comments": 514,
+    "points": 1511,
+    "comments": 821,
     "hn_url": "https://news.ycombinator.com/item?id=50857431",
     "title_ko": "GPT-6.3 Astra"
    },
    {
-    "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-    "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
-    "domain": "blog.projectnightcrawler.dev",
-    "points": 410,
-    "comments": 197,
-    "hn_url": "https://news.ycombinator.com/item?id=50856761",
-    "title_ko": "14개의 Windows 제로데이를 공개한 연구자 MSNightmare, 사망한 것으로 전해져"
+    "title": "Notes on the TRACE Act",
+    "url": "https://neilmacintyre.com/posts/trace-act/",
+    "domain": "neilmacintyre.com",
+    "points": 154,
+    "comments": 52,
+    "hn_url": "https://news.ycombinator.com/item?id=50862859",
+    "title_ko": "TRACE Act에 관한 메모"
+   },
+   {
+    "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+    "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+    "domain": "lakefs.io",
+    "points": 17,
+    "comments": 7,
+    "hn_url": "https://news.ycombinator.com/item?id=50864368",
+    "title_ko": "LakeFS, MLPerf Storage에서 Amazon S3용 Mountpoint보다 뛰어난 성능 달성"
+   },
+   {
+    "title": "Show HN: Building a Peer to Peer \"Internet\"",
+    "url": "https://github.com/plainprince/pwb",
+    "domain": "github.com",
+    "points": 12,
+    "comments": 2,
+    "hn_url": "https://news.ycombinator.com/item?id=50864434",
+    "title_ko": "Show HN: 피어 투 피어(P2P) \"인터넷\" 만들기"
+   },
+   {
+    "title": "How Diplomats See the World",
+    "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+    "domain": "asteriskmag.com",
+    "points": 309,
+    "comments": 69,
+    "hn_url": "https://news.ycombinator.com/item?id=50861500",
+    "title_ko": "외교관들은 세상을 어떻게 바라보는가"
+   },
+   {
+    "title": "Cosmopolitan v5.0",
+    "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+    "domain": "github.com",
+    "points": 321,
+    "comments": 75,
+    "hn_url": "https://news.ycombinator.com/item?id=50860580",
+    "title_ko": "Cosmopolitan v5.0"
+   },
+   {
+    "title": "Show HN: I built a retro game console for my kids",
+    "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+    "domain": "simedw.com",
+    "points": 281,
+    "comments": 64,
+    "hn_url": "https://news.ycombinator.com/item?id=50838363",
+    "title_ko": "Show HN: 아이들을 위해 레트로 게임 콘솔을 만들었습니다"
    },
    {
     "title": "Portable Markdown – A PDF Alternative",
     "url": "https://portablemarkdown.com",
     "domain": "portablemarkdown.com",
-    "points": 77,
-    "comments": 34,
+    "points": 437,
+    "comments": 198,
     "hn_url": "https://news.ycombinator.com/item?id=50859578",
     "title_ko": "Portable Markdown – PDF의 대안"
    },
    {
-    "title": "Jank is being renamed to ClojureNative",
-    "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-    "domain": "jank-lang.org",
-    "points": 223,
-    "comments": 40,
-    "hn_url": "https://news.ycombinator.com/item?id=50857365",
-    "title_ko": "Jank의 이름이 ClojureNative로 변경되는 중"
-   },
-   {
-    "title": "OpenFace – A permanent archive for open-source AI models",
-    "url": "https://openface.co/",
-    "domain": "openface.co",
-    "points": 832,
-    "comments": 166,
-    "hn_url": "https://news.ycombinator.com/item?id=50850418",
-    "title_ko": "OpenFace – 오픈소스 AI 모델을 위한 영구 아카이브"
-   },
-   {
-    "title": "Crush v1.0",
-    "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
-    "domain": "github.com",
-    "points": 155,
-    "comments": 101,
-    "hn_url": "https://news.ycombinator.com/item?id=50856699",
-    "title_ko": "Crush v1.0"
-   },
-   {
-    "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-    "url": "https://arxiv.org/abs/2509.24372",
-    "domain": "arxiv.org",
-    "points": 155,
-    "comments": 36,
-    "hn_url": "https://news.ycombinator.com/item?id=50855968",
-    "title_ko": "대규모 진화 전략: 강화학습을 넘어선 LLM fine-tuning"
-   },
-   {
-    "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-    "domain": "artificialanalysis.ai",
-    "points": 105,
-    "comments": 37,
-    "hn_url": "https://news.ycombinator.com/item?id=50859326",
-    "title_ko": "GPT-6.3 Astra, 작업당 약 4배 저렴한 비용으로 Claude Fable 5.2에 단 1점 차로 뒤처져"
-   },
-   {
-    "title": "A Kind Thing More People Should Do",
-    "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
-    "domain": "unturnedhovel.bearblog.dev",
-    "points": 33,
-    "comments": 6,
-    "hn_url": "https://news.ycombinator.com/item?id=50859459",
-    "title_ko": "더 많은 사람들이 실천해야 할 친절한 행동"
-   },
-   {
-    "title": "Lean is cool, but have you heard of Dafny?",
-    "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
-    "domain": "gavinray97.github.io",
-    "points": 129,
-    "comments": 45,
-    "hn_url": "https://news.ycombinator.com/item?id=50856392",
-    "title_ko": "Lean도 멋지지만, Dafny에 대해 들어보셨나요?"
+    "title": "Detecting unreported random number generation in scientific papers",
+    "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+    "domain": "moreisdifferent.blog",
+    "points": 351,
+    "comments": 84,
+    "hn_url": "https://news.ycombinator.com/item?id=50859662",
+    "title_ko": "과학 논문에서 보고되지 않은 난수 생성을 탐지하는 방법"
    }
   ]
  },
