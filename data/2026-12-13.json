@@ -7,8 +7,8 @@
     "name": "magnitudedev/magnitude",
     "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
     "lang": "Rust",
-    "stars": 18370,
-    "stars_week": 7587,
+    "stars": 18627,
+    "stars_week": 8325,
     "desc_ko": "GPU, RAM, SSD에 모델을 분산하여 일반 Mac과 PC에서도 실행되도록 하는 오픈소스 추론 엔진입니다. Apple Silicon, NVIDIA, AMD, Intel 또는 CPU만으로도 작동합니다."
    },
    {
@@ -16,8 +16,8 @@
     "name": "jesdga95/basalt",
     "desc": "Local inference engine optimized for NVIDIA Blackwell",
     "lang": "C++",
-    "stars": 6438,
-    "stars_week": 3232,
+    "stars": 6566,
+    "stars_week": 3362,
     "desc_ko": "NVIDIA Blackwell에 최적화된 로컬 추론 엔진"
    },
    {
@@ -25,8 +25,8 @@
     "name": "BitterSecurity/Decepticon",
     "desc": "Autonomous Hacking Agent for Red Team",
     "lang": "Python",
-    "stars": 11272,
-    "stars_week": 3748,
+    "stars": 11352,
+    "stars_week": 3784,
     "desc_ko": "Red Team을 위한 자율 해킹 에이전트"
    },
    {
@@ -34,8 +34,8 @@
     "name": "langbot-app/LangBot",
     "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
     "lang": "Python",
-    "stars": 23880,
-    "stars_week": 3346,
+    "stars": 24222,
+    "stars_week": 4248,
     "desc_ko": "채팅에서 작동하는 AI agent - 대화 속에서 AI가 일하도록 지원 / 워크플로우, Agent, 지식베이스 편성, 플러그인 시스템 / Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix용 봇 (예: ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica 연동)"
    },
    {
@@ -43,8 +43,8 @@
     "name": "thesysdev/openui",
     "desc": "The Open Standard for Generative UI",
     "lang": "TypeScript",
-    "stars": 23102,
-    "stars_week": 5928,
+    "stars": 23253,
+    "stars_week": 5302,
     "desc_ko": "Generative UI를 위한 개방형 표준"
    },
    {
@@ -52,8 +52,8 @@
     "name": "Niko1221/Strata",
     "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
     "lang": "C++",
-    "stars": 61540,
-    "stars_week": 9831,
+    "stars": 61979,
+    "stars_week": 9798,
     "desc_ko": "모든 소비자용 하드웨어에서 작동하는 대형 AI 모델: Windows / Linux / Mac용 원클릭 설치. Strata 추론 엔진은 모든 Intel, AMD, Nvidia 및 Apple 하드웨어를 지원합니다."
    },
    {
@@ -61,16 +61,16 @@
     "name": "andrewyng/openworker",
     "desc": "",
     "lang": "Python",
-    "stars": 23335,
-    "stars_week": 2919
+    "stars": 23390,
+    "stars_week": 2656
    },
    {
     "rank": 8,
     "name": "Infisical/infisical",
     "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
     "lang": "TypeScript",
-    "stars": 33883,
-    "stars_week": 2684,
+    "stars": 33949,
+    "stars_week": 2254,
     "desc_ko": "Infisical은 비밀 정보(secrets), 인증서, 액세스 권한 및 AI Agent를 보호하기 위한 오픈소스 플랫폼입니다."
    },
    {
@@ -78,8 +78,8 @@
     "name": "stablyai/orca",
     "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "lang": "TypeScript",
-    "stars": 177685,
-    "stars_week": 19578,
+    "stars": 178536,
+    "stars_week": 19818,
     "desc_ko": "Orca를 사용하면 기존 구독 서비스(예: Claude Code, Grok, Agy, Codex)로 복수의 봇을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다."
    },
    {
@@ -87,8 +87,8 @@
     "name": "mksglu/context-mode",
     "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
     "lang": "JavaScript",
-    "stars": 37870,
-    "stars_week": 1630,
+    "stars": 38292,
+    "stars_week": 2655,
     "desc_ko": "코딩 agent의 컨텍스트 윈도우에서 도구 출력 결과를 제외해주는 무료 로컬 플러그인. 샌드박스 및 SQLite FTS5 검색으로 컨텍스트 바이트 99% 감소. Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI 및 4개 이상의 agent 지원. 텔레메트리 수집 없음."
    },
    {
@@ -96,8 +96,8 @@
     "name": "jundot/omlx",
     "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
     "lang": "Python",
-    "stars": 25581,
-    "stars_week": 1236,
+    "stars": 25613,
+    "stars_week": 1245,
     "desc_ko": "Apple Silicon을 위한 연속 배치(continuous batching) 및 SSD 캐싱 기능을 갖춘 LLM 추론 서버 — macOS 메뉴 바에서 관리"
    },
    {
@@ -105,8 +105,8 @@
     "name": "VoltAgent/awesome-design-md",
     "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
     "lang": "",
-    "stars": 139651,
-    "stars_week": 6685,
+    "stars": 139869,
+    "stars_week": 5515,
     "desc_ko": "인기 브랜드 디자인 시스템 분석 기반 DESIGN.md 파일 모음. 프로젝트에 파일 하나만 추가하면 코딩 에이전트가 이에 맞는 UI를 생성합니다."
    },
    {
@@ -114,8 +114,8 @@
     "name": "PurpleDoubleD/locally-uncensored",
     "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
     "lang": "TypeScript",
-    "stars": 8189,
-    "stars_week": 3083,
+    "stars": 8286,
+    "stars_week": 3177,
     "desc_ko": "데스크톱을 위한 올인원 로컬 AI 스튜디오: 하나의 무료 오픈 소스 앱에서 채팅, 이미지 및 비디오 생성, 코딩 agent를 모두 제공합니다. Windows 및 Linux 지원. Docker, 터미널, 클라우드 필요 없음."
    },
    {
@@ -123,8 +123,8 @@
     "name": "unslothai/unsloth",
     "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
     "lang": "Python",
-    "stars": 83652,
-    "stars_week": 2539,
+    "stars": 83749,
+    "stars_week": 2659,
     "desc_ko": "LLM 및 diffusion 모델을 실행하고 훈련하기 위한 로컬 UI. GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX 등을 지원합니다."
    },
    {
@@ -132,8 +132,8 @@
     "name": "bitcoin/bitcoin",
     "desc": "Bitcoin Core integration/staging tree",
     "lang": "C++",
-    "stars": 92388,
-    "stars_week": 1547,
+    "stars": 92407,
+    "stars_week": 1291,
     "desc_ko": "Bitcoin Core 통합/스테이징 트리"
    },
    {
@@ -141,8 +141,8 @@
     "name": "koala73/worldmonitor",
     "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
     "lang": "TypeScript",
-    "stars": 93493,
-    "stars_week": 1372,
+    "stars": 93745,
+    "stars_week": 1817,
     "desc_ko": "오픈소스 실시간 글로벌 인텔리전스 대시보드, REST API 및 MCP 서버 — 실시간 지정학, 분쟁, 해운 요충지, 시장, 국가 리스크 정보 제공."
    },
    {
@@ -150,8 +150,8 @@
     "name": "ArnasDon/wacrm",
     "desc": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
     "lang": "TypeScript",
-    "stars": 4554,
-    "stars_week": 1497,
+    "stars": 4641,
+    "stars_week": 1389,
     "desc_ko": "WhatsApp용 셀프 호스팅 가능 CRM 템플릿 — 공유 수신함, 연락처, 영업 파이프라인, 브로드캐스트 및 노코드 자동화. 포크하고, 브랜딩하고, 직접 호스팅하세요."
    }
   ]
@@ -159,92 +159,92 @@
  "hn": {
   "items": [
    {
+    "title": "Memory safe C and C++, checked at compile time",
+    "url": "https://safe-c-project.github.io/",
+    "domain": "safe-c-project.github.io",
+    "points": 137,
+    "comments": 64,
+    "hn_url": "https://news.ycombinator.com/item?id=50873078",
+    "title_ko": "컴파일 타임에 검사되는 메모리 안전한 C 및 C++"
+   },
+   {
     "title": "I found re-used images in Alzheimer's papers",
     "url": "https://science.caseyhandmer.com/alzheimers/",
     "domain": "science.caseyhandmer.com",
-    "points": 151,
-    "comments": 58,
+    "points": 528,
+    "comments": 241,
     "hn_url": "https://news.ycombinator.com/item?id=50870018",
     "title_ko": "알츠하이머 관련 논문들에서 재사용된 이미지들을 발견했습니다"
+   },
+   {
+    "title": "Ask HN: What are you optimistic about?",
+    "url": "https://news.ycombinator.com/item?id=50872798",
+    "domain": "news.ycombinator.com",
+    "points": 94,
+    "comments": 151,
+    "hn_url": "https://news.ycombinator.com/item?id=50872798",
+    "title_ko": "Ask HN: 어떤 것에 대해 낙관적으로 생각하시나요?"
+   },
+   {
+    "title": "The extended Riemann hypothesis",
+    "url": "https://math.mit.edu/~drew/erh/",
+    "domain": "math.mit.edu",
+    "points": 371,
+    "comments": 190,
+    "hn_url": "https://news.ycombinator.com/item?id=50870672",
+    "title_ko": "확장된 리만 가설"
+   },
+   {
+    "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+    "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+    "domain": "github.com",
+    "points": 92,
+    "comments": 7,
+    "hn_url": "https://news.ycombinator.com/item?id=50872883",
+    "title_ko": "전자기 고장 주입을 통한 스마트 홈 기기 펌웨어 추출"
    },
    {
     "title": "The abc conjecture [pdf]",
     "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
     "domain": "github.com",
-    "points": 433,
-    "comments": 428,
+    "points": 558,
+    "comments": 523,
     "hn_url": "https://news.ycombinator.com/item?id=50867875",
     "title_ko": "abc 추측 [pdf]"
    },
    {
-    "title": "Zinc: An OCaml Bytecode CPU on FPGA",
-    "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
-    "domain": "tunbury.org",
-    "points": 48,
-    "comments": 0,
-    "hn_url": "https://news.ycombinator.com/item?id=50869674",
-    "title_ko": "Zinc: FPGA 기반 OCaml 바이트코드 CPU"
+    "title": "Oxford Handbooks",
+    "url": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
+    "domain": "global.oup.com",
+    "points": 31,
+    "comments": 12,
+    "hn_url": "https://news.ycombinator.com/item?id=50873458",
+    "title_ko": "Oxford Handbooks"
    },
    {
-    "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-    "url": "https://github.com/McFredward/TableTop-Beamer",
+    "title": "Installing PWA just became way easier",
+    "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+    "domain": "blogs.windows.com",
+    "points": 191,
+    "comments": 77,
+    "hn_url": "https://news.ycombinator.com/item?id=50871407",
+    "title_ko": "PWA 설치가 훨씬 더 쉬워졌습니다"
+   },
+   {
+    "title": "Ace Music V1 Flash: Local open weight text to song",
+    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
     "domain": "github.com",
-    "points": 230,
-    "comments": 51,
-    "hn_url": "https://news.ycombinator.com/item?id=50867196",
-    "title_ko": "TableTop-Beamer: 테이블탑 보드 게임을 위한 대기 프로젝션 맵핑"
-   },
-   {
-    "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-    "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-    "domain": "openwall.com",
-    "points": 243,
-    "comments": 61,
-    "hn_url": "https://news.ycombinator.com/item?id=50867581",
-    "title_ko": "MediaTek AP 드라이버: WPA2/WPA3 인증 우회, SAE 키 복구, 사전 인증 DoS 등 다수"
-   },
-   {
-    "title": "Acorn Computers co-founder Chris Curry dies aged 80",
-    "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
-    "domain": "bbc.co.uk",
-    "points": 107,
-    "comments": 27,
-    "hn_url": "https://news.ycombinator.com/item?id=50861722",
-    "title_ko": "Acorn Computers 공동 창립자 크리스 커리, 별세 (향년 80세)"
-   },
-   {
-    "title": "A Brain Tumor Patient's Journey",
-    "url": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
-    "domain": "denizcemonduygu.com",
-    "points": 50,
-    "comments": 5,
-    "hn_url": "https://news.ycombinator.com/item?id=50842627",
-    "title_ko": "뇌종양 환자의 여정"
-   },
-   {
-    "title": "Critical security update in Home Assistant 2026.12.2",
-    "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
-    "domain": "home-assistant.io",
-    "points": 125,
-    "comments": 117,
-    "hn_url": "https://news.ycombinator.com/item?id=50867211",
-    "title_ko": "Home Assistant 2026.12.2의 긴급 보안 업데이트"
-   },
-   {
-    "title": "Sony's Camera BootROM Backdoor",
-    "url": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html",
-    "domain": "da.vidbuchanan.co.uk",
-    "points": 39,
-    "comments": 31,
-    "hn_url": "https://news.ycombinator.com/item?id=50855927",
-    "title_ko": "소니의 카메라 BootROM 백도어"
+    "points": 6,
+    "comments": 0,
+    "hn_url": "https://news.ycombinator.com/item?id=50874344",
+    "title_ko": "Ace Music V1 Flash: 로컬 오픈 웨이트 텍스트 투 송"
    },
    {
     "title": "Cat Petting Simulator",
     "url": "https://pet-the-cat.pages.dev/",
     "domain": "pet-the-cat.pages.dev",
-    "points": 39,
-    "comments": 25,
+    "points": 300,
+    "comments": 96,
     "hn_url": "https://news.ycombinator.com/item?id=50869171",
     "title_ko": "고양이 쓰다듬기 시뮬레이터"
    }
