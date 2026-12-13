@@ -1,0 +1,355 @@
+{
+ "date": "2026-12-14",
+ "github": {
+  "repos": [
+   {
+    "rank": 1,
+    "name": "magnitudedev/magnitude",
+    "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "lang": "Rust",
+    "stars": 18990,
+    "stars_week": 8325,
+    "desc_ko": "GPU, RAM, SSD에 모델을 분산하여 일반 Mac과 PC에서도 실행되도록 하는 오픈소스 추론 엔진입니다. Apple Silicon, NVIDIA, AMD, Intel 또는 CPU만으로도 작동합니다."
+   },
+   {
+    "rank": 2,
+    "name": "RinDig/icm-architect",
+    "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "lang": "Python",
+    "stars": 11975,
+    "stars_week": 6557,
+    "desc_ko": "Agent skill: 모든 프로세스, 아이디어 또는 문제를 ICM workspace(에이전트 아키텍처 형태의 폴더 구조)로 설계하거나, 기존 폴더를 이러한 구조로 재구성"
+   },
+   {
+    "rank": 3,
+    "name": "langbot-app/LangBot",
+    "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+    "lang": "Python",
+    "stars": 24403,
+    "stars_week": 4248,
+    "desc_ko": "채팅 속에서 작동하는 AI 에이전트 - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix용 Bots (예: ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica 연동)"
+   },
+   {
+    "rank": 4,
+    "name": "mksglu/context-mode",
+    "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "lang": "JavaScript",
+    "stars": 38988,
+    "stars_week": 2655,
+    "desc_ko": "코딩 agent의 컨텍스트 윈도우에서 도구 출력 결과를 제외해주는 무료 로컬 플러그인. 샌드박스 및 SQLite FTS5 검색으로 컨텍스트 바이트 99% 감소. Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI 및 4개 이상의 agent 지원. 텔레메트리 수집 없음."
+   },
+   {
+    "rank": 5,
+    "name": "jesdga95/basalt",
+    "desc": "Local inference engine optimized for NVIDIA Blackwell",
+    "lang": "C++",
+    "stars": 6772,
+    "stars_week": 3362,
+    "desc_ko": "NVIDIA Blackwell에 최적화된 로컬 추론 엔진"
+   },
+   {
+    "rank": 6,
+    "name": "BitterSecurity/Decepticon",
+    "desc": "Autonomous Hacking Agent for Red Team",
+    "lang": "Python",
+    "stars": 11706,
+    "stars_week": 3784,
+    "desc_ko": "Red Team을 위한 자율 해킹 에이전트"
+   },
+   {
+    "rank": 7,
+    "name": "thesysdev/openui",
+    "desc": "The Open Standard for Generative UI",
+    "lang": "TypeScript",
+    "stars": 23387,
+    "stars_week": 5302,
+    "desc_ko": "Generative UI를 위한 개방형 표준"
+   },
+   {
+    "rank": 8,
+    "name": "Niko1221/Strata",
+    "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "lang": "C++",
+    "stars": 62514,
+    "stars_week": 9798,
+    "desc_ko": "모든 소비자용 하드웨어에서 작동하는 대형 AI 모델: Windows / Linux / Mac용 원클릭 설치. Strata 추론 엔진은 모든 Intel, AMD, Nvidia 및 Apple 하드웨어를 지원합니다."
+   },
+   {
+    "rank": 9,
+    "name": "koala73/worldmonitor",
+    "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "lang": "TypeScript",
+    "stars": 94129,
+    "stars_week": 1817,
+    "desc_ko": "오픈소스 실시간 글로벌 인텔리전스 대시보드, REST API 및 MCP 서버 — 실시간 지정학, 분쟁, 해운 요충지, 시장, 국가 리스크 정보 제공."
+   },
+   {
+    "rank": 10,
+    "name": "stablyai/orca",
+    "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "lang": "TypeScript",
+    "stars": 179569,
+    "stars_week": 19818,
+    "desc_ko": "Orca를 사용하면 기존 구독 서비스(예: Claude Code, Grok, Agy, Codex)로 복수의 봇을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다."
+   },
+   {
+    "rank": 11,
+    "name": "andrewyng/openworker",
+    "desc": "",
+    "lang": "Python",
+    "stars": 23464,
+    "stars_week": 2656
+   },
+   {
+    "rank": 12,
+    "name": "PurpleDoubleD/locally-uncensored",
+    "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+    "lang": "TypeScript",
+    "stars": 8539,
+    "stars_week": 3177,
+    "desc_ko": "데스크톱을 위한 올인원 로컬 AI 스튜디오: 하나의 무료 오픈 소스 앱에서 채팅, 이미지 및 비디오 생성, 코딩 agent를 모두 제공합니다. Windows 및 Linux 지원. Docker, 터미널, 클라우드 필요 없음."
+   },
+   {
+    "rank": 13,
+    "name": "Infisical/infisical",
+    "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+    "lang": "TypeScript",
+    "stars": 34010,
+    "stars_week": 2254,
+    "desc_ko": "Infisical은 비밀 정보(secrets), 인증서, 액세스 권한 및 AI Agent를 보호하기 위한 오픈소스 플랫폼입니다."
+   },
+   {
+    "rank": 14,
+    "name": "unslothai/unsloth",
+    "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+    "lang": "Python",
+    "stars": 83844,
+    "stars_week": 2659,
+    "desc_ko": "LLM 및 diffusion 모델을 실행하고 훈련하기 위한 로컬 UI. GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX 등을 지원합니다."
+   },
+   {
+    "rank": 15,
+    "name": "jackwener/OpenCLI",
+    "desc": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+    "lang": "JavaScript",
+    "stars": 33322,
+    "stars_week": 1509,
+    "desc_ko": "어떤 웹사이트든 CLI로 만들고 AI 에이전트(Claude Code, Cursor, MCP)를 위해 로그인된 Chrome을 자동화하세요. 170개 이상의 내장 사이트 어댑터 + 일반 브라우저 프리미티브 제공."
+   },
+   {
+    "rank": 16,
+    "name": "VoltAgent/awesome-design-md",
+    "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "lang": "",
+    "stars": 140122,
+    "stars_week": 5515,
+    "desc_ko": "인기 브랜드 디자인 시스템 분석 기반 DESIGN.md 파일 모음. 프로젝트에 파일 하나만 추가하면 코딩 에이전트가 이에 맞는 UI를 생성합니다."
+   },
+   {
+    "rank": 17,
+    "name": "hindsightai/hindsight",
+    "desc": "Hindsight: Agent Memory That Learns",
+    "lang": "Python",
+    "stars": 72550,
+    "stars_week": 7402,
+    "desc_ko": "Hindsight: 학습하는 Agent Memory"
+   },
+   {
+    "rank": 18,
+    "name": "jundot/omlx",
+    "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "lang": "Python",
+    "stars": 25663,
+    "stars_week": 1245,
+    "desc_ko": "Apple Silicon을 위한 연속 배치(continuous batching) 및 SSD 캐싱 기능을 갖춘 LLM 추론 서버 — macOS 메뉴 바에서 관리"
+   },
+   {
+    "rank": 19,
+    "name": "tt-a1i/archify",
+    "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+    "lang": "JavaScript",
+    "stars": 109621,
+    "stars_week": 5224,
+    "desc_ko": "모든 아이디어, 계획 또는 코드베이스를 대화형 다이어그램이나 한 페이지 답변으로 변환하세요: 10가지 다이어그램 유형, 아키텍처 진단, 스토리 비디오 및 PR 워크스루. Claude Code, Codex, Cursor 등을 위한 Agent Skill."
+   }
+  ]
+ },
+ "hn": {
+  "items": [
+   {
+    "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+    "url": "https://gravitylinux.org/blog/m4-release/",
+    "domain": "gravitylinux.org",
+    "points": 252,
+    "comments": 107,
+    "hn_url": "https://news.ycombinator.com/item?id=50880229",
+    "title_ko": "Vulkan 1.4를 지원하는 M4 Mac용 Linux; M5 출시 임박; Gravity Linux 출시"
+   },
+   {
+    "title": "AI is writing the equivalent of the public internet every 15 days",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+    "domain": "sid.ai",
+    "points": 280,
+    "comments": 214,
+    "hn_url": "https://news.ycombinator.com/item?id=50879862",
+    "title_ko": "AI가 15일마다 공개 인터넷 전체 분량에 해당하는 콘텐츠를 작성하고 있다"
+   },
+   {
+    "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+    "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+    "domain": "mlq.ai",
+    "points": 317,
+    "comments": 96,
+    "hn_url": "https://news.ycombinator.com/item?id=50869724",
+    "title_ko": "AI 에이전트가 303대 모니터의 키를 활용해 HDMI의 HDCP 2.x 암호를 해독하다"
+   },
+   {
+    "title": "Ask HN: What are you working on? (December 2026)",
+    "url": "https://news.ycombinator.com/item?id=50880426",
+    "domain": "news.ycombinator.com",
+    "points": 105,
+    "comments": 363,
+    "hn_url": "https://news.ycombinator.com/item?id=50880426",
+    "title_ko": "Ask HN: 어떤 작업을 진행하고 계신가요? (2026년 12월)"
+   },
+   {
+    "title": "Native macOS on OnePlus Pad 2 Pro",
+    "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+    "domain": "github.com",
+    "points": 58,
+    "comments": 23,
+    "hn_url": "https://news.ycombinator.com/item?id=50881180",
+    "title_ko": "OnePlus Pad 2 Pro에서 구동되는 네이티브 macOS"
+   },
+   {
+    "title": "Kaiser nurses set to strike over AI",
+    "url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
+    "domain": "fox40.com",
+    "points": 10,
+    "comments": 3,
+    "hn_url": "https://news.ycombinator.com/item?id=50882583",
+    "title_ko": "Kaiser 간호사들, AI 도입 문제로 파업 돌입 예정"
+   },
+   {
+    "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+    "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+    "domain": "thedrive.com",
+    "points": 172,
+    "comments": 92,
+    "hn_url": "https://news.ycombinator.com/item?id=50839932",
+    "title_ko": "SØPHIA Android 앱, WiFi와 Bluetooth를 사용해 위장 경찰차 포착 가능"
+   },
+   {
+    "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+    "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+    "domain": "arstechnica.com",
+    "points": 29,
+    "comments": 8,
+    "hn_url": "https://news.ycombinator.com/item?id=50851402",
+    "title_ko": "고대 DNA 분석 결과, 중세 이전에는 현대 견종의 흔적이 나타나지 않음"
+   },
+   {
+    "title": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",
+    "url": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/",
+    "domain": "padoka.org",
+    "points": 46,
+    "comments": 36,
+    "hn_url": "https://news.ycombinator.com/item?id=50880582",
+    "title_ko": "Checksums의 승리: 2026년 말 기준 Btrfs, Bcachefs, OpenZFS, XFS, NTFS, ReFS"
+   },
+   {
+    "title": "Google Fi adds Verizon as a second 5G network",
+    "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+    "domain": "blog.google",
+    "points": 128,
+    "comments": 91,
+    "hn_url": "https://news.ycombinator.com/item?id=50879762",
+    "title_ko": "Google Fi, 두 번째 5G 네트워크로 Verizon 추가"
+   }
+  ]
+ },
+ "arxiv": {
+  "papers": [
+   {
+    "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+    "first_author": "Kartik Narayan",
+    "n_authors": 8,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.17347v1",
+    "title_ko": "MI-MMSearch: 멀티모달 에이전틱 검색을 위한 다중 이미지 비전 중심 벤치마크"
+   },
+   {
+    "title": "Agentic Video Motion Editing with Point Tracks",
+    "first_author": "Cheng-De Fan",
+    "n_authors": 8,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.17336v1",
+    "title_ko": "포인트 트랙을 활용한 에이전틱 비디오 모션 편집"
+   },
+   {
+    "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+    "first_author": "Jiacheng Zhu",
+    "n_authors": 25,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.17333v1",
+    "title_ko": "Mini-Frontier-Lab: 에이전트가 AI 연구를 자동화하고 언어 모델을 처음부터 학습시킬 수 있을까?"
+   },
+   {
+    "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+    "first_author": "Nataliya Kosmyna",
+    "n_authors": 4,
+    "cat": "cs.HC",
+    "url": "https://arxiv.org/abs/2612.17326v1",
+    "title_ko": "Cognitive Zeitgeist: 도구가 인간에게 미치는 영향을 매핑하기 위한 대화형 프레임워크"
+   },
+   {
+    "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+    "first_author": "Jieneng Chen",
+    "n_authors": 10,
+    "cat": "cs.RO",
+    "url": "https://arxiv.org/abs/2612.17324v1",
+    "title_ko": "PhysHow: 절차적 지식을 물리적 경험으로 구체화하기"
+   },
+   {
+    "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+    "first_author": "Yulun Zhang",
+    "n_authors": 6,
+    "cat": "cs.RO",
+    "url": "https://arxiv.org/abs/2612.17322v1",
+    "title_ko": "자동화 창고 내 다중 로봇 협업을 위한 다목적 레이아웃 최적화"
+   },
+   {
+    "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+    "first_author": "Tommaso Green",
+    "n_authors": 4,
+    "cat": "cs.LG",
+    "url": "https://arxiv.org/abs/2612.17319v1",
+    "title_ko": "자동화로서의 온폴리시 자가 증류(On-Policy Self Distillation): 추론 모델에서 사고가 무너지는 시점과 이유"
+   },
+   {
+    "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
+    "first_author": "Soham Lahiri",
+    "n_authors": 2,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.17312v1",
+    "title_ko": "뒤돌아보지 않는 학습: 도메인 증분 학습을 위한 구형 프로토타입 라우팅 및 체비쇼프 적응"
+   },
+   {
+    "title": "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts",
+    "first_author": "Augusto Camargo",
+    "n_authors": 1,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.17306v1",
+    "title_ko": "Smoke on the AI Waters: 선의의 의도, 의도치 않은 결과. 표현적 변화를 통한 AI 정렬에 대한 관점"
+   },
+   {
+    "title": "Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators",
+    "first_author": "Qianqi Yan",
+    "n_authors": 5,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.17285v1",
+    "title_ko": "생성 모델은 픽셀 단위로 생각할까? 이미지 및 비디오 생성 모델 내 추론 위치 파악"
+   }
+  ]
+ }
+}
