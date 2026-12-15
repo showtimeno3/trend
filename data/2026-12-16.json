@@ -1,0 +1,338 @@
+{
+ "date": "2026-12-16",
+ "github": {
+  "repos": [
+   {
+    "rank": 1,
+    "name": "mksglu/context-mode",
+    "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "lang": "JavaScript",
+    "stars": 40964,
+    "stars_week": 4998,
+    "desc_ko": "코딩 agent의 컨텍스트 윈도우에서 도구 출력 결과를 제외해주는 무료 로컬 플러그인. 샌드박스 및 SQLite FTS5 검색으로 컨텍스트 바이트 99% 감소. Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI 및 4개 이상의 agent 지원. 텔레메트리 수집 없음."
+   },
+   {
+    "rank": 2,
+    "name": "BitterSecurity/Decepticon",
+    "desc": "Autonomous Hacking Agent for Red Team",
+    "lang": "Python",
+    "stars": 15290,
+    "stars_week": 4770,
+    "desc_ko": "Red Team을 위한 자율 해킹 에이전트"
+   },
+   {
+    "rank": 3,
+    "name": "magnitudedev/magnitude",
+    "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "lang": "Rust",
+    "stars": 20262,
+    "stars_week": 8440,
+    "desc_ko": "GPU, RAM, SSD에 모델을 분산하여 일반 Mac과 PC에서도 실행되도록 하는 오픈소스 추론 엔진입니다. Apple Silicon, NVIDIA, AMD, Intel 또는 CPU만으로도 작동합니다."
+   },
+   {
+    "rank": 4,
+    "name": "langbot-app/LangBot",
+    "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+    "lang": "Python",
+    "stars": 24993,
+    "stars_week": 5089,
+    "desc_ko": "채팅 속에서 작동하는 AI 에이전트 - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix용 Bots (예: ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica 연동)"
+   },
+   {
+    "rank": 5,
+    "name": "koala73/worldmonitor",
+    "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "lang": "TypeScript",
+    "stars": 94938,
+    "stars_week": 3140,
+    "desc_ko": "오픈소스 실시간 글로벌 인텔리전스 대시보드, REST API 및 MCP 서버 — 실시간 지정학, 분쟁, 해운 요충지, 시장, 국가 리스크 정보 제공."
+   },
+   {
+    "rank": 6,
+    "name": "PurpleDoubleD/locally-uncensored",
+    "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+    "lang": "TypeScript",
+    "stars": 9272,
+    "stars_week": 3737,
+    "desc_ko": "데스크톱을 위한 올인원 로컬 AI 스튜디오: 하나의 무료 오픈 소스 앱에서 채팅, 이미지 및 비디오 생성, 코딩 agent를 모두 제공합니다. Windows 및 Linux 지원. Docker, 터미널, 클라우드 필요 없음."
+   },
+   {
+    "rank": 7,
+    "name": "RinDig/icm-architect",
+    "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "lang": "Python",
+    "stars": 12635,
+    "stars_week": 4326,
+    "desc_ko": "Agent skill: 모든 프로세스, 아이디어 또는 문제를 ICM workspace(에이전트 아키텍처 형태의 폴더 구조)로 설계하거나, 기존 폴더를 이러한 구조로 재구성"
+   },
+   {
+    "rank": 8,
+    "name": "stablyai/orca",
+    "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "lang": "TypeScript",
+    "stars": 185419,
+    "stars_week": 20076,
+    "desc_ko": "Orca를 사용하면 기존 구독 서비스(예: Claude Code, Grok, Agy, Codex)로 복수의 봇을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다."
+   },
+   {
+    "rank": 9,
+    "name": "jesdga95/basalt",
+    "desc": "Local inference engine optimized for NVIDIA Blackwell",
+    "lang": "C++",
+    "stars": 7327,
+    "stars_week": 3262,
+    "desc_ko": "NVIDIA Blackwell에 최적화된 로컬 추론 엔진"
+   },
+   {
+    "rank": 10,
+    "name": "hindsightai/hindsight",
+    "desc": "Hindsight: Agent Memory That Learns",
+    "lang": "Python",
+    "stars": 73606,
+    "stars_week": 8313,
+    "desc_ko": "Hindsight: 학습하는 Agent Memory"
+   },
+   {
+    "rank": 11,
+    "name": "unslothai/unsloth",
+    "desc": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+    "lang": "Python",
+    "stars": 84157,
+    "stars_week": 2133,
+    "desc_ko": "LLM과 확산 모델을 빠르게 실행하고 학습할 수 있는 로컬 UI. GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX 등을 지원합니다."
+   },
+   {
+    "rank": 12,
+    "name": "forcedotcom/sf-skills",
+    "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+    "lang": "Python",
+    "stars": 1661,
+    "stars_week": 412,
+    "desc_ko": "애플리케이션 구축을 위한 Salesforce의 엄선된 에이전트 스킬 컬렉션입니다. Agentforce Vibes에 최적화되어 있으며 모든 AI 도구와 호환됩니다."
+   },
+   {
+    "rank": 13,
+    "name": "NousResearch/hermes-agent",
+    "desc": "The agent that grows with you",
+    "lang": "Python",
+    "stars": 272790,
+    "stars_week": 3465,
+    "desc_ko": "당신과 함께 성장하는 에이전트"
+   },
+   {
+    "rank": 14,
+    "name": "flectar/mail",
+    "desc": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+    "lang": "Rust",
+    "stars": 4721,
+    "stars_week": 1889,
+    "desc_ko": "속도를 위해 바닥부터 새로 구축되었습니다. Flectar Mail은 네이티브 성능, 즉각적인 실행, 유휴 상태에서 약 20MB의 개인 메모리 사용량을 제공합니다."
+   },
+   {
+    "rank": 15,
+    "name": "DietrichGebert/ponytail",
+    "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+    "lang": "JavaScript",
+    "stars": 213709,
+    "stars_week": 6790,
+    "desc_ko": "AI 에이전트가 팀 내에서 가장 게으른 시니어 개발자처럼 생각하게 만듭니다. 가장 좋은 코드는 작성하지 않은 코드입니다."
+   },
+   {
+    "rank": 16,
+    "name": "Niko1221/Strata",
+    "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "lang": "C++",
+    "stars": 64061,
+    "stars_week": 7858,
+    "desc_ko": "모든 소비자용 하드웨어에서 작동하는 대형 AI 모델: Windows / Linux / Mac용 원클릭 설치. Strata 추론 엔진은 모든 Intel, AMD, Nvidia 및 Apple 하드웨어를 지원합니다."
+   },
+   {
+    "rank": 17,
+    "name": "tt-a1i/archify",
+    "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+    "lang": "JavaScript",
+    "stars": 110774,
+    "stars_week": 5274,
+    "desc_ko": "모든 아이디어, 계획 또는 코드베이스를 대화형 다이어그램이나 한 페이지 답변으로 변환하세요: 10가지 다이어그램 유형, 아키텍처 진단, 스토리 비디오 및 PR 워크스루. Claude Code, Codex, Cursor 등을 위한 Agent Skill."
+   }
+  ]
+ },
+ "hn": {
+  "items": [
+   {
+    "title": "Researcher releases iOS zero-day after no response from Apple",
+    "url": "https://github.com/lostfnm/hotd0g",
+    "domain": "github.com",
+    "points": 244,
+    "comments": 61,
+    "hn_url": "https://news.ycombinator.com/item?id=50906571",
+    "title_ko": "연구원, Apple의 무응답 이후 iOS 제로데이 공개"
+   },
+   {
+    "title": "Principles of Loop Engineering",
+    "url": "https://jonathannen.com/principles-of-loop-engineering/",
+    "domain": "jonathannen.com",
+    "points": 343,
+    "comments": 215,
+    "hn_url": "https://news.ycombinator.com/item?id=50903585",
+    "title_ko": "루프 엔지니어링의 원칙"
+   },
+   {
+    "title": "Perplexity: The Browser in the Agent API",
+    "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+    "domain": "perplexity.ai",
+    "points": 43,
+    "comments": 19,
+    "hn_url": "https://news.ycombinator.com/item?id=50905922",
+    "title_ko": "Perplexity: 에이전트 API 속의 브라우저"
+   },
+   {
+    "title": "Ask HN: How do I stop getting dumber",
+    "url": "https://news.ycombinator.com/item?id=50906074",
+    "domain": "news.ycombinator.com",
+    "points": 84,
+    "comments": 89,
+    "hn_url": "https://news.ycombinator.com/item?id=50906074",
+    "title_ko": "Ask HN: 바보가 되는 것을 어떻게 멈출 수 있나요?"
+   },
+   {
+    "title": "This Weight Does Not Spark Joy",
+    "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+    "domain": "ianbarber.blog",
+    "points": 33,
+    "comments": 3,
+    "hn_url": "https://news.ycombinator.com/item?id=50905672",
+    "title_ko": "이 가중치는 설렘을 주지 않습니다"
+   },
+   {
+    "title": "Polish Diacritics: How To?",
+    "url": "https://www.twardoch.com/download/polishhowto/index.html",
+    "domain": "twardoch.com",
+    "points": 91,
+    "comments": 53,
+    "hn_url": "https://news.ycombinator.com/item?id=50887502",
+    "title_ko": "폴란드어 분음 부호: 어떻게 사용하나요?"
+   },
+   {
+    "title": "Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect",
+    "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+    "domain": "nytimes.com",
+    "points": 31,
+    "comments": 14,
+    "hn_url": "https://news.ycombinator.com/item?id=50872035",
+    "title_ko": "주요 용의자 검거에도 불구하고 보스턴 외곽에서 부엉이 공격 지속"
+   },
+   {
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "domain": "simonwillison.net",
+    "points": 815,
+    "comments": 381,
+    "hn_url": "https://news.ycombinator.com/item?id=50899404",
+    "title_ko": "GPT-6.3 Astra는 비디오 생성과 3D 모델링에서 엄청난 성능을 보여줍니다"
+   },
+   {
+    "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+    "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
+    "domain": "apnews.com",
+    "points": 103,
+    "comments": 32,
+    "hn_url": "https://news.ycombinator.com/item?id=50870037",
+    "title_ko": "가장 오래된 야생 새I로 여겨지는 위즈덤, 하와이 섬에서 목격되다"
+   },
+   {
+    "title": "Amazon is stealing your voice",
+    "url": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/",
+    "domain": "ericdidierbolton.com",
+    "points": 12,
+    "comments": 1,
+    "hn_url": "https://news.ycombinator.com/item?id=50906896",
+    "title_ko": "아마존이 당신의 목소리를 훔치고 있습니다"
+   }
+  ]
+ },
+ "arxiv": {
+  "papers": [
+   {
+    "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+    "first_author": "Wenrui Bao",
+    "n_authors": 6,
+    "cat": "cs.RO",
+    "url": "https://arxiv.org/abs/2612.22959v1",
+    "title_ko": "AtomHarness: 효율적인 에이전틱 로봇을 위한 원자 수준의 하네스"
+   },
+   {
+    "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
+    "first_author": "Arkan Kautsar",
+    "n_authors": 2,
+    "cat": "cs.CL",
+    "url": "https://arxiv.org/abs/2612.22952v1",
+    "title_ko": "침묵의 완성: 언어 모델이 명시되지 않은 물리적 전제에 대해 하는 일"
+   },
+   {
+    "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+    "first_author": "Canyu Zhao",
+    "n_authors": 13,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.22951v1",
+    "title_ko": "실시간 월드: 이동하는 곳마다 성장하는 에이전틱 월드 모델"
+   },
+   {
+    "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
+    "first_author": "Gabrielle Kaili-May Liu",
+    "n_authors": 10,
+    "cat": "cs.CL",
+    "url": "https://arxiv.org/abs/2612.22939v1",
+    "title_ko": "LLM에서 멀티턴 실패의 메타인지적 해부"
+   },
+   {
+    "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
+    "first_author": "Nengneng Yu",
+    "n_authors": 7,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.22935v1",
+    "title_ko": "BigRabbit: 동적 최적 크기 배치 처리를 지원하는 동시성 로컬 MoE 서빙"
+   },
+   {
+    "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
+    "first_author": "Haoyan Yang",
+    "n_authors": 6,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.22933v1",
+    "title_ko": "제로에서 진화까지: Zevo를 통한 자기 개선형 자율 모델 개발"
+   },
+   {
+    "title": "Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning",
+    "first_author": "Kisung Shin",
+    "n_authors": 4,
+    "cat": "cs.LG",
+    "url": "https://arxiv.org/abs/2612.22921v1",
+    "title_ko": "액터-크리틱에서 망각은 어디에 존재하는가? 지속적 강화 학습에서의 컴포넌트별 진단 및 표적 보호"
+   },
+   {
+    "title": "Automated discovery of quantum-enhanced telescopes",
+    "first_author": "Sören Arlt",
+    "n_authors": 3,
+    "cat": "quant-ph",
+    "url": "https://arxiv.org/abs/2612.22914v1",
+    "title_ko": "양자 강화 망원경의 자동화된 발견"
+   },
+   {
+    "title": "Training-Seed Sensitivity in NeuralBoneReg: A Training- Free Distance-Grid Alternative",
+    "first_author": "Hamed Amini",
+    "n_authors": 2,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.22913v1",
+    "title_ko": "NeuralBoneReg에서의 학습 시드 민감도: 학습이 필요 없는 거리 격자 대안"
+   },
+   {
+    "title": "DeepPCB: Can AI Models Function as Practical PCB Co-Designers?",
+    "first_author": "Loren Ashfield",
+    "n_authors": 2,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.22897v1",
+    "title_ko": "DeepPCB: AI 모델이 실용적인 PCB 공동 설계자 역할을 할 수 있을까?"
+   }
+  ]
+ }
+}
