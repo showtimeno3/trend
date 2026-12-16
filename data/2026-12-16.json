@@ -7,8 +7,8 @@
     "name": "mksglu/context-mode",
     "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
     "lang": "JavaScript",
-    "stars": 41137,
-    "stars_week": 4998,
+    "stars": 41518,
+    "stars_week": 5826,
     "desc_ko": "코딩 agent의 컨텍스트 윈도우에서 도구 출력 결과를 제외해주는 무료 로컬 플러그인. 샌드박스 및 SQLite FTS5 검색으로 컨텍스트 바이트 99% 감소. Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI 및 4개 이상의 agent 지원. 텔레메트리 수집 없음."
    },
    {
@@ -16,8 +16,8 @@
     "name": "BitterSecurity/Decepticon",
     "desc": "Autonomous Hacking Agent for Red Team",
     "lang": "Python",
-    "stars": 15919,
-    "stars_week": 4770,
+    "stars": 17034,
+    "stars_week": 5745,
     "desc_ko": "Red Team을 위한 자율 해킹 에이전트"
    },
    {
@@ -25,26 +25,26 @@
     "name": "magnitudedev/magnitude",
     "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
     "lang": "Rust",
-    "stars": 20495,
-    "stars_week": 8440,
+    "stars": 20826,
+    "stars_week": 7804,
     "desc_ko": "GPU, RAM, SSD에 모델을 분산하여 일반 Mac과 PC에서도 실행되도록 하는 오픈소스 추론 엔진입니다. Apple Silicon, NVIDIA, AMD, Intel 또는 CPU만으로도 작동합니다."
    },
    {
     "rank": 4,
     "name": "langbot-app/LangBot",
-    "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+    "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
     "lang": "Python",
-    "stars": 25034,
-    "stars_week": 5089,
-    "desc_ko": "채팅 속에서 작동하는 AI 에이전트 - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix용 Bots (예: ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica 연동)"
+    "stars": 25190,
+    "stars_week": 5036,
+    "desc_ko": "채팅에서 작동하는 AI 에이전트 - 대화 속에서 AI가 일을 하게 하세요 / 워크플로우, 에이전트, 지식, 플러그인 / Discord / Slack / LINE / Telegram / WeChat(기업 위챗, 기업 위챗 AI 봇, 공식 계정) / Feishu / DingTalk / QQ / WhatsApp / Matrix 예: ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica와 연동"
    },
    {
     "rank": 5,
     "name": "koala73/worldmonitor",
     "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
     "lang": "TypeScript",
-    "stars": 94989,
-    "stars_week": 3140,
+    "stars": 95114,
+    "stars_week": 3337,
     "desc_ko": "오픈소스 실시간 글로벌 인텔리전스 대시보드, REST API 및 MCP 서버 — 실시간 지정학, 분쟁, 해운 요충지, 시장, 국가 리스크 정보 제공."
    },
    {
@@ -52,8 +52,8 @@
     "name": "PurpleDoubleD/locally-uncensored",
     "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
     "lang": "TypeScript",
-    "stars": 9359,
-    "stars_week": 3737,
+    "stars": 9491,
+    "stars_week": 3996,
     "desc_ko": "데스크톱을 위한 올인원 로컬 AI 스튜디오: 하나의 무료 오픈 소스 앱에서 채팅, 이미지 및 비디오 생성, 코딩 agent를 모두 제공합니다. Windows 및 Linux 지원. Docker, 터미널, 클라우드 필요 없음."
    },
    {
@@ -61,8 +61,8 @@
     "name": "RinDig/icm-architect",
     "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
     "lang": "Python",
-    "stars": 12733,
-    "stars_week": 4326,
+    "stars": 12866,
+    "stars_week": 3050,
     "desc_ko": "Agent skill: 모든 프로세스, 아이디어 또는 문제를 ICM workspace(에이전트 아키텍처 형태의 폴더 구조)로 설계하거나, 기존 폴더를 이러한 구조로 재구성"
    },
    {
@@ -70,8 +70,8 @@
     "name": "stablyai/orca",
     "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "lang": "TypeScript",
-    "stars": 185914,
-    "stars_week": 20076,
+    "stars": 187566,
+    "stars_week": 19879,
     "desc_ko": "Orca를 사용하면 기존 구독 서비스(예: Claude Code, Grok, Agy, Codex)로 복수의 봇을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다."
    },
    {
@@ -79,8 +79,8 @@
     "name": "jesdga95/basalt",
     "desc": "Local inference engine optimized for NVIDIA Blackwell",
     "lang": "C++",
-    "stars": 7391,
-    "stars_week": 3262,
+    "stars": 7534,
+    "stars_week": 2937,
     "desc_ko": "NVIDIA Blackwell에 최적화된 로컬 추론 엔진"
    },
    {
@@ -88,8 +88,8 @@
     "name": "hindsightai/hindsight",
     "desc": "Hindsight: Agent Memory That Learns",
     "lang": "Python",
-    "stars": 73680,
-    "stars_week": 8313,
+    "stars": 73863,
+    "stars_week": 8856,
     "desc_ko": "Hindsight: 학습하는 Agent Memory"
    },
    {
@@ -97,8 +97,8 @@
     "name": "unslothai/unsloth",
     "desc": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
     "lang": "Python",
-    "stars": 84208,
-    "stars_week": 2133,
+    "stars": 84301,
+    "stars_week": 1846,
     "desc_ko": "LLM과 확산 모델을 빠르게 실행하고 학습할 수 있는 로컬 UI. GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX 등을 지원합니다."
    },
    {
@@ -106,8 +106,8 @@
     "name": "forcedotcom/sf-skills",
     "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
     "lang": "Python",
-    "stars": 1667,
-    "stars_week": 412,
+    "stars": 1691,
+    "stars_week": 446,
     "desc_ko": "애플리케이션 구축을 위한 Salesforce의 엄선된 에이전트 스킬 컬렉션입니다. Agentforce Vibes에 최적화되어 있으며 모든 AI 도구와 호환됩니다."
    },
    {
@@ -115,8 +115,8 @@
     "name": "NousResearch/hermes-agent",
     "desc": "The agent that grows with you",
     "lang": "Python",
-    "stars": 272991,
-    "stars_week": 3465,
+    "stars": 273314,
+    "stars_week": 3788,
     "desc_ko": "당신과 함께 성장하는 에이전트"
    },
    {
@@ -124,8 +124,8 @@
     "name": "flectar/mail",
     "desc": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
     "lang": "Rust",
-    "stars": 4790,
-    "stars_week": 1889,
+    "stars": 4914,
+    "stars_week": 1251,
     "desc_ko": "속도를 위해 바닥부터 새로 구축되었습니다. Flectar Mail은 네이티브 성능, 즉각적인 실행, 유휴 상태에서 약 20MB의 개인 메모리 사용량을 제공합니다."
    },
    {
@@ -133,8 +133,8 @@
     "name": "DietrichGebert/ponytail",
     "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
     "lang": "JavaScript",
-    "stars": 213902,
-    "stars_week": 6790,
+    "stars": 214284,
+    "stars_week": 6805,
     "desc_ko": "AI 에이전트가 팀 내에서 가장 게으른 시니어 개발자처럼 생각하게 만듭니다. 가장 좋은 코드는 작성하지 않은 코드입니다."
    },
    {
@@ -142,8 +142,8 @@
     "name": "Niko1221/Strata",
     "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
     "lang": "C++",
-    "stars": 64215,
-    "stars_week": 7858,
+    "stars": 64556,
+    "stars_week": 6857,
     "desc_ko": "모든 소비자용 하드웨어에서 작동하는 대형 AI 모델: Windows / Linux / Mac용 원클릭 설치. Strata 추론 엔진은 모든 Intel, AMD, Nvidia 및 Apple 하드웨어를 지원합니다."
    },
    {
@@ -151,8 +151,8 @@
     "name": "tt-a1i/archify",
     "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
     "lang": "JavaScript",
-    "stars": 110930,
-    "stars_week": 5274,
+    "stars": 111226,
+    "stars_week": 4680,
     "desc_ko": "모든 아이디어, 계획 또는 코드베이스를 대화형 다이어그램이나 한 페이지 답변으로 변환하세요: 10가지 다이어그램 유형, 아키텍처 진단, 스토리 비디오 및 PR 워크스루. Claude Code, Codex, Cursor 등을 위한 Agent Skill."
    }
   ]
@@ -160,178 +160,178 @@
  "hn": {
   "items": [
    {
+    "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+    "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+    "domain": "youtube.com",
+    "points": 686,
+    "comments": 170,
+    "hn_url": "https://news.ycombinator.com/item?id=50912948",
+    "title_ko": "Rtings, 테스트 중 부정행위에 사용된 자사 이름이 언급된 TV 펌웨어 발견 [영상]"
+   },
+   {
     "title": "Researcher releases iOS zero-day after no response from Apple",
     "url": "https://github.com/lostfnm/hotd0g",
     "domain": "github.com",
-    "points": 1567,
-    "comments": 784,
+    "points": 2192,
+    "comments": 1090,
     "hn_url": "https://news.ycombinator.com/item?id=50906571",
     "title_ko": "연구원, Apple의 무응답 이후 iOS 제로데이 공개"
    },
    {
-    "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
-    "url": "https://www.health100.com/phr_privacy_policy",
-    "domain": "health100.com",
-    "points": 188,
-    "comments": 60,
-    "hn_url": "https://news.ycombinator.com/item?id=50910525",
-    "title_ko": "CVS의 필수 처방 앱이 사용자의 건강 정보를 기반으로 AI를 학습시키고 광고를 판매합니다"
+    "title": "AI attack tools are making margin calls on tech debt",
+    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "domain": "krebsonsecurity.com",
+    "points": 225,
+    "comments": 147,
+    "hn_url": "https://news.ycombinator.com/item?id=50914441",
+    "title_ko": "AI 공격 도구가 기술 부채에 대한 마진 콜을 촉발하고 있다"
    },
    {
     "title": "OpenPilot 1.0",
     "url": "https://blog.comma.ai/openpilot1.0/",
     "domain": "blog.comma.ai",
-    "points": 438,
-    "comments": 158,
+    "points": 874,
+    "comments": 313,
     "hn_url": "https://news.ycombinator.com/item?id=50909348",
     "title_ko": "OpenPilot 1.0"
+   },
+   {
+    "title": "Myths of Maths: The Golden Ratio",
+    "url": "https://plus.maths.org/myths-maths-golden-ratio",
+    "domain": "plus.maths.org",
+    "points": 21,
+    "comments": 3,
+    "hn_url": "https://news.ycombinator.com/item?id=50873515",
+    "title_ko": "수학의 신화: 황금비"
+   },
+   {
+    "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+    "url": "https://www.health100.com/phr_privacy_policy",
+    "domain": "health100.com",
+    "points": 372,
+    "comments": 106,
+    "hn_url": "https://news.ycombinator.com/item?id=50910525",
+    "title_ko": "개인정보 및 보안 공지: Health100 개인 건강 기록 개인정보 처리방침"
    },
    {
     "title": "Gemini Decision 2",
     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
     "domain": "blog.google",
-    "points": 32,
-    "comments": 11,
+    "points": 428,
+    "comments": 122,
     "hn_url": "https://news.ycombinator.com/item?id=50911482",
     "title_ko": "Gemini Decision 2"
    },
    {
-    "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
-    "url": "https://news.ycombinator.com/item?id=50905886",
-    "domain": "news.ycombinator.com",
-    "points": 64,
-    "comments": 26,
-    "hn_url": "https://news.ycombinator.com/item?id=50905886",
-    "title_ko": "Show HN: Dedalus Machines – EC2에 다시 E를 되돌려놓다"
-   },
-   {
-    "title": "Ask HN: How do I stop getting dumber",
-    "url": "https://news.ycombinator.com/item?id=50906074",
-    "domain": "news.ycombinator.com",
-    "points": 517,
-    "comments": 382,
-    "hn_url": "https://news.ycombinator.com/item?id=50906074",
-    "title_ko": "Ask HN: 바보가 되는 것을 어떻게 멈출 수 있나요?"
-   },
-   {
-    "title": "Fibmalloc, the new fastest general-purpose memory allocator",
-    "url": "https://github.com/rfgplk/fibmalloc",
+    "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+    "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
     "domain": "github.com",
-    "points": 129,
-    "comments": 31,
-    "hn_url": "https://news.ycombinator.com/item?id=50907779",
-    "title_ko": "Fibmalloc, 가장 빠른 새로운 범용 메모리 할당자"
+    "points": 107,
+    "comments": 32,
+    "hn_url": "https://news.ycombinator.com/item?id=50914594",
+    "title_ko": "L[1/2] 시간 내의 타원곡선 이산 로그 문제"
    },
    {
-    "title": "Go Contributions in the LLM Era",
-    "url": "https://go.dev/blog/llm-era",
-    "domain": "go.dev",
-    "points": 277,
-    "comments": 85,
-    "hn_url": "https://news.ycombinator.com/item?id=50905666",
-    "title_ko": "LLM 시대의 Go 기여"
+    "title": "I figured out how to handle cell phones in my classroom",
+    "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+    "domain": "jaywamsted.substack.com",
+    "points": 342,
+    "comments": 250,
+    "hn_url": "https://news.ycombinator.com/item?id=50915069",
+    "title_ko": "교실에서 휴대전화를 어떻게 다룰지 방법을 찾아냈어요"
    },
    {
-    "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-    "url": "https://jo3-l.dev/posts/chonky-sdk/",
-    "domain": "jo3-l.dev",
-    "points": 138,
-    "comments": 86,
-    "hn_url": "https://news.ycombinator.com/item?id=50906767",
-    "title_ko": "Anthropic과 OpenAI SDK가 내 Go 바이너리 크기를 75 MB나 늘렸다"
-   },
-   {
-    "title": "ZRuby: A Ruby Implementation in Zig",
-    "url": "https://github.com/tenderlove/zruby",
-    "domain": "github.com",
-    "points": 181,
-    "comments": 31,
-    "hn_url": "https://news.ycombinator.com/item?id=50906148",
-    "title_ko": "ZRuby: Zig으로 구현한 Ruby"
+    "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+    "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+    "domain": "upi.com",
+    "points": 34,
+    "comments": 14,
+    "hn_url": "https://news.ycombinator.com/item?id=50916849",
+    "title_ko": "보고서에 따르면 2026년 전 세계 암호화폐 도난 사건의 83%가 북한 소행인 것으로 나타났다"
    }
   ]
  },
  "arxiv": {
   "papers": [
    {
-    "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
-    "first_author": "Wenrui Bao",
+    "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+    "first_author": "Ardalan Aryashad",
+    "n_authors": 5,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.25148v1",
+    "title_ko": "ReSight: 참조 영상 객체 분할을 위한 에이전트 기반 추적"
+   },
+   {
+    "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+    "first_author": "Yuze Cai",
     "n_authors": 6,
     "cat": "cs.RO",
-    "url": "https://arxiv.org/abs/2612.22959v1",
-    "title_ko": "AtomHarness: 효율적인 에이전틱 로봇을 위한 원자 수준의 하네스"
+    "url": "https://arxiv.org/abs/2612.25144v1",
+    "title_ko": "PokeBot: 휴대폰과 ‘포크’ 하나로 구현하는 물리 기반 디지털 트윈"
    },
    {
-    "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
-    "first_author": "Arkan Kautsar",
-    "n_authors": 2,
-    "cat": "cs.CL",
-    "url": "https://arxiv.org/abs/2612.22952v1",
-    "title_ko": "침묵의 완성: 언어 모델이 명시되지 않은 물리적 전제에 대해 하는 일"
-   },
-   {
-    "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
-    "first_author": "Canyu Zhao",
+    "title": "The Case for Machine Cognition",
+    "first_author": "Adrian de Wynter",
     "n_authors": 13,
-    "cat": "cs.CV",
-    "url": "https://arxiv.org/abs/2612.22951v1",
-    "title_ko": "실시간 월드: 이동하는 곳마다 성장하는 에이전틱 월드 모델"
-   },
-   {
-    "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
-    "first_author": "Gabrielle Kaili-May Liu",
-    "n_authors": 10,
-    "cat": "cs.CL",
-    "url": "https://arxiv.org/abs/2612.22939v1",
-    "title_ko": "LLM에서 멀티턴 실패의 메타인지적 해부"
-   },
-   {
-    "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
-    "first_author": "Nengneng Yu",
-    "n_authors": 7,
     "cat": "cs.AI",
-    "url": "https://arxiv.org/abs/2612.22935v1",
-    "title_ko": "BigRabbit: 동적 최적 크기 배치 처리를 지원하는 동시성 로컬 MoE 서빙"
+    "url": "https://arxiv.org/abs/2612.25135v1",
+    "title_ko": "기계 인지론의 근거"
    },
    {
-    "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
-    "first_author": "Haoyan Yang",
-    "n_authors": 6,
+    "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
+    "first_author": "Haochen Luo Qi Liu",
+    "n_authors": 1,
+    "cat": "cs.SD",
+    "url": "https://arxiv.org/abs/2612.25128v1",
+    "title_ko": "청취 노트, 사라진 멜로디: 프론티어 오디오 모델에 관계적 음고 기하학이 필요한 이유"
+   },
+   {
+    "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+    "first_author": "Weiye Hu",
+    "n_authors": 15,
+    "cat": "cs.RO",
+    "url": "https://arxiv.org/abs/2612.25122v1",
+    "title_ko": "RoboRSIBench: 신체화된 에이전트의 재귀적 자기 개선 성능 평가"
+   },
+   {
+    "title": "Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking",
+    "first_author": "Yuxin Wu",
+    "n_authors": 2,
     "cat": "cs.AI",
-    "url": "https://arxiv.org/abs/2612.22933v1",
-    "title_ko": "제로에서 진화까지: Zevo를 통한 자기 개선형 자율 모델 개발"
+    "url": "https://arxiv.org/abs/2612.25108v1",
+    "title_ko": "스트리밍 부분공간 추적을 통한 오블리비언 내성 지속적 모델 병합"
    },
    {
-    "title": "Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning",
-    "first_author": "Kisung Shin",
-    "n_authors": 4,
-    "cat": "cs.LG",
-    "url": "https://arxiv.org/abs/2612.22921v1",
-    "title_ko": "액터-크리틱에서 망각은 어디에 존재하는가? 지속적 강화 학습에서의 컴포넌트별 진단 및 표적 보호"
-   },
-   {
-    "title": "Automated discovery of quantum-enhanced telescopes",
-    "first_author": "Sören Arlt",
+    "title": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
+    "first_author": "Xuan Zhong Feng",
     "n_authors": 3,
-    "cat": "quant-ph",
-    "url": "https://arxiv.org/abs/2612.22914v1",
-    "title_ko": "양자 강화 망원경의 자동화된 발견"
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.25099v1",
+    "title_ko": "CPGLM: 최소 유의 차이(MID) 맥락을 고려한 임상 진료 지침 초안 작성을 위한 에이전트 기반 워크플로우"
    },
    {
-    "title": "Training-Seed Sensitivity in NeuralBoneReg: A Training- Free Distance-Grid Alternative",
-    "first_author": "Hamed Amini",
-    "n_authors": 2,
-    "cat": "cs.CV",
-    "url": "https://arxiv.org/abs/2612.22913v1",
-    "title_ko": "NeuralBoneReg에서의 학습 시드 민감도: 학습이 필요 없는 거리 격자 대안"
-   },
-   {
-    "title": "DeepPCB: Can AI Models Function as Practical PCB Co-Designers?",
-    "first_author": "Loren Ashfield",
+    "title": "Computing, or Even Approximating, Planning Width Is Hard, Really",
+    "first_author": "Andrzej Kaczmarczyk",
     "n_authors": 2,
     "cat": "cs.AI",
-    "url": "https://arxiv.org/abs/2612.22897v1",
-    "title_ko": "DeepPCB: AI 모델이 실용적인 PCB 공동 설계자 역할을 할 수 있을까?"
+    "url": "https://arxiv.org/abs/2612.25088v1",
+    "title_ko": "계획 폭을 계산하거나 심지어 대략적으로라도 추정하는 것은 정말로 어려운 일입니다."
+   },
+   {
+    "title": "Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales",
+    "first_author": "Ribka Tiruneh",
+    "n_authors": 3,
+    "cat": "cs.NE",
+    "url": "https://arxiv.org/abs/2612.25084v1",
+    "title_ko": "축소된 규모에서 CA3에서 영감을 받은 스파이크 신경망의 패턴 저장 및 검색"
+   },
+   {
+    "title": "Theta: A Foundation Model of Neural Networks",
+    "first_author": "Boris Knyazev",
+    "n_authors": 11,
+    "cat": "cs.LG",
+    "url": "https://arxiv.org/abs/2612.25075v1",
+    "title_ko": "Theta: 신경망의 기초 모델"
    }
   ]
  }
