@@ -1,0 +1,328 @@
+{
+ "date": "2026-12-19",
+ "github": {
+  "repos": [
+   {
+    "rank": 1,
+    "name": "BitterSecurity/Decepticon",
+    "desc": "Autonomous Hacking Agent for Red Team",
+    "lang": "Python",
+    "stars": 19961,
+    "stars_week": 8324,
+    "desc_ko": "Red Team을 위한 자율 해킹 에이전트"
+   },
+   {
+    "rank": 2,
+    "name": "twobirdsfly/Hentai-Park",
+    "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "lang": "TypeScript",
+    "stars": 19865,
+    "stars_week": 13305,
+    "desc_ko": "크로스 플랫폼 성인 콘텐츠 모음 클라이언트: 화보, 동영상, ASMR, 소설 및 게임 리소스, 통합 검색, 인기 순위, 읽기 및 재생, 구독 및 최신화 추적, 오프라인 다운로드 및 개인정보 보호 지원 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
+   },
+   {
+    "rank": 3,
+    "name": "mksglu/context-mode",
+    "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "lang": "JavaScript",
+    "stars": 42498,
+    "stars_week": 6461,
+    "desc_ko": "코딩 agent의 컨텍스트 윈도우에서 도구 출력 결과를 제외해주는 무료 로컬 플러그인. 샌드박스 및 SQLite FTS5 검색으로 컨텍스트 바이트 99% 감소. Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI 및 4개 이상의 agent 지원. 텔레메트리 수집 없음."
+   },
+   {
+    "rank": 4,
+    "name": "openai/plugins",
+    "desc": "OpenAI Plugins",
+    "lang": "JavaScript",
+    "stars": 11973,
+    "stars_week": 2209,
+    "desc_ko": "OpenAI Plugins"
+   },
+   {
+    "rank": 5,
+    "name": "langbot-app/LangBot",
+    "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+    "lang": "Python",
+    "stars": 25826,
+    "stars_week": 4378,
+    "desc_ko": "채팅에서 작동하는 AI 에이전트 - 대화 속에서 AI가 일을 하게 하세요 / 워크플로우, 에이전트, 지식, 플러그인 / Discord / Slack / LINE / Telegram / WeChat(기업 위챗, 기업 위챗 AI 봇, 공식 계정) / Feishu / DingTalk / QQ / WhatsApp / Matrix 예: ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica와 연동"
+   },
+   {
+    "rank": 6,
+    "name": "Ray-lea/Argus",
+    "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+    "lang": "Rust",
+    "stars": 26065,
+    "stars_week": 11560,
+    "desc_ko": "최신 Windows 작업 관리자 · Rust와 GPUI Kit으로 구축된 Windows용 최신 작업 관리자."
+   },
+   {
+    "rank": 7,
+    "name": "zed-industries/gpui",
+    "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+    "lang": "Rust",
+    "stars": 7758,
+    "stars_week": 3244,
+    "desc_ko": "즉시 모드와 유지 모드를 결합한, Rust용 GPU 가속 오픈 소스 UI 프레임워크. 🚀"
+   },
+   {
+    "rank": 8,
+    "name": "shanraisshan/claude-code-best-practice",
+    "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "lang": "HTML",
+    "stars": 73518,
+    "stars_week": 2256,
+    "desc_ko": "vibe coding에서 agentic engineering까지 - 연습이 Claude를 완벽하게 만든다"
+   },
+   {
+    "rank": 9,
+    "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "desc": "",
+    "lang": "Lua",
+    "stars": 2335,
+    "stars_week": 307
+   },
+   {
+    "rank": 10,
+    "name": "magnitudedev/magnitude",
+    "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "lang": "Rust",
+    "stars": 22309,
+    "stars_week": 5835,
+    "desc_ko": "GPU, RAM, SSD에 모델을 분산하여 일반 Mac과 PC에서도 실행되도록 하는 오픈소스 추론 엔진입니다. Apple Silicon, NVIDIA, AMD, Intel 또는 CPU만으로도 작동합니다."
+   },
+   {
+    "rank": 11,
+    "name": "koala73/worldmonitor",
+    "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "lang": "TypeScript",
+    "stars": 95585,
+    "stars_week": 3418,
+    "desc_ko": "오픈소스 실시간 글로벌 인텔리전스 대시보드, REST API 및 MCP 서버 — 실시간 지정학, 분쟁, 해운 요충지, 시장, 국가 리스크 정보 제공."
+   },
+   {
+    "rank": 12,
+    "name": "NousResearch/hermes-agent",
+    "desc": "The agent that grows with you",
+    "lang": "Python",
+    "stars": 274257,
+    "stars_week": 4257,
+    "desc_ko": "당신과 함께 성장하는 에이전트"
+   },
+   {
+    "rank": 13,
+    "name": "Leonxlnx/cinetic",
+    "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "lang": "TypeScript",
+    "stars": 3962,
+    "stars_week": 1093,
+    "desc_ko": "코딩 에이전트가 디렉팅하는, 코드로 만든 시네마틱 런칭 필름 및 모션 디자인."
+   },
+   {
+    "rank": 14,
+    "name": "shiyu-coder/Kronos",
+    "desc": "Kronos: A Foundation Model for the Language of Financial Markets",
+    "lang": "Python",
+    "stars": 50141,
+    "stars_week": 1358,
+    "desc_ko": "Kronos: 금융 시장의 언어를 위한 파운데이션 모델"
+   },
+   {
+    "rank": 15,
+    "name": "jesdga95/basalt",
+    "desc": "Local inference engine optimized for NVIDIA Blackwell",
+    "lang": "C++",
+    "stars": 8306,
+    "stars_week": 2461,
+    "desc_ko": "NVIDIA Blackwell에 최적화된 로컬 추론 엔진"
+   },
+   {
+    "rank": 16,
+    "name": "stablyai/orca",
+    "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "lang": "TypeScript",
+    "stars": 194405,
+    "stars_week": 19640,
+    "desc_ko": "Orca를 사용하면 기존 구독 서비스(예: Claude Code, Grok, Agy, Codex)로 복수의 봇을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다."
+   }
+  ]
+ },
+ "hn": {
+  "items": [
+   {
+    "title": "Anna's Archive Torrent Swarm Triage",
+    "url": "https://project-elyx.github.io/ATor/",
+    "domain": "project-elyx.github.io",
+    "points": 766,
+    "comments": 238,
+    "hn_url": "https://news.ycombinator.com/item?id=50955002",
+    "title_ko": "Anna's Archive 토렌트 스웜 트리아지"
+   },
+   {
+    "title": "Muse Glimmer 30B",
+    "url": "https://dev.meta.ai/models/muse-glimmer",
+    "domain": "dev.meta.ai",
+    "points": 164,
+    "comments": 48,
+    "hn_url": "https://news.ycombinator.com/item?id=50957517",
+    "title_ko": "Muse Glimmer 30B"
+   },
+   {
+    "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+    "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+    "domain": "knoxcall.com",
+    "points": 115,
+    "comments": 31,
+    "hn_url": "https://news.ycombinator.com/item?id=50957204",
+    "title_ko": "Redis, GitHub 침해 확인: 탈취된 계정이 서명 키에 영향"
+   },
+   {
+    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+    "url": "https://github.com/V3sr/chonk.cpp",
+    "domain": "github.com",
+    "points": 151,
+    "comments": 58,
+    "hn_url": "https://news.ycombinator.com/item?id=50956530",
+    "title_ko": "Show HN: Mistral 5 Nano (95B)를 탑재한 단일 RTX 3090에서 107.9 tok/s 달성"
+   },
+   {
+    "title": "New versions of CockroachDB are going to be closed source",
+    "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+    "domain": "cockroachlabs.com",
+    "points": 133,
+    "comments": 91,
+    "hn_url": "https://news.ycombinator.com/item?id=50957123",
+    "title_ko": "CockroachDB 새 버전들이 비공개 소스로 전환됩니다"
+   },
+   {
+    "title": "GTA VI Now Playable at 30 FPS on Linux",
+    "url": "https://portwatch-vi.xyz/",
+    "domain": "portwatch-vi.xyz",
+    "points": 83,
+    "comments": 38,
+    "hn_url": "https://news.ycombinator.com/item?id=50957790",
+    "title_ko": "이제 Linux에서 GTA VI를 30 FPS로 플레이 가능"
+   },
+   {
+    "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+    "url": "https://github.com/emberian/swarmholler",
+    "domain": "github.com",
+    "points": 172,
+    "comments": 10,
+    "hn_url": "https://news.ycombinator.com/item?id=50954980",
+    "title_ko": "Swarmholler: Anna's Archive 및 기타 도서·논문 카탈로그 오프라인 검색"
+   },
+   {
+    "title": "GPT‑Live‑1.2 with full-duplex video",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "domain": "openai.com",
+    "points": 369,
+    "comments": 163,
+    "hn_url": "https://news.ycombinator.com/item?id=50953208",
+    "title_ko": "전이중(Full-duplex) 비디오를 지원하는 GPT‑Live‑1.2"
+   },
+   {
+    "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+    "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
+    "domain": "reuters.com",
+    "points": 128,
+    "comments": 138,
+    "hn_url": "https://news.ycombinator.com/item?id=50957554",
+    "title_ko": "건강보험 CEO 살해범 Luigi Mangione에게 징역 35년 선고"
+   },
+   {
+    "title": "Gemini Helium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "domain": "blog.google",
+    "points": 552,
+    "comments": 456,
+    "hn_url": "https://news.ycombinator.com/item?id=50953587",
+    "title_ko": "Gemini Helium"
+   }
+  ]
+ },
+ "arxiv": {
+  "papers": [
+   {
+    "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+    "first_author": "Umair Nawaz",
+    "n_authors": 6,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.29444v1",
+    "title_ko": "결함 적응형 재앵커링을 통한 엣지에서의 비디오 월드 모델 가속화"
+   },
+   {
+    "title": "Joint Discrete Diffusion",
+    "first_author": "Andreas Bjerregaard",
+    "n_authors": 2,
+    "cat": "cs.LG",
+    "url": "https://arxiv.org/abs/2612.29437v1",
+    "title_ko": "결합 이산 확산"
+   },
+   {
+    "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+    "first_author": "Qingle Liu",
+    "n_authors": 23,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.29424v1",
+    "title_ko": "FrontierCutBench: 전문적인 비디오 편집 및 제작을 위한 AI 에이전트 벤치마킹"
+   },
+   {
+    "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+    "first_author": "Tommaso Galliena",
+    "n_authors": 3,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.29421v1",
+    "title_ko": "중요한 곳의 토큰: 3D 마스크드 오토인코딩을 위한 놀라움 기반 적응형 토큰화"
+   },
+   {
+    "title": "Executable annotations of SAE features",
+    "first_author": "Aditya N. Singh",
+    "n_authors": 1,
+    "cat": "cs.LG",
+    "url": "https://arxiv.org/abs/2612.29416v1",
+    "title_ko": "SAE 피처의 실행 가능한 주석"
+   },
+   {
+    "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+    "first_author": "Tian Gao",
+    "n_authors": 7,
+    "cat": "cs.RO",
+    "url": "https://arxiv.org/abs/2612.29411v1",
+    "title_ko": "정책이 볼 수 없는 것: 관측 가능성 추정을 통한 로봇 데이터 큐레이션"
+   },
+   {
+    "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
+    "first_author": "Arnav Mantro",
+    "n_authors": 2,
+    "cat": "cs.CL",
+    "url": "https://arxiv.org/abs/2612.29410v1",
+    "title_ko": "두 번 묻기: 충실도 평가를 위한 양방향 크로스 앤코더 스코어링"
+   },
+   {
+    "title": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion",
+    "first_author": "Benito van der Zander",
+    "n_authors": 3,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.29405v1",
+    "title_ko": "최소 프런트도어 조정 세트: 일반화된 완전 기준을 위한 빠른 알고리즘"
+   },
+   {
+    "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
+    "first_author": "Subrata Ashe",
+    "n_authors": 4,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.29403v1",
+    "title_ko": "코퍼스의 저주: 모델은 카운팅과 조합을 넘어 추론하는가?"
+   },
+   {
+    "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
+    "first_author": "Soroosh Tayebi Arasteh",
+    "n_authors": 3,
+    "cat": "cs.CL",
+    "url": "https://arxiv.org/abs/2612.29399v1",
+    "title_ko": "CRISP: 개입 기반 사고의 연쇄(Chain-of-Thought) 충실도를 위한 타당성 기준"
+   }
+  ]
+ }
+}
