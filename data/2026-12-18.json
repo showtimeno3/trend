@@ -7,8 +7,8 @@
     "name": "BitterSecurity/Decepticon",
     "desc": "Autonomous Hacking Agent for Red Team",
     "lang": "Python",
-    "stars": 19120,
-    "stars_week": 7756,
+    "stars": 19235,
+    "stars_week": 8324,
     "desc_ko": "Red Team을 위한 자율 해킹 에이전트"
    },
    {
@@ -16,8 +16,8 @@
     "name": "twobirdsfly/Hentai-Park",
     "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
     "lang": "TypeScript",
-    "stars": 19225,
-    "stars_week": 12710,
+    "stars": 19305,
+    "stars_week": 13305,
     "desc_ko": "크로스 플랫폼 성인 콘텐츠 모음 클라이언트: 화보, 동영상, ASMR, 소설 및 게임 리소스, 통합 검색, 인기 순위, 읽기 및 재생, 구독 및 최신화 추적, 오프라인 다운로드 및 개인정보 보호 지원 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
    },
    {
@@ -25,8 +25,8 @@
     "name": "mksglu/context-mode",
     "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
     "lang": "JavaScript",
-    "stars": 42122,
-    "stars_week": 6499,
+    "stars": 42158,
+    "stars_week": 6461,
     "desc_ko": "코딩 agent의 컨텍스트 윈도우에서 도구 출력 결과를 제외해주는 무료 로컬 플러그인. 샌드박스 및 SQLite FTS5 검색으로 컨텍스트 바이트 99% 감소. Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI 및 4개 이상의 agent 지원. 텔레메트리 수집 없음."
    },
    {
@@ -34,8 +34,8 @@
     "name": "langbot-app/LangBot",
     "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
     "lang": "Python",
-    "stars": 25576,
-    "stars_week": 5035,
+    "stars": 25608,
+    "stars_week": 4378,
     "desc_ko": "채팅에서 작동하는 AI 에이전트 - 대화 속에서 AI가 일을 하게 하세요 / 워크플로우, 에이전트, 지식, 플러그인 / Discord / Slack / LINE / Telegram / WeChat(기업 위챗, 기업 위챗 AI 봇, 공식 계정) / Feishu / DingTalk / QQ / WhatsApp / Matrix 예: ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica와 연동"
    },
    {
@@ -43,8 +43,8 @@
     "name": "magnitudedev/magnitude",
     "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
     "lang": "Rust",
-    "stars": 21750,
-    "stars_week": 6972,
+    "stars": 21804,
+    "stars_week": 5835,
     "desc_ko": "GPU, RAM, SSD에 모델을 분산하여 일반 Mac과 PC에서도 실행되도록 하는 오픈소스 추론 엔진입니다. Apple Silicon, NVIDIA, AMD, Intel 또는 CPU만으로도 작동합니다."
    },
    {
@@ -52,8 +52,8 @@
     "name": "koala73/worldmonitor",
     "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
     "lang": "TypeScript",
-    "stars": 95406,
-    "stars_week": 3507,
+    "stars": 95431,
+    "stars_week": 3418,
     "desc_ko": "오픈소스 실시간 글로벌 인텔리전스 대시보드, REST API 및 MCP 서버 — 실시간 지정학, 분쟁, 해운 요충지, 시장, 국가 리스크 정보 제공."
    },
    {
@@ -61,8 +61,8 @@
     "name": "openai/plugins",
     "desc": "OpenAI Plugins",
     "lang": "JavaScript",
-    "stars": 11195,
-    "stars_week": 907,
+    "stars": 11318,
+    "stars_week": 2209,
     "desc_ko": "OpenAI Plugins"
    },
    {
@@ -70,8 +70,8 @@
     "name": "MiniMax-AI/minimax-code",
     "desc": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
     "lang": "TypeScript",
-    "stars": 3762,
-    "stars_week": 1071,
+    "stars": 3769,
+    "stars_week": 940,
     "desc_ko": "MiniMax Code: 비용 및 어텐션 제약 조건 하에서의 지능 제공"
    },
    {
@@ -79,8 +79,8 @@
     "name": "KKKKhazix/khazix-skills",
     "desc": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
     "lang": "Python",
-    "stars": 24098,
-    "stars_week": 1082,
+    "stars": 24126,
+    "stars_week": 952,
     "desc_ko": "디지털 라이프 카즈크(数字生命卡兹克)가 오픈소스화한 AI Skills 모음집 | agent-cast(다중 모델 협업), leader, storage-analyzer, aihot, neat-freak, hv-analysis, khazix-writer — Claude Code, Codex 및 40개 이상의 에이전트"
    },
    {
@@ -88,8 +88,8 @@
     "name": "shanraisshan/claude-code-best-practice",
     "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
     "lang": "HTML",
-    "stars": 72454,
-    "stars_week": 1319,
+    "stars": 72591,
+    "stars_week": 2256,
     "desc_ko": "vibe coding에서 agentic engineering까지 - 연습이 Claude를 완벽하게 만든다"
    },
    {
@@ -97,8 +97,8 @@
     "name": "NousResearch/hermes-agent",
     "desc": "The agent that grows with you",
     "lang": "Python",
-    "stars": 273928,
-    "stars_week": 4237,
+    "stars": 273954,
+    "stars_week": 4257,
     "desc_ko": "당신과 함께 성장하는 에이전트"
    },
    {
@@ -106,8 +106,8 @@
     "name": "jesdga95/basalt",
     "desc": "Local inference engine optimized for NVIDIA Blackwell",
     "lang": "C++",
-    "stars": 8010,
-    "stars_week": 2714,
+    "stars": 8049,
+    "stars_week": 2461,
     "desc_ko": "NVIDIA Blackwell에 최적화된 로컬 추론 엔진"
    },
    {
@@ -115,8 +115,8 @@
     "name": "hindsightai/hindsight",
     "desc": "Hindsight: Agent Memory That Learns",
     "lang": "Python",
-    "stars": 74522,
-    "stars_week": 7890,
+    "stars": 74558,
+    "stars_week": 6103,
     "desc_ko": "Hindsight: 학습하는 Agent Memory"
    },
    {
@@ -124,8 +124,8 @@
     "name": "forcedotcom/sf-skills",
     "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
     "lang": "Python",
-    "stars": 1755,
-    "stars_week": 483,
+    "stars": 1759,
+    "stars_week": 506,
     "desc_ko": "애플리케이션 구축을 위한 Salesforce의 엄선된 에이전트 스킬 컬렉션입니다. Agentforce Vibes에 최적화되어 있으며 모든 AI 도구와 호환됩니다."
    },
    {
@@ -133,8 +133,8 @@
     "name": "DietrichGebert/ponytail",
     "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
     "lang": "JavaScript",
-    "stars": 215398,
-    "stars_week": 7014,
+    "stars": 215465,
+    "stars_week": 7133,
     "desc_ko": "AI 에이전트가 팀 내에서 가장 게으른 시니어 개발자처럼 생각하게 만듭니다. 가장 좋은 코드는 작성하지 않은 코드입니다."
    }
   ]
@@ -145,91 +145,91 @@
     "title": "Mistral 5 Nano and Flash",
     "url": "https://mistral.ai/news/mistral-5/",
     "domain": "mistral.ai",
-    "points": 775,
-    "comments": 216,
+    "points": 987,
+    "comments": 268,
     "hn_url": "https://news.ycombinator.com/item?id=50940325",
     "title_ko": "Mistral 5 Nano 및 Flash"
-   },
-   {
-    "title": "Keycloak authentication bypass/account takeover vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-    "domain": "nvd.nist.gov",
-    "points": 202,
-    "comments": 47,
-    "hn_url": "https://news.ycombinator.com/item?id=50942394",
-    "title_ko": "Keycloak 인증 우회/계정 탈취 취약점"
    },
    {
     "title": "Bill C-22's passage is a generational mistake",
     "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
     "domain": "openmedia.org",
-    "points": 1163,
-    "comments": 323,
+    "points": 1283,
+    "comments": 358,
     "hn_url": "https://news.ycombinator.com/item?id=50936183",
     "title_ko": "Bill C-22 통과는 세대적인 실수다"
+   },
+   {
+    "title": "Keycloak authentication bypass/account takeover vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+    "domain": "nvd.nist.gov",
+    "points": 281,
+    "comments": 67,
+    "hn_url": "https://news.ycombinator.com/item?id=50942394",
+    "title_ko": "Keycloak 인증 우회/계정 탈취 취약점"
+   },
+   {
+    "title": "Mathocalypse Tracker",
+    "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+    "domain": "defensesindepth.bio",
+    "points": 55,
+    "comments": 33,
+    "hn_url": "https://news.ycombinator.com/item?id=50945279",
+    "title_ko": "Mathocalypse Tracker"
    },
    {
     "title": "Goodbye Electron: Native desktop and web on Rune",
     "url": "https://opencode.ai/changelog/v2.6.0",
     "domain": "opencode.ai",
-    "points": 751,
-    "comments": 425,
+    "points": 816,
+    "comments": 472,
     "hn_url": "https://news.ycombinator.com/item?id=50936753",
     "title_ko": "Goodbye Electron: Rune 기반 네이티브 데스크톱 및 웹"
    },
    {
-    "title": "Claude Conjectures",
-    "url": "https://www.anthropic.com/conjectures",
-    "domain": "anthropic.com",
-    "points": 422,
-    "comments": 241,
-    "hn_url": "https://news.ycombinator.com/item?id=50938868",
-    "title_ko": "Claude 추측들"
+    "title": "Gmail \"Send as\" for third-party accounts is staying",
+    "url": "https://support.google.com/mail/answer/17101213?hl=en",
+    "domain": "support.google.com",
+    "points": 36,
+    "comments": 12,
+    "hn_url": "https://news.ycombinator.com/item?id=50931799",
+    "title_ko": "서드파티 계정용 Gmail \"다른 주소로 보내기\" 기능 유지"
+   },
+   {
+    "title": "Π1: Expanding the Horizon of Physical Autonomy",
+    "url": "https://www.pi.website/blog/pi1",
+    "domain": "pi.website",
+    "points": 30,
+    "comments": 4,
+    "hn_url": "https://news.ycombinator.com/item?id=50945268",
+    "title_ko": "Π1: 물리적 자율성의 지평 확장"
    },
    {
     "title": "1Password autofill leaked name, email and partial card numbers",
     "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
     "domain": "terra.security",
-    "points": 250,
-    "comments": 121,
+    "points": 339,
+    "comments": 159,
     "hn_url": "https://news.ycombinator.com/item?id=50939439",
     "title_ko": "1Password 자동 완성 기능에서 이름, 이메일 및 일부 카드 번호 유출"
-   },
-   {
-    "title": "Pangram Bounty Claimed",
-    "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
-    "domain": "pangram.com",
-    "points": 33,
-    "comments": 4,
-    "hn_url": "https://news.ycombinator.com/item?id=50944080",
-    "title_ko": "Pangram 바운티 수령됨"
-   },
-   {
-    "title": "Google Search now forcing login after 30 results",
-    "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
-    "domain": "seroundtable.com",
-    "points": 295,
-    "comments": 168,
-    "hn_url": "https://news.ycombinator.com/item?id=50928360",
-    "title_ko": "Google Search, 30개 결과 검색 후 로그인 강제 적용"
-   },
-   {
-    "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
-    "url": "https://github.com/FedNazar/KittenRed",
-    "domain": "github.com",
-    "points": 9,
-    "comments": 1,
-    "hn_url": "https://news.ycombinator.com/item?id=50944081",
-    "title_ko": "Show HN: Kitten Red – zlib -9에 가까운 압축률과 LZ4급 디코드 속도"
    },
    {
     "title": "Internet Friends",
     "url": "https://xkcd.com/3338/",
     "domain": "xkcd.com",
-    "points": 1526,
-    "comments": 312,
+    "points": 1932,
+    "comments": 400,
     "hn_url": "https://news.ycombinator.com/item?id=50924121",
     "title_ko": "인터넷 친구들"
+   },
+   {
+    "title": "Magnolia, a free post-quantum CA operated in Europe",
+    "url": "https://blog.magnolia-ca.eu/hello/",
+    "domain": "blog.magnolia-ca.eu",
+    "points": 173,
+    "comments": 19,
+    "hn_url": "https://news.ycombinator.com/item?id=50942178",
+    "title_ko": "Magnolia, 유럽에서 운영되는 무료 양자 내성 CA"
    }
   ]
  },
