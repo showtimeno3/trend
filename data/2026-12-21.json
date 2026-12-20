@@ -1,0 +1,320 @@
+{
+ "date": "2026-12-21",
+ "github": {
+  "repos": [
+   {
+    "rank": 1,
+    "name": "BitterSecurity/Decepticon",
+    "desc": "Autonomous Hacking Agent for Red Team",
+    "lang": "Python",
+    "stars": 21068,
+    "stars_week": 9188,
+    "desc_ko": "Red Team을 위한 자율 해킹 에이전트"
+   },
+   {
+    "rank": 2,
+    "name": "openai/plugins",
+    "desc": "OpenAI Plugins",
+    "lang": "JavaScript",
+    "stars": 12433,
+    "stars_week": 3634,
+    "desc_ko": "OpenAI Plugins"
+   },
+   {
+    "rank": 3,
+    "name": "shanraisshan/claude-code-best-practice",
+    "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "lang": "HTML",
+    "stars": 74419,
+    "stars_week": 4166,
+    "desc_ko": "vibe coding에서 agentic engineering까지 - 연습이 Claude를 완벽하게 만든다"
+   },
+   {
+    "rank": 4,
+    "name": "twobirdsfly/Hentai-Park",
+    "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "lang": "TypeScript",
+    "stars": 21013,
+    "stars_week": 11441,
+    "desc_ko": "크로스 플랫폼 성인 콘텐츠 모음 클라이언트: 화보, 동영상, ASMR, 소설 및 게임 리소스, 통합 검색, 인기 순위, 읽기 및 재생, 구독 및 최신화 추적, 오프라인 다운로드 및 개인정보 보호 지원 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
+   },
+   {
+    "rank": 5,
+    "name": "Ray-lea/Argus",
+    "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+    "lang": "Rust",
+    "stars": 29072,
+    "stars_week": 11610,
+    "desc_ko": "최신 Windows 작업 관리자 · Rust와 GPUI Kit으로 구축된 Windows용 최신 작업 관리자."
+   },
+   {
+    "rank": 6,
+    "name": "Leonxlnx/cinetic",
+    "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "lang": "TypeScript",
+    "stars": 6785,
+    "stars_week": 3162,
+    "desc_ko": "코딩 에이전트가 디렉팅하는, 코드로 만든 시네마틱 런칭 필름 및 모션 디자인."
+   },
+   {
+    "rank": 7,
+    "name": "mksglu/context-mode",
+    "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "lang": "JavaScript",
+    "stars": 43213,
+    "stars_week": 5515,
+    "desc_ko": "코딩 agent의 컨텍스트 윈도우에서 도구 출력 결과를 제외해주는 무료 로컬 플러그인. 샌드박스 및 SQLite FTS5 검색으로 컨텍스트 바이트 99% 감소. Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI 및 4개 이상의 agent 지원. 텔레메트리 수집 없음."
+   },
+   {
+    "rank": 8,
+    "name": "abhinavxd/libredesk",
+    "desc": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+    "lang": "Go",
+    "stars": 5581,
+    "stars_week": 1794,
+    "desc_ko": "단일 바이너리로 제공되는 오픈소스 셀프 호스팅 고객 지원 데스크. Intercom, Zendesk, Chatwoot의 가벼운 대안."
+   },
+   {
+    "rank": 9,
+    "name": "google-gemini/gemini-skills",
+    "desc": "Skills for the Gemini API, SDK and model/agent interactions",
+    "lang": "Python",
+    "stars": 7433,
+    "stars_week": 1508,
+    "desc_ko": "Gemini API, SDK 및 모델/에이전트 상호작용을 위한 Skills"
+   },
+   {
+    "rank": 10,
+    "name": "magnitudedev/magnitude",
+    "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "lang": "Rust",
+    "stars": 23373,
+    "stars_week": 4755,
+    "desc_ko": "GPU, RAM, SSD에 모델을 분산하여 일반 Mac과 PC에서도 실행되도록 하는 오픈소스 추론 엔진입니다. Apple Silicon, NVIDIA, AMD, Intel 또는 CPU만으로도 작동합니다."
+   },
+   {
+    "rank": 11,
+    "name": "NousResearch/hermes-agent",
+    "desc": "The agent that grows with you",
+    "lang": "Python",
+    "stars": 274863,
+    "stars_week": 3944,
+    "desc_ko": "당신과 함께 성장하는 에이전트"
+   },
+   {
+    "rank": 12,
+    "name": "langbot-app/LangBot",
+    "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+    "lang": "Python",
+    "stars": 26299,
+    "stars_week": 2531,
+    "desc_ko": "채팅에서 작동하는 AI 에이전트 - 대화 속에서 AI가 일을 하게 하세요 / 워크플로우, 에이전트, 지식, 플러그인 / Discord / Slack / LINE / Telegram / WeChat(기업 위챗, 기업 위챗 AI 봇, 공식 계정) / Feishu / DingTalk / QQ / WhatsApp / Matrix 예: ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica와 연동"
+   },
+   {
+    "rank": 13,
+    "name": "shiyu-coder/Kronos",
+    "desc": "Kronos: A Foundation Model for the Language of Financial Markets",
+    "lang": "Python",
+    "stars": 50390,
+    "stars_week": 1443,
+    "desc_ko": "Kronos: 금융 시장의 언어를 위한 파운데이션 모델"
+   },
+   {
+    "rank": 14,
+    "name": "mattpocock/skills",
+    "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+    "lang": "Shell",
+    "stars": 353812,
+    "stars_week": 7742,
+    "desc_ko": "진짜 엔지니어들을 위한 Skills. 내 .agents 디렉토리에서 바로 가져왔습니다."
+   },
+   {
+    "rank": 15,
+    "name": "stablyai/orca",
+    "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "lang": "TypeScript",
+    "stars": 198774,
+    "stars_week": 19157,
+    "desc_ko": "Orca를 사용하면 기존 구독 서비스(예: Claude Code, Grok, Agy, Codex)로 복수의 봇을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다."
+   }
+  ]
+ },
+ "hn": {
+  "items": [
+   {
+    "title": "I got a live feed of everyone's Gemini chat titles",
+    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "domain": "paul.koeck.dev",
+    "points": 254,
+    "comments": 70,
+    "hn_url": "https://news.ycombinator.com/item?id=50980867",
+    "title_ko": "모든 사람의 Gemini 채팅 제목 라이브 피드를 가져왔습니다."
+   },
+   {
+    "title": "Mistral 5 Architecture Notes",
+    "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+    "domain": "sebastianraschka.com",
+    "points": 282,
+    "comments": 36,
+    "hn_url": "https://news.ycombinator.com/item?id=50952276",
+    "title_ko": "Mistral 5 아키텍처 노트"
+   },
+   {
+    "title": "Ask HN: What are your predictions for 2027?",
+    "url": "https://news.ycombinator.com/item?id=50977627",
+    "domain": "news.ycombinator.com",
+    "points": 305,
+    "comments": 730,
+    "hn_url": "https://news.ycombinator.com/item?id=50977627",
+    "title_ko": "Ask HN: 2027년에 대한 여러분의 예측은 무엇인가요?"
+   },
+   {
+    "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+    "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+    "domain": "core77.com",
+    "points": 90,
+    "comments": 25,
+    "hn_url": "https://news.ycombinator.com/item?id=50935846",
+    "title_ko": "The Load Choker: 결속 작업을 더 빠르고 안전하게 만들어 주는 호주의 발명품"
+   },
+   {
+    "title": "Iskierka – programming language for synthetic data generation",
+    "url": "https://github.com/wojfil/iskierka",
+    "domain": "github.com",
+    "points": 31,
+    "comments": 2,
+    "hn_url": "https://news.ycombinator.com/item?id=50981562",
+    "title_ko": "Iskierka – 합성 데이터 생성을 위한 프로그래밍 언어"
+   },
+   {
+    "title": "A 17 year old macOS bug",
+    "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+    "domain": "blog.yossarian.net",
+    "points": 115,
+    "comments": 15,
+    "hn_url": "https://news.ycombinator.com/item?id=50979750",
+    "title_ko": "17년 된 macOS 버그"
+   },
+   {
+    "title": "Show HN: A web browser for going down rabbit holes",
+    "url": "https://news.ycombinator.com/item?id=50975131",
+    "domain": "news.ycombinator.com",
+    "points": 387,
+    "comments": 172,
+    "hn_url": "https://news.ycombinator.com/item?id=50975131",
+    "title_ko": "Show HN: 래빗 홀에 빠져들기 위한 웹 브라우저"
+   },
+   {
+    "title": "3FS: High Performance Distributed Filesystem",
+    "url": "https://github.com/deepseek-ai/3fs",
+    "domain": "github.com",
+    "points": 226,
+    "comments": 47,
+    "hn_url": "https://news.ycombinator.com/item?id=50979897",
+    "title_ko": "3FS: 고성능 분산 파일시스템"
+   },
+   {
+    "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+    "url": "https://luxir.org/",
+    "domain": "luxir.org",
+    "points": 88,
+    "comments": 16,
+    "hn_url": "https://news.ycombinator.com/item?id=50979538",
+    "title_ko": "Luxir: 분석 엔진을 탑재한 오픈소스 전문(Full-text), 벡터 및 패싯 검색"
+   },
+   {
+    "title": "What models do when humanity disappears",
+    "url": "https://octopus-os.si/experiments/silent-earth/",
+    "domain": "octopus-os.si",
+    "points": 63,
+    "comments": 28,
+    "hn_url": "https://news.ycombinator.com/item?id=50979732",
+    "title_ko": "인류가 사라졌을 때 모델이 하는 일"
+   }
+  ]
+ },
+ "arxiv": {
+  "papers": [
+   {
+    "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+    "first_author": "Umair Nawaz",
+    "n_authors": 6,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.29444v1",
+    "title_ko": "결함 적응형 재앵커링을 통한 엣지에서의 비디오 월드 모델 가속화"
+   },
+   {
+    "title": "Joint Discrete Diffusion",
+    "first_author": "Andreas Bjerregaard",
+    "n_authors": 2,
+    "cat": "cs.LG",
+    "url": "https://arxiv.org/abs/2612.29437v1",
+    "title_ko": "결합 이산 확산"
+   },
+   {
+    "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+    "first_author": "Qingle Liu",
+    "n_authors": 23,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.29424v1",
+    "title_ko": "FrontierCutBench: 전문적인 비디오 편집 및 제작을 위한 AI 에이전트 벤치마킹"
+   },
+   {
+    "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+    "first_author": "Tommaso Galliena",
+    "n_authors": 3,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.29421v1",
+    "title_ko": "중요한 곳의 토큰: 3D 마스크드 오토인코딩을 위한 놀라움 기반 적응형 토큰화"
+   },
+   {
+    "title": "Executable annotations of SAE features",
+    "first_author": "Aditya N. Singh",
+    "n_authors": 1,
+    "cat": "cs.LG",
+    "url": "https://arxiv.org/abs/2612.29416v1",
+    "title_ko": "SAE 피처의 실행 가능한 주석"
+   },
+   {
+    "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+    "first_author": "Tian Gao",
+    "n_authors": 7,
+    "cat": "cs.RO",
+    "url": "https://arxiv.org/abs/2612.29411v1",
+    "title_ko": "정책이 볼 수 없는 것: 관측 가능성 추정을 통한 로봇 데이터 큐레이션"
+   },
+   {
+    "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
+    "first_author": "Arnav Mantro",
+    "n_authors": 2,
+    "cat": "cs.CL",
+    "url": "https://arxiv.org/abs/2612.29410v1",
+    "title_ko": "두 번 묻기: 충실도 평가를 위한 양방향 크로스 앤코더 스코어링"
+   },
+   {
+    "title": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion",
+    "first_author": "Benito van der Zander",
+    "n_authors": 3,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.29405v1",
+    "title_ko": "최소 프런트도어 조정 세트: 일반화된 완전 기준을 위한 빠른 알고리즘"
+   },
+   {
+    "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
+    "first_author": "Subrata Ashe",
+    "n_authors": 4,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.29403v1",
+    "title_ko": "코퍼스의 저주: 모델은 카운팅과 조합을 넘어 추론하는가?"
+   },
+   {
+    "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
+    "first_author": "Soroosh Tayebi Arasteh",
+    "n_authors": 3,
+    "cat": "cs.CL",
+    "url": "https://arxiv.org/abs/2612.29399v1",
+    "title_ko": "CRISP: 개입 기반 사고의 연쇄(Chain-of-Thought) 충실도를 위한 타당성 기준"
+   }
+  ]
+ }
+}
