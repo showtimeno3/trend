@@ -7,8 +7,8 @@
     "name": "BitterSecurity/Decepticon",
     "desc": "Autonomous Hacking Agent for Red Team",
     "lang": "Python",
-    "stars": 20553,
-    "stars_week": 8898,
+    "stars": 20595,
+    "stars_week": 9188,
     "desc_ko": "Red Team을 위한 자율 해킹 에이전트"
    },
    {
@@ -16,8 +16,8 @@
     "name": "twobirdsfly/Hentai-Park",
     "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
     "lang": "TypeScript",
-    "stars": 20420,
-    "stars_week": 12361,
+    "stars": 20438,
+    "stars_week": 11441,
     "desc_ko": "크로스 플랫폼 성인 콘텐츠 모음 클라이언트: 화보, 동영상, ASMR, 소설 및 게임 리소스, 통합 검색, 인기 순위, 읽기 및 재생, 구독 및 최신화 추적, 오프라인 다운로드 및 개인정보 보호 지원 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
    },
    {
@@ -25,8 +25,8 @@
     "name": "openai/plugins",
     "desc": "OpenAI Plugins",
     "lang": "JavaScript",
-    "stars": 12263,
-    "stars_week": 3250,
+    "stars": 12282,
+    "stars_week": 3634,
     "desc_ko": "OpenAI Plugins"
    },
    {
@@ -34,8 +34,8 @@
     "name": "mksglu/context-mode",
     "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
     "lang": "JavaScript",
-    "stars": 42883,
-    "stars_week": 6346,
+    "stars": 42918,
+    "stars_week": 5515,
     "desc_ko": "코딩 agent의 컨텍스트 윈도우에서 도구 출력 결과를 제외해주는 무료 로컬 플러그인. 샌드박스 및 SQLite FTS5 검색으로 컨텍스트 바이트 99% 감소. Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI 및 4개 이상의 agent 지원. 텔레메트리 수집 없음."
    },
    {
@@ -43,8 +43,8 @@
     "name": "shanraisshan/claude-code-best-practice",
     "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
     "lang": "HTML",
-    "stars": 74075,
-    "stars_week": 3360,
+    "stars": 74103,
+    "stars_week": 4166,
     "desc_ko": "vibe coding에서 agentic engineering까지 - 연습이 Claude를 완벽하게 만든다"
    },
    {
@@ -52,8 +52,8 @@
     "name": "Ray-lea/Argus",
     "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
     "lang": "Rust",
-    "stars": 27601,
-    "stars_week": 11510,
+    "stars": 27699,
+    "stars_week": 11610,
     "desc_ko": "최신 Windows 작업 관리자 · Rust와 GPUI Kit으로 구축된 Windows용 최신 작업 관리자."
    },
    {
@@ -61,8 +61,8 @@
     "name": "langbot-app/LangBot",
     "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
     "lang": "Python",
-    "stars": 26083,
-    "stars_week": 3197,
+    "stars": 26095,
+    "stars_week": 2531,
     "desc_ko": "채팅에서 작동하는 AI 에이전트 - 대화 속에서 AI가 일을 하게 하세요 / 워크플로우, 에이전트, 지식, 플러그인 / Discord / Slack / LINE / Telegram / WeChat(기업 위챗, 기업 위챗 AI 봇, 공식 계정) / Feishu / DingTalk / QQ / WhatsApp / Matrix 예: ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica와 연동"
    },
    {
@@ -70,8 +70,8 @@
     "name": "magnitudedev/magnitude",
     "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
     "lang": "Rust",
-    "stars": 22926,
-    "stars_week": 4978,
+    "stars": 22970,
+    "stars_week": 4755,
     "desc_ko": "GPU, RAM, SSD에 모델을 분산하여 일반 Mac과 PC에서도 실행되도록 하는 오픈소스 추론 엔진입니다. Apple Silicon, NVIDIA, AMD, Intel 또는 CPU만으로도 작동합니다."
    },
    {
@@ -79,8 +79,8 @@
     "name": "NousResearch/hermes-agent",
     "desc": "The agent that grows with you",
     "lang": "Python",
-    "stars": 274579,
-    "stars_week": 3924,
+    "stars": 274609,
+    "stars_week": 3944,
     "desc_ko": "당신과 함께 성장하는 에이전트"
    },
    {
@@ -88,8 +88,8 @@
     "name": "shiyu-coder/Kronos",
     "desc": "Kronos: A Foundation Model for the Language of Financial Markets",
     "lang": "Python",
-    "stars": 50295,
-    "stars_week": 1406,
+    "stars": 50312,
+    "stars_week": 1443,
     "desc_ko": "Kronos: 금융 시장의 언어를 위한 파운데이션 모델"
    },
    {
@@ -97,8 +97,8 @@
     "name": "google-gemini/gemini-skills",
     "desc": "Skills for the Gemini API, SDK and model/agent interactions",
     "lang": "Python",
-    "stars": 7067,
-    "stars_week": 1173,
+    "stars": 7119,
+    "stars_week": 1508,
     "desc_ko": "Gemini API, SDK 및 모델/에이전트 상호작용을 위한 Skills"
    },
    {
@@ -106,8 +106,8 @@
     "name": "zed-industries/gpui",
     "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
     "lang": "Rust",
-    "stars": 7991,
-    "stars_week": 2593,
+    "stars": 8007,
+    "stars_week": 2226,
     "desc_ko": "즉시 모드와 유지 모드를 결합한, Rust용 GPU 가속 오픈 소스 UI 프레임워크. 🚀"
    },
    {
@@ -115,8 +115,8 @@
     "name": "stablyai/orca",
     "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "lang": "TypeScript",
-    "stars": 196629,
-    "stars_week": 19242,
+    "stars": 196790,
+    "stars_week": 19157,
     "desc_ko": "Orca를 사용하면 기존 구독 서비스(예: Claude Code, Grok, Agy, Codex)로 복수의 봇을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다."
    },
    {
@@ -124,8 +124,8 @@
     "name": "DietrichGebert/ponytail",
     "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
     "lang": "JavaScript",
-    "stars": 216614,
-    "stars_week": 7072,
+    "stars": 216666,
+    "stars_week": 6668,
     "desc_ko": "AI 에이전트가 팀 내에서 가장 게으른 시니어 개발자처럼 생각하게 만듭니다. 가장 좋은 코드는 작성하지 않은 코드입니다."
    },
    {
@@ -133,8 +133,8 @@
     "name": "jesdga95/basalt",
     "desc": "Local inference engine optimized for NVIDIA Blackwell",
     "lang": "C++",
-    "stars": 8623,
-    "stars_week": 2300,
+    "stars": 8652,
+    "stars_week": 2194,
     "desc_ko": "NVIDIA Blackwell에 최적화된 로컬 추론 엔진"
    },
    {
@@ -142,8 +142,8 @@
     "name": "koala73/worldmonitor",
     "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
     "lang": "TypeScript",
-    "stars": 95737,
-    "stars_week": 2963,
+    "stars": 95751,
+    "stars_week": 2563,
     "desc_ko": "오픈소스 실시간 글로벌 인텔리전스 대시보드, REST API 및 MCP 서버 — 실시간 지정학, 분쟁, 해운 요충지, 시장, 국가 리스크 정보 제공."
    }
   ]
@@ -151,47 +151,38 @@
  "hn": {
   "items": [
    {
-    "title": "Don't Pay Claude API Rates",
+    "title": "Don't pay Claude API rates",
     "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
     "domain": "lukasschwab.me",
-    "points": 90,
-    "comments": 20,
+    "points": 392,
+    "comments": 199,
     "hn_url": "https://news.ycombinator.com/item?id=50971112",
-    "title_ko": "Claude API 요금을 그대로 지불하지 마세요"
+    "title_ko": "Claude API 요금을 내지 마세요"
    },
    {
-    "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+    "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
     "url": "https://news.ycombinator.com/item?id=50968353",
     "domain": "news.ycombinator.com",
-    "points": 897,
-    "comments": 308,
+    "points": 1069,
+    "comments": 361,
     "hn_url": "https://news.ycombinator.com/item?id=50968353",
-    "title_ko": "Tell HN: Opus 5.5가 모든 \"생물학 관련\" 코드 작업을 거부합니다"
+    "title_ko": "HN 알림: Opus 5.5가 \"생물학 관련\" 코드는 어떤 것이든 작성을 거부합니다"
    },
    {
     "title": "What code looks like when you're blind",
     "url": "https://quin.fyi/posts/what-code-looks-like.html",
     "domain": "quin.fyi",
-    "points": 133,
-    "comments": 17,
+    "points": 205,
+    "comments": 34,
     "hn_url": "https://news.ycombinator.com/item?id=50965110",
     "title_ko": "시각장애인이 보는 코드는 어떤 모습일까"
-   },
-   {
-    "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-    "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-    "domain": "en.ara.cat",
-    "points": 47,
-    "comments": 0,
-    "hn_url": "https://news.ycombinator.com/item?id=50969462",
-    "title_ko": "X-ray와 메스로 그림을 그리는 90세 발명가 Mateo Flórez"
    },
    {
     "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
     "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
     "domain": "theguardian.com",
-    "points": 117,
-    "comments": 55,
+    "points": 198,
+    "comments": 106,
     "hn_url": "https://news.ycombinator.com/item?id=50961166",
     "title_ko": "30년 넘게 겨울마다 '동면과 같은' 상태를 겪은 여성"
    },
@@ -199,8 +190,8 @@
     "title": "City Wikis could make the internet kinda fun again",
     "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
     "domain": "weirdgloop.org",
-    "points": 99,
-    "comments": 30,
+    "points": 164,
+    "comments": 52,
     "hn_url": "https://news.ycombinator.com/item?id=50955613",
     "title_ko": "City Wikis는 인터넷을 다시 제법 재미있게 만들 수 있다"
    },
@@ -208,8 +199,8 @@
     "title": "Notes from atop the A.I. summit",
     "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
     "domain": "idlewords.com",
-    "points": 74,
-    "comments": 30,
+    "points": 137,
+    "comments": 79,
     "hn_url": "https://news.ycombinator.com/item?id=50951469",
     "title_ko": "A.I. 서밋 정상에서 쓴 메모"
    },
@@ -217,28 +208,37 @@
     "title": "FLAME: Modified LAME MP3 encoder",
     "url": "https://github.com/marcoarment/flame",
     "domain": "github.com",
-    "points": 72,
-    "comments": 22,
+    "points": 116,
+    "comments": 46,
     "hn_url": "https://news.ycombinator.com/item?id=50945868",
     "title_ko": "FLAME: 수정된 LAME MP3 인코더"
    },
    {
-    "title": "Brilliant computer chip Diné weaving",
-    "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-    "domain": "righto.com",
-    "points": 112,
-    "comments": 15,
-    "hn_url": "https://news.ycombinator.com/item?id=50967977",
-    "title_ko": "기발한 컴퓨터 칩 Diné 직조"
+    "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+    "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+    "domain": "en.ara.cat",
+    "points": 65,
+    "comments": 4,
+    "hn_url": "https://news.ycombinator.com/item?id=50969462",
+    "title_ko": "X-ray와 메스로 그림을 그리는 90세 발명가 Mateo Flórez"
    },
    {
     "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
     "url": "https://twitter.com/mark_k/status/2134189805395120497",
     "domain": "twitter.com",
-    "points": 1811,
-    "comments": 663,
+    "points": 2021,
+    "comments": 711,
     "hn_url": "https://news.ycombinator.com/item?id=50965083",
     "title_ko": "Anthropic은 과학적 자유에 대한 가장 큰 위협 중 하나가 되고 있다"
+   },
+   {
+    "title": "Brilliant computer chip Diné weaving",
+    "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+    "domain": "righto.com",
+    "points": 133,
+    "comments": 19,
+    "hn_url": "https://news.ycombinator.com/item?id=50967977",
+    "title_ko": "기발한 컴퓨터 칩 Diné 직조"
    }
   ]
  },
