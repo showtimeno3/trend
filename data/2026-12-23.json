@@ -7,8 +7,8 @@
     "name": "Leonxlnx/cinetic",
     "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
     "lang": "TypeScript",
-    "stars": 10383,
-    "stars_week": 6203,
+    "stars": 10582,
+    "stars_week": 8028,
     "desc_ko": "코딩 에이전트가 디렉팅하는, 코드로 만든 시네마틱 런칭 필름 및 모션 디자인."
    },
    {
@@ -16,8 +16,8 @@
     "name": "openai/plugins",
     "desc": "OpenAI Plugins",
     "lang": "JavaScript",
-    "stars": 12785,
-    "stars_week": 3891,
+    "stars": 12810,
+    "stars_week": 3920,
     "desc_ko": "OpenAI Plugins"
    },
    {
@@ -25,8 +25,8 @@
     "name": "shanraisshan/claude-code-best-practice",
     "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
     "lang": "HTML",
-    "stars": 75172,
-    "stars_week": 4857,
+    "stars": 75202,
+    "stars_week": 5211,
     "desc_ko": "vibe coding에서 agentic engineering까지 - 연습이 Claude를 완벽하게 만든다"
    },
    {
@@ -34,8 +34,8 @@
     "name": "BitterSecurity/Decepticon",
     "desc": "Autonomous Hacking Agent for Red Team",
     "lang": "Python",
-    "stars": 22612,
-    "stars_week": 8514,
+    "stars": 22707,
+    "stars_week": 7614,
     "desc_ko": "Red Team을 위한 자율 해킹 에이전트"
    },
    {
@@ -43,8 +43,8 @@
     "name": "deepseek-ai/3FS",
     "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
     "lang": "C++",
-    "stars": 12108,
-    "stars_week": 830,
+    "stars": 12205,
+    "stars_week": 1383,
     "desc_ko": "AI 학습 및 추론 워크로드의 과제를 해결하기 위해 설계된 고성능 분산 파일 시스템."
    },
    {
@@ -52,8 +52,8 @@
     "name": "danieldaeschle/rusty-teams",
     "desc": "A fast, native Microsoft Teams chat client.",
     "lang": "Rust",
-    "stars": 3766,
-    "stars_week": 2750,
+    "stars": 3785,
+    "stars_week": 2253,
     "desc_ko": "빠르고 네이티브한 Microsoft Teams 채팅 클라이언트입니다."
    },
    {
@@ -61,8 +61,8 @@
     "name": "Ray-lea/Argus",
     "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
     "lang": "Rust",
-    "stars": 32821,
-    "stars_week": 11237,
+    "stars": 33108,
+    "stars_week": 11708,
     "desc_ko": "최신 Windows 작업 관리자 · Rust와 GPUI Kit으로 구축된 Windows용 최신 작업 관리자."
    },
    {
@@ -70,8 +70,8 @@
     "name": "google-gemini/gemini-skills",
     "desc": "Skills for the Gemini API, SDK and model/agent interactions",
     "lang": "Python",
-    "stars": 7755,
-    "stars_week": 2247,
+    "stars": 7782,
+    "stars_week": 2379,
     "desc_ko": "Gemini API, SDK 및 모델/에이전트 상호작용을 위한 Skills"
    },
    {
@@ -79,8 +79,8 @@
     "name": "twobirdsfly/Hentai-Park",
     "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
     "lang": "TypeScript",
-    "stars": 24353,
-    "stars_week": 9060,
+    "stars": 24441,
+    "stars_week": 7768,
     "desc_ko": "크로스 플랫폼 성인 콘텐츠 모음 클라이언트: 화보, 동영상, ASMR, 소설 및 게임 리소스, 통합 검색, 인기 순위, 읽기 및 재생, 구독 및 최신화 추적, 오프라인 다운로드 및 개인정보 보호 지원 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
    },
    {
@@ -88,8 +88,8 @@
     "name": "fastrepl/anarlog",
     "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
     "lang": "Rust",
-    "stars": 13230,
-    "stars_week": 2079,
+    "stars": 13330,
+    "stars_week": 2823,
     "desc_ko": "비공개 회의를 위한 오픈소스, 로컬 우선 AI 메모장. 봇 불필요, 로컬 SQLite, BYOK 및 Granola의 네이티브 Rust/GPUI 대안."
    },
    {
@@ -97,8 +97,8 @@
     "name": "mattpocock/skills",
     "desc": "Skills for Real Engineers. Straight from my .agents directory.",
     "lang": "Shell",
-    "stars": 355425,
-    "stars_week": 7815,
+    "stars": 355530,
+    "stars_week": 7707,
     "desc_ko": "진짜 엔지니어들을 위한 Skills. 내 .agents 디렉토리에서 바로 가져왔습니다."
    },
    {
@@ -106,35 +106,44 @@
     "name": "commaai/openpilot",
     "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
     "lang": "Python",
-    "stars": 66561,
-    "stars_week": 2104,
+    "stars": 66579,
+    "stars_week": 2160,
     "desc_ko": "openpilot은 로보틱스를 위한 운영체제입니다. 현재 300대 이상의 지원 차량에서 운전자 보조 시스템을 업그레이드합니다."
    },
    {
     "rank": 13,
-    "name": "horizon-rust/horizon",
-    "desc": "Minecraft 26.3 rewritten in Rust.",
-    "lang": "Rust",
-    "stars": 15756,
-    "stars_week": 3261,
-    "desc_ko": "Rust로 다시 작성된 Minecraft 26.3."
+    "name": "sickn33/agentic-awesome-skills",
+    "desc": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "lang": "Python",
+    "stars": 54254,
+    "stars_week": 2515,
+    "desc_ko": "Claude Code, Codex, Cursor 및 Gemini CLI를 위한 3,913개 이상의 재사용 가능한 AI 에이전트 스킬. AAS Core는 로컬 카탈로그 탐색, 에이전트 주도 선택 및 플랜 미리보기를 추가합니다. CLI, MCP 및 플러그인."
    },
    {
     "rank": 14,
-    "name": "0x4m4/hexstrike-ai",
-    "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-    "lang": "Python",
-    "stars": 16424,
-    "stars_week": 1794,
-    "desc_ko": "HexStrike AI MCP Agents는 AI 에이전트(Claude, GPT, Copilot 등)가 자동화된 침투 테스트, 취약점 발견, 버그 바운티 자동화 및 보안 연구를 위해 150개 이상의 사이버 보안 도구를 자율적으로 실행할 수 있게 해주는 고급 MCP 서버입니다. LLM과 실제 오펜시브 보안 기능을 매끄럽게 연결합니다."
+    "name": "horizon-rust/horizon",
+    "desc": "Minecraft 26.3 rewritten in Rust.",
+    "lang": "Rust",
+    "stars": 15791,
+    "stars_week": 2217,
+    "desc_ko": "Rust로 다시 작성된 Minecraft 26.3."
    },
    {
     "rank": 15,
+    "name": "0x4m4/hexstrike-ai",
+    "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+    "lang": "Python",
+    "stars": 16450,
+    "stars_week": 1867,
+    "desc_ko": "HexStrike AI MCP Agents는 AI 에이전트(Claude, GPT, Copilot 등)가 자동화된 침투 테스트, 취약점 발견, 버그 바운티 자동화 및 보안 연구를 위해 150개 이상의 사이버 보안 도구를 자율적으로 실행할 수 있게 해주는 고급 MCP 서버입니다. LLM과 실제 오펜시브 보안 기능을 매끄럽게 연결합니다."
+   },
+   {
+    "rank": 16,
     "name": "HKUDS/Vibe-Trading",
     "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
     "lang": "Python",
-    "stars": 42377,
-    "stars_week": 1452,
+    "stars": 42511,
+    "stars_week": 2103,
     "desc_ko": "\"Vibe-Trading: 나만의 개인 트레이딩 에이전트\""
    }
   ]
@@ -145,175 +154,175 @@
     "title": "Starship Caught",
     "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
     "domain": "space.com",
-    "points": 761,
-    "comments": 415,
+    "points": 1115,
+    "comments": 601,
     "hn_url": "https://news.ycombinator.com/item?id=51012156",
     "title_ko": "Starship 공중 포획 성공"
-   },
-   {
-    "title": "OpenRouter Introduces \"Verified ZDR\"",
-    "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-    "domain": "openrouter.ai",
-    "points": 250,
-    "comments": 91,
-    "hn_url": "https://news.ycombinator.com/item?id=51012951",
-    "title_ko": "OpenRouter, \"Verified ZDR\" 도입"
-   },
-   {
-    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-    "url": "https://mistral.ai/news/mistral-discovery/",
-    "domain": "mistral.ai",
-    "points": 1190,
-    "comments": 244,
-    "hn_url": "https://news.ycombinator.com/item?id=51008586",
-    "title_ko": "Mistral Discovery: 과학자들의 손에 쥐어진 프론티어 AI"
    },
    {
     "title": "Tell HN: Upvote interesting stories on /newest",
     "url": "https://news.ycombinator.com/item?id=51008888",
     "domain": "news.ycombinator.com",
-    "points": 295,
-    "comments": 35,
+    "points": 548,
+    "comments": 64,
     "hn_url": "https://news.ycombinator.com/item?id=51008888",
     "title_ko": "Tell HN: /newest에서 흥미로운 기사에 Upvote를 눌러주세요"
    },
    {
-    "title": "New York governor vetoes threat to the open web",
-    "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-    "domain": "eff.org",
-    "points": 211,
-    "comments": 44,
-    "hn_url": "https://news.ycombinator.com/item?id=50998293",
-    "title_ko": "뉴욕 주지사, 오픈 웹에 대한 위협에 거부권 행사"
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "domain": "mistral.ai",
+    "points": 1339,
+    "comments": 271,
+    "hn_url": "https://news.ycombinator.com/item?id=51008586",
+    "title_ko": "Mistral Discovery: 과학자들의 손에 쥐어진 프론티어 AI"
    },
    {
-    "title": "I do not consent to be governed by AI corporations",
-    "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-    "domain": "humanparadox.org",
-    "points": 214,
-    "comments": 50,
-    "hn_url": "https://news.ycombinator.com/item?id=51011848",
-    "title_ko": "나는 AI 기업의 지배를 받는 것에 동의하지 않는다"
+    "title": "OpenRouter Introduces \"Verified ZDR\"",
+    "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+    "domain": "openrouter.ai",
+    "points": 373,
+    "comments": 170,
+    "hn_url": "https://news.ycombinator.com/item?id=51012951",
+    "title_ko": "OpenRouter, \"Verified ZDR\" 도입"
    },
    {
-    "title": "Google got Gemini back to the frontier",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-    "domain": "blog.google",
-    "points": 157,
-    "comments": 52,
-    "hn_url": "https://news.ycombinator.com/item?id=51012173",
-    "title_ko": "구글, Gemini를 다시 프론티어 반열에 올리다"
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "url": "https://news.ycombinator.com/item?id=51016411",
+    "domain": "news.ycombinator.com",
+    "points": 196,
+    "comments": 20,
+    "hn_url": "https://news.ycombinator.com/item?id=51016411",
+    "title_ko": "Cloudflare의 Responsible AI 페이지에서 사용자 데이터로 LLM을 학습시키지 않는다는 문구를 더 이상 표시하지 않습니다."
+   },
+   {
+    "title": "Clint Eastwood Dead at 96",
+    "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+    "domain": "nytimes.com",
+    "points": 228,
+    "comments": 54,
+    "hn_url": "https://news.ycombinator.com/item?id=51017091",
+    "title_ko": "클린트 이스트우드, 향년 96세로 별세"
    },
    {
     "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
     "url": "https://mistral.ai/pricing/",
     "domain": "mistral.ai",
-    "points": 30,
-    "comments": 3,
+    "points": 180,
+    "comments": 42,
     "hn_url": "https://news.ycombinator.com/item?id=51014479",
     "title_ko": "Mistral, 새로운 Max-Tier 출시: $1.8k 상당의 Vibe 사용량"
    },
    {
-    "title": "Linux on Apple Silicon M1-M6",
-    "url": "https://aurorasilicon.org/",
-    "domain": "aurorasilicon.org",
-    "points": 693,
-    "comments": 591,
-    "hn_url": "https://news.ycombinator.com/item?id=51006486",
-    "title_ko": "Apple Silicon M1-M6 기반 Linux"
+    "title": "New York governor vetoes threat to the open web",
+    "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+    "domain": "eff.org",
+    "points": 331,
+    "comments": 91,
+    "hn_url": "https://news.ycombinator.com/item?id=50998293",
+    "title_ko": "뉴욕 주지사, 오픈 웹에 대한 위협에 거부권 행사"
    },
    {
-    "title": "An update on OpenAI's approach to safety cases",
-    "url": "https://openai.com/index/openai-safety-cases-update/",
-    "domain": "openai.com",
-    "points": 15,
-    "comments": 0,
-    "hn_url": "https://news.ycombinator.com/item?id=51015090",
-    "title_ko": "안전 사례(Safety Cases)에 대한 OpenAI의 접근 방식 업데이트"
+    "title": "A woman who mapped the moon",
+    "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+    "domain": "themarginalian.org",
+    "points": 62,
+    "comments": 4,
+    "hn_url": "https://news.ycombinator.com/item?id=51016173",
+    "title_ko": "달 지도를 제작한 여성"
+   },
+   {
+    "title": "Google got Gemini back to the frontier",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+    "domain": "blog.google",
+    "points": 277,
+    "comments": 119,
+    "hn_url": "https://news.ycombinator.com/item?id=51012173",
+    "title_ko": "구글, Gemini를 다시 프론티어 반열에 올리다"
    }
   ]
  },
  "arxiv": {
   "papers": [
    {
-    "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
-    "first_author": "Alexander Pondaven",
-    "n_authors": 7,
-    "cat": "cs.CV",
-    "url": "https://arxiv.org/abs/2612.35528v1",
-    "title_ko": "Atlas: 지도 기반 월드 생성을 위한 지속적 공간 메모리"
-   },
-   {
-    "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
-    "first_author": "Bin Xiao",
-    "n_authors": 5,
-    "cat": "cs.CL",
-    "url": "https://arxiv.org/abs/2612.35527v1",
-    "title_ko": "StrideKV: 검색된 KV Cache의 주기적 재사용을 통한 배치 처리 긴 텍스트 디코딩 가속화"
-   },
-   {
-    "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
-    "first_author": "Jingbo Zhou",
+    "title": "LEAH: Jointly Training LLM Agents to Act and Revise Their Harness",
+    "first_author": "Jiangweizhi Peng",
     "n_authors": 8,
     "cat": "cs.LG",
-    "url": "https://arxiv.org/abs/2612.35519v1",
-    "title_ko": "OmegaLoop: 언어 모델에서의 확장 가능한 심층 루핑을 향하여"
+    "url": "https://arxiv.org/abs/2612.36154v1",
+    "title_ko": "LEAH: LLM 에이전트가 행동하고 자체 하네스를 수정하도록 공동 학습하기"
    },
    {
-    "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
-    "first_author": "Ming Chen",
-    "n_authors": 12,
-    "cat": "cs.LG",
-    "url": "https://arxiv.org/abs/2612.35488v1",
-    "title_ko": "LLM 에이전트, 기초부터 시작해 상용 EDA 도구를 능가하다"
-   },
-   {
-    "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
-    "first_author": "Shenxi Wu",
-    "n_authors": 11,
-    "cat": "cs.AI",
-    "url": "https://arxiv.org/abs/2612.35479v1",
-    "title_ko": "$R^3$ = RSI 자유? 하나의 모델, 세 가지 역할, 그리고 개선자를 개선하는 능력"
-   },
-   {
-    "title": "Where to Look: Gradient-Guided Visual Token Allocation in Vision-Language Models",
-    "first_author": "Roy Abel",
-    "n_authors": 2,
+    "title": "Vision-Language-Action Models are Inherent Verifiers: Test-Time-Scaling via Likelihood-Based Visual Prompting",
+    "first_author": "Donghwan Kim",
+    "n_authors": 5,
     "cat": "cs.CV",
-    "url": "https://arxiv.org/abs/2612.35462v1",
-    "title_ko": "어디를 봐야 할까: Vision-Language Models에서의 그래디언트 기반 비주얼 토큰 할당"
+    "url": "https://arxiv.org/abs/2612.36153v1",
+    "title_ko": "Vision-Language-Action Models는 내재적 검증기입니다: 우도 기반 비주얼 프롬프팅을 통한 테스트 시간 스케일링"
    },
    {
-    "title": "Core Literacies in the AI Age: A Curriculum Framework for Ages 6-13",
-    "first_author": "Jinsong Chen",
+    "title": "Scale-aware Identifiers for Generative Recommendation",
+    "first_author": "Peiyao Xiao",
+    "n_authors": 8,
+    "cat": "cs.IR",
+    "url": "https://arxiv.org/abs/2612.36146v1",
+    "title_ko": "생성형 추천을 위한 스케일 인지 식별자"
+   },
+   {
+    "title": "TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval",
+    "first_author": "Yu-Shu Chen",
     "n_authors": 3,
     "cat": "cs.AI",
-    "url": "https://arxiv.org/abs/2612.35455v1",
-    "title_ko": "AI 시대의 핵심 리터러시: 6-13세를 위한 커리큘럼 프레임워크"
+    "url": "https://arxiv.org/abs/2612.36145v1",
+    "title_ko": "TAGGRAPH v2: 감사 가능한 에이전트 메모리 검색을 위한 계층적 5W 필터링"
    },
    {
-    "title": "Martel: A Persistent 3D World Generator",
-    "first_author": " Martel Team",
-    "n_authors": 11,
-    "cat": "cs.CV",
-    "url": "https://arxiv.org/abs/2612.35454v1",
-    "title_ko": "Martel: 지속적인 3D 월드 생성기"
+    "title": "NILES: A Circuit Language for Foundation Models in Generative Physical Design",
+    "first_author": "Arash Hassibi",
+    "n_authors": 3,
+    "cat": "cs.LG",
+    "url": "https://arxiv.org/abs/2612.36133v1",
+    "title_ko": "NILES: 생성형 물리 설계에서 파운데이션 모델을 위한 회로 언어"
    },
    {
-    "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
-    "first_author": " Sharpa",
-    "n_authors": 30,
-    "cat": "cs.RO",
-    "url": "https://arxiv.org/abs/2612.35449v1",
-    "title_ko": "DexWLA: 자율적인 정교한 조작을 위한 임바디드 파운데이션 모델 확장"
+    "title": "Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models",
+    "first_author": "Georgios Politis",
+    "n_authors": 2,
+    "cat": "cs.CR",
+    "url": "https://arxiv.org/abs/2612.36131v1",
+    "title_ko": "컨텍스트 언어 모델에서의 자가 지속형 프롬프트 주입 및 접미사 캐시 진부화"
    },
    {
-    "title": "You Only Dream Once: Checking Where Imagination Errors Differ in World-Model Planning",
-    "first_author": "Bo Yan",
+    "title": "CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks",
+    "first_author": "Raaghav Raaj",
+    "n_authors": 3,
+    "cat": "cs.CL",
+    "url": "https://arxiv.org/abs/2612.36128v1",
+    "title_ko": "CK-Red: 음성 멀티턴 공격을 통한 음성 에이전트 레드티밍"
+   },
+   {
+    "title": "VE-Coder: Harnessing Coding Agents for Video Editing",
+    "first_author": "Zhaoxi Zhang",
+    "n_authors": 7,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.36125v1",
+    "title_ko": "VE-Coder: 비디오 편집을 위한 코딩 에이전트 활용"
+   },
+   {
+    "title": "Do Neurons Stay Clean When a Language Model Becomes a Retriever?",
+    "first_author": "Benyu Zhang",
     "n_authors": 6,
     "cat": "cs.AI",
-    "url": "https://arxiv.org/abs/2612.35444v1",
-    "title_ko": "You Only Dream Once: 월드 모델 플래닝에서 상상력 오류가 달라지는 지점 점검"
+    "url": "https://arxiv.org/abs/2612.36120v1",
+    "title_ko": "언어 모델이 검색기(Retriever)가 되어도 뉴런은 깨끗하게 유지되는가?"
+   },
+   {
+    "title": "Agentic Optimization for Hardware-Aware Large Language Model Compression",
+    "first_author": "Yingbing Huang",
+    "n_authors": 4,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.36110v1",
+    "title_ko": "하드웨어 인지형 대규모 언어 모델 압축을 위한 에이전틱 최적화"
    }
   ]
  }
