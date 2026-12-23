@@ -1,0 +1,311 @@
+{
+ "date": "2026-12-24",
+ "github": {
+  "repos": [
+   {
+    "rank": 1,
+    "name": "Leonxlnx/cinetic",
+    "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "lang": "TypeScript",
+    "stars": 11559,
+    "stars_week": 8028,
+    "desc_ko": "코딩 에이전트가 디렉팅하는, 코드로 만든 시네마틱 런칭 필름 및 모션 디자인."
+   },
+   {
+    "rank": 2,
+    "name": "openai/plugins",
+    "desc": "OpenAI Plugins",
+    "lang": "JavaScript",
+    "stars": 12928,
+    "stars_week": 3920,
+    "desc_ko": "OpenAI Plugins"
+   },
+   {
+    "rank": 3,
+    "name": "shanraisshan/claude-code-best-practice",
+    "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "lang": "HTML",
+    "stars": 75431,
+    "stars_week": 5211,
+    "desc_ko": "vibe coding에서 agentic engineering까지 - 연습이 Claude를 완벽하게 만든다"
+   },
+   {
+    "rank": 4,
+    "name": "deepseek-ai/3FS",
+    "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+    "lang": "C++",
+    "stars": 12537,
+    "stars_week": 1383,
+    "desc_ko": "AI 학습 및 추론 워크로드의 과제를 해결하기 위해 설계된 고성능 분산 파일 시스템."
+   },
+   {
+    "rank": 5,
+    "name": "fastrepl/anarlog",
+    "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "lang": "Rust",
+    "stars": 13808,
+    "stars_week": 2823,
+    "desc_ko": "비공개 회의를 위한 오픈소스, 로컬 우선 AI 메모장. 봇 불필요, 로컬 SQLite, BYOK 및 Granola의 네이티브 Rust/GPUI 대안."
+   },
+   {
+    "rank": 6,
+    "name": "google-gemini/gemini-skills",
+    "desc": "Skills for the Gemini API, SDK and model/agent interactions",
+    "lang": "Python",
+    "stars": 7876,
+    "stars_week": 2379,
+    "desc_ko": "Gemini API, SDK 및 모델/에이전트 상호작용을 위한 Skills"
+   },
+   {
+    "rank": 7,
+    "name": "BitterSecurity/Decepticon",
+    "desc": "Autonomous Hacking Agent for Red Team",
+    "lang": "Python",
+    "stars": 23171,
+    "stars_week": 7614,
+    "desc_ko": "Red Team을 위한 자율 해킹 에이전트"
+   },
+   {
+    "rank": 8,
+    "name": "Ray-lea/Argus",
+    "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+    "lang": "Rust",
+    "stars": 34570,
+    "stars_week": 11708,
+    "desc_ko": "최신 Windows 작업 관리자 · Rust와 GPUI Kit으로 구축된 Windows용 최신 작업 관리자."
+   },
+   {
+    "rank": 9,
+    "name": "kalil0321/reverse-api-engineer",
+    "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "lang": "Python",
+    "stars": 8532,
+    "stars_week": 1718,
+    "desc_ko": "어떤 웹사이트든 타입이 지정된 API 클라이언트로 리버스 엔지니어링합니다. Claude Code, Codex, Cursor, OpenCode에서 작동합니다."
+   },
+   {
+    "rank": 10,
+    "name": "commaai/openpilot",
+    "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "lang": "Python",
+    "stars": 66651,
+    "stars_week": 2160,
+    "desc_ko": "openpilot은 로보틱스를 위한 운영체제입니다. 현재 300대 이상의 지원 차량에서 운전자 보조 시스템을 업그레이드합니다."
+   },
+   {
+    "rank": 11,
+    "name": "HKUDS/Vibe-Trading",
+    "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "lang": "Python",
+    "stars": 43124,
+    "stars_week": 2103,
+    "desc_ko": "\"Vibe-Trading: 나만의 개인 트레이딩 에이전트\""
+   },
+   {
+    "rank": 12,
+    "name": "sickn33/agentic-awesome-skills",
+    "desc": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "lang": "Python",
+    "stars": 54684,
+    "stars_week": 2515,
+    "desc_ko": "Claude Code, Codex, Cursor, Gemini CLI를 위한 3,925개 이상의 재사용 가능한 AI 에이전트 스킬. AAS Core는 로컬 카탈로그 탐색, 에이전트 소유 선택 및 플랜 미리보기를 추가합니다. CLI, MCP 및 플러그인을 지원합니다."
+   },
+   {
+    "rank": 13,
+    "name": "0x4m4/hexstrike-ai",
+    "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+    "lang": "Python",
+    "stars": 16556,
+    "stars_week": 1867,
+    "desc_ko": "HexStrike AI MCP Agents는 AI 에이전트(Claude, GPT, Copilot 등)가 자동화된 침투 테스트, 취약점 발견, 버그 바운티 자동화 및 보안 연구를 위해 150개 이상의 사이버 보안 도구를 자율적으로 실행할 수 있게 해주는 고급 MCP 서버입니다. LLM과 실제 오펜시브 보안 기능을 매끄럽게 연결합니다."
+   },
+   {
+    "rank": 14,
+    "name": "mattpocock/skills",
+    "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+    "lang": "Shell",
+    "stars": 356192,
+    "stars_week": 7707,
+    "desc_ko": "진짜 엔지니어들을 위한 Skills. 내 .agents 디렉토리에서 바로 가져왔습니다."
+   }
+  ]
+ },
+ "hn": {
+  "items": [
+   {
+    "title": "Shellvetica",
+    "url": "https://eieio.games/shellvetica/",
+    "domain": "eieio.games",
+    "points": 838,
+    "comments": 124,
+    "hn_url": "https://news.ycombinator.com/item?id=51025885",
+    "title_ko": "Shellvetica"
+   },
+   {
+    "title": "We are entering the software singularity",
+    "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+    "domain": "borischerny.com",
+    "points": 191,
+    "comments": 256,
+    "hn_url": "https://news.ycombinator.com/item?id=50999769",
+    "title_ko": "우리는 소프트웨어 특이점에 진입하고 있습니다"
+   },
+   {
+    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "domain": "adriankrebs.ch",
+    "points": 294,
+    "comments": 144,
+    "hn_url": "https://news.ycombinator.com/item?id=51026332",
+    "title_ko": "Show HN: AI 랩과 그들의 모델에 대한 HN 여론 추적하기"
+   },
+   {
+    "title": "Paged Out Issue #10 [pdf]",
+    "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+    "domain": "pagedout.institute",
+    "points": 93,
+    "comments": 7,
+    "hn_url": "https://news.ycombinator.com/item?id=51028780",
+    "title_ko": "Paged Out 이슈 #10 [pdf]"
+   },
+   {
+    "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+    "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+    "domain": "righto.com",
+    "points": 105,
+    "comments": 27,
+    "hn_url": "https://news.ycombinator.com/item?id=51028154",
+    "title_ko": "크리스마스 멜로디를 연주하는 작은 1980년대 칩 리버스 엔지니어링하기 (2021)"
+   },
+   {
+    "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+    "url": "https://news.ycombinator.com/item?id=51027707",
+    "domain": "news.ycombinator.com",
+    "points": 270,
+    "comments": 118,
+    "hn_url": "https://news.ycombinator.com/item?id=51027707",
+    "title_ko": "Tell HN: OpenAI가 Daybreak에서도 자신들의 모델 성능을 너프하고 있습니다"
+   },
+   {
+    "title": "Exercise does not cause Atrial Fibrillation in men",
+    "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+    "domain": "hippocraticpost.com",
+    "points": 42,
+    "comments": 19,
+    "hn_url": "https://news.ycombinator.com/item?id=51028871",
+    "title_ko": "운동은 남성의 심방세동을 유발하지 않는다"
+   },
+   {
+    "title": "Beating optimized CUDA with ordinary Rust",
+    "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+    "domain": "vectorware.com",
+    "points": 265,
+    "comments": 107,
+    "hn_url": "https://news.ycombinator.com/item?id=51025260",
+    "title_ko": "일반 Rust로 최적화된 CUDA 뛰어넘기"
+   },
+   {
+    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "domain": "e2b.dev",
+    "points": 90,
+    "comments": 49,
+    "hn_url": "https://news.ycombinator.com/item?id=51028083",
+    "title_ko": "AI 에이전트 샌드박스를 위한 Firecracker vs. GVisor"
+   },
+   {
+    "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
+    "url": "https://hexagonmath.org/2612.06298v1",
+    "domain": "hexagonmath.org",
+    "points": 42,
+    "comments": 5,
+    "hn_url": "https://news.ycombinator.com/item?id=51028661",
+    "title_ko": "정수 인수분해 문제는 내시 균형 찾기로 귀결된다"
+   }
+  ]
+ },
+ "arxiv": {
+  "papers": [
+   {
+    "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
+    "first_author": "Adnan Faisal",
+    "n_authors": 3,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.37735v1",
+    "title_ko": "텍스트-이미지 생성에서의 인구통계학적 편향: 직업적 고정관념 및 완화 전략에 대한 교차 모델 평가"
+   },
+   {
+    "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+    "first_author": "Zhiyang Chen",
+    "n_authors": 3,
+    "cat": "cs.PL",
+    "url": "https://arxiv.org/abs/2612.37731v1",
+    "title_ko": "FARM: 에이전틱 추론 및 CPU 공동 할당을 통한 비용 효율적인 컴파일러 버그 탐지"
+   },
+   {
+    "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
+    "first_author": "Mona Schirmer",
+    "n_authors": 5,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.37726v1",
+    "title_ko": "Holm Correction은 새로운 \"Delve\"인가? ICLR 제출 논문의 연구 설계에 미친 AI 영향 추적"
+   },
+   {
+    "title": "VoxWM: A Self-Evolving Voxel World Model",
+    "first_author": "Xingjian Tian",
+    "n_authors": 6,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.37697v1",
+    "title_ko": "VoxWM: 자가 진화하는 복셀 월드 모델"
+   },
+   {
+    "title": "Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information",
+    "first_author": "Chunyan Mu",
+    "n_authors": 3,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.37674v1",
+    "title_ko": "책임에 대한 논쟁: 불완전 정보 확률적 다중 에이전트 시스템에서의 철회 가능한 책임 귀속"
+   },
+   {
+    "title": "Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Detection",
+    "first_author": "Ahmed Mujtaba",
+    "n_authors": 4,
+    "cat": "cs.LG",
+    "url": "https://arxiv.org/abs/2612.37660v1",
+    "title_ko": "사후 분포 외(Out-of-Distribution) 탐지를 통한 경량 연합 증류 연구"
+   },
+   {
+    "title": "About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents",
+    "first_author": "Dimitri Staufer",
+    "n_authors": 6,
+    "cat": "cs.CY",
+    "url": "https://arxiv.org/abs/2612.37647v1",
+    "title_ko": "그들에 대하여, 그들 없이: LLM 기반 대화형 에이전트에서의 제3자 개인정보 보호 이해"
+   },
+   {
+    "title": "ReSyst: Model-Agnostic Systematic Coded Inference with Generalized Reed-Solomon Decoding",
+    "first_author": "Ramy E. Ali",
+    "n_authors": 1,
+    "cat": "cs.IT",
+    "url": "https://arxiv.org/abs/2612.37644v1",
+    "title_ko": "ReSyst: 일반화된 Reed-Solomon 디코딩을 활용한 모델 아그노스틱 체계적 부호화 추론"
+   },
+   {
+    "title": "RAP: Resolution-Aware World-Model Planning via Error-Guided Early Stopping",
+    "first_author": "Bo Yan",
+    "n_authors": 6,
+    "cat": "cs.RO",
+    "url": "https://arxiv.org/abs/2612.37619v1",
+    "title_ko": "RAP: 오차 기반 조기 종료를 통한 해상도 인지 월드 모델 플래닝"
+   },
+   {
+    "title": "Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs",
+    "first_author": "Ryan Faulkner",
+    "n_authors": 7,
+    "cat": "cs.CL",
+    "url": "https://arxiv.org/abs/2612.37618v1",
+    "title_ko": "민주적 숙의 시뮬레이션: 다중 에이전트 LLM의 선거 제도를 통한 다원적 선호 표명"
+   }
+  ]
+ }
+}
