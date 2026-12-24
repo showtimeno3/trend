@@ -1,0 +1,320 @@
+{
+ "date": "2026-12-25",
+ "github": {
+  "repos": [
+   {
+    "rank": 1,
+    "name": "Leonxlnx/cinetic",
+    "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "lang": "TypeScript",
+    "stars": 12297,
+    "stars_week": 9219,
+    "desc_ko": "코딩 에이전트가 디렉팅하는, 코드로 만든 시네마틱 런칭 필름 및 모션 디자인."
+   },
+   {
+    "rank": 2,
+    "name": "deepseek-ai/3FS",
+    "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+    "lang": "C++",
+    "stars": 12695,
+    "stars_week": 1847,
+    "desc_ko": "AI 학습 및 추론 워크로드의 과제를 해결하기 위해 설계된 고성능 분산 파일 시스템."
+   },
+   {
+    "rank": 3,
+    "name": "fastrepl/anarlog",
+    "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "lang": "Rust",
+    "stars": 14143,
+    "stars_week": 3416,
+    "desc_ko": "비공개 회의를 위한 오픈소스, 로컬 우선 AI 메모장. 봇 불필요, 로컬 SQLite, BYOK 및 Granola의 네이티브 Rust/GPUI 대안."
+   },
+   {
+    "rank": 4,
+    "name": "shanraisshan/claude-code-best-practice",
+    "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "lang": "HTML",
+    "stars": 75669,
+    "stars_week": 4733,
+    "desc_ko": "vibe coding에서 agentic engineering까지 - 연습이 Claude를 완벽하게 만든다"
+   },
+   {
+    "rank": 5,
+    "name": "kalil0321/reverse-api-engineer",
+    "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "lang": "Python",
+    "stars": 9924,
+    "stars_week": 2748,
+    "desc_ko": "어떤 웹사이트든 타입이 지정된 API 클라이언트로 리버스 엔지니어링합니다. Claude Code, Codex, Cursor, OpenCode에서 작동합니다."
+   },
+   {
+    "rank": 6,
+    "name": "google-gemini/gemini-skills",
+    "desc": "Skills for the Gemini API, SDK and model/agent interactions",
+    "lang": "Python",
+    "stars": 8050,
+    "stars_week": 2498,
+    "desc_ko": "Gemini API, SDK 및 모델/에이전트 상호작용을 위한 Skills"
+   },
+   {
+    "rank": 7,
+    "name": "openai/plugins",
+    "desc": "OpenAI Plugins",
+    "lang": "JavaScript",
+    "stars": 13065,
+    "stars_week": 3459,
+    "desc_ko": "OpenAI Plugins"
+   },
+   {
+    "rank": 8,
+    "name": "Ray-lea/Argus",
+    "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+    "lang": "Rust",
+    "stars": 36080,
+    "stars_week": 11651,
+    "desc_ko": "최신 Windows 작업 관리자 · Rust와 GPUI Kit으로 구축된 Windows용 최신 작업 관리자."
+   },
+   {
+    "rank": 9,
+    "name": "HKUDS/Vibe-Trading",
+    "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "lang": "Python",
+    "stars": 43409,
+    "stars_week": 2785,
+    "desc_ko": "\"Vibe-Trading: 나만의 개인 트레이딩 에이전트\""
+   },
+   {
+    "rank": 10,
+    "name": "sickn33/agentic-awesome-skills",
+    "desc": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "lang": "Python",
+    "stars": 54908,
+    "stars_week": 2983,
+    "desc_ko": "Claude Code, Codex, Cursor 및 Gemini CLI를 위한 3,946개 이상의 재사용 가능한 AI agent skill. AAS Core는 로컬 카탈로그 탐색, agent 자체 선택 및 계획 미리보기 기능을 추가합니다. CLI, MCP 및 플러그인."
+   },
+   {
+    "rank": 11,
+    "name": "0x4m4/hexstrike-ai",
+    "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+    "lang": "Python",
+    "stars": 16712,
+    "stars_week": 2008,
+    "desc_ko": "HexStrike AI MCP Agents는 AI 에이전트(Claude, GPT, Copilot 등)가 자동화된 침투 테스트, 취약점 발견, 버그 바운티 자동화 및 보안 연구를 위해 150개 이상의 사이버 보안 도구를 자율적으로 실행할 수 있게 해주는 고급 MCP 서버입니다. LLM과 실제 오펜시브 보안 기능을 매끄럽게 연결합니다."
+   },
+   {
+    "rank": 12,
+    "name": "anomalyco/rune",
+    "desc": "Rune: Native UI framework",
+    "lang": "Rust",
+    "stars": 14462,
+    "stars_week": 3396,
+    "desc_ko": "Rune: 네이티브 UI 프레임워크"
+   },
+   {
+    "rank": 13,
+    "name": "commaai/openpilot",
+    "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "lang": "Python",
+    "stars": 66747,
+    "stars_week": 1937,
+    "desc_ko": "openpilot은 로보틱스를 위한 운영체제입니다. 현재 300대 이상의 지원 차량에서 운전자 보조 시스템을 업그레이드합니다."
+   },
+   {
+    "rank": 14,
+    "name": "immich-app/immich",
+    "desc": "High performance self-hosted photo and video management solution.",
+    "lang": "TypeScript",
+    "stars": 123885,
+    "stars_week": 2189,
+    "desc_ko": "고성능 셀프 호스팅 사진 및 비디오 관리 솔루션."
+   },
+   {
+    "rank": 15,
+    "name": "NVIDIA/garak",
+    "desc": "the LLM vulnerability scanner",
+    "lang": "Python",
+    "stars": 13015,
+    "stars_week": 2364,
+    "desc_ko": "LLM 취약점 스캐너"
+   }
+  ]
+ },
+ "hn": {
+  "items": [
+   {
+    "title": "Open-source AI backers are organizing for a Washington fight",
+    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "domain": "semafor.com",
+    "points": 782,
+    "comments": 290,
+    "hn_url": "https://news.ycombinator.com/item?id=51027595",
+    "title_ko": "오픈소스 AI 후원자들이 워싱턴에서의 투쟁을 위해 결집하고 있다"
+   },
+   {
+    "title": "Getting Started with Open Models",
+    "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+    "domain": "gist.github.com",
+    "points": 488,
+    "comments": 59,
+    "hn_url": "https://news.ycombinator.com/item?id=50991550",
+    "title_ko": "Open Models 시작하기"
+   },
+   {
+    "title": "Backdoor in upstream anacron since Dec 2025",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+    "domain": "openwall.com",
+    "points": 167,
+    "comments": 27,
+    "hn_url": "https://news.ycombinator.com/item?id=51041924",
+    "title_ko": "2025년 12월부터 업스트림 anacron에 존재해 온 백도어"
+   },
+   {
+    "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+    "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+    "domain": "jeffgeerling.com",
+    "points": 375,
+    "comments": 179,
+    "hn_url": "https://news.ycombinator.com/item?id=51039008",
+    "title_ko": "AMD RDNA3 GPU용 Metal 드라이버를 탑재한 Arm Hackintosh"
+   },
+   {
+    "title": "A full 0-click AirDrop chain from a TLS bug",
+    "url": "https://calif.io/research/airdrop",
+    "domain": "calif.io",
+    "points": 42,
+    "comments": 1,
+    "hn_url": "https://news.ycombinator.com/item?id=51043148",
+    "title_ko": "TLS 버그에서 시작된 완전한 0-click AirDrop 체인"
+   },
+   {
+    "title": "Roc is sans-io",
+    "url": "https://arjunbajaj.com/roc-is-sans-io/",
+    "domain": "arjunbajaj.com",
+    "points": 63,
+    "comments": 14,
+    "hn_url": "https://news.ycombinator.com/item?id=51042528",
+    "title_ko": "Roc은 sans-io 구조입니다"
+   },
+   {
+    "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+    "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+    "domain": "nsarchive.gwu.edu",
+    "points": 164,
+    "comments": 66,
+    "hn_url": "https://news.ycombinator.com/item?id=51040075",
+    "title_ko": "멕시코의 CIA 지부: JFK 암살 기록의 마지막 비밀들"
+   },
+   {
+    "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+    "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+    "domain": "reuters.com",
+    "points": 605,
+    "comments": 972,
+    "hn_url": "https://news.ycombinator.com/item?id=51036098",
+    "title_ko": "네덜란드 법원, Meta에 네덜란드 내 스마트 글래스 판매 중단 명령"
+   },
+   {
+    "title": "The hard problem of consciousness doesn't correlate with anything",
+    "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+    "domain": "astralcodexten.com",
+    "points": 132,
+    "comments": 207,
+    "hn_url": "https://news.ycombinator.com/item?id=51030842",
+    "title_ko": "의식의 어려운 문제(hard problem of consciousness)는 그 무엇과도 상관관계를 가지지 않는다"
+   },
+   {
+    "title": "Show HN: Say Sans – see how English sounds",
+    "url": "https://adam.am/saysans/",
+    "domain": "adam.am",
+    "points": 136,
+    "comments": 78,
+    "hn_url": "https://news.ycombinator.com/item?id=51028540",
+    "title_ko": "Show HN: Say Sans – 영어가 어떻게 소리 나는지 확인해 보세요"
+   }
+  ]
+ },
+ "arxiv": {
+  "papers": [
+   {
+    "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+    "first_author": "Weijie Lyu",
+    "n_authors": 3,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.39769v1",
+    "title_ko": "바쁜 Agent는 인간처럼 행동한다: 일상 업무에 심리학 실험 적용하기"
+   },
+   {
+    "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+    "first_author": "Yen-Jen Wang",
+    "n_authors": 6,
+    "cat": "cs.RO",
+    "url": "https://arxiv.org/abs/2612.39768v1",
+    "title_ko": "MimicNow: World-Model Curricula를 통해 몇 분 만에 구현하는 전영역 대규모 모션 트래킹"
+   },
+   {
+    "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+    "first_author": "Jihyuk Byun",
+    "n_authors": 3,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.39754v1",
+    "title_ko": "사용자에게 유익하고 타인에게 무해한가? 둘이 충돌할 때 유용하고 무해한 Web Agent를 위한 라이브 서비스 벤치마크"
+   },
+   {
+    "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+    "first_author": "Shang Li",
+    "n_authors": 5,
+    "cat": "physics.chem-ph",
+    "url": "https://arxiv.org/abs/2612.39749v1",
+    "title_ko": "AI가 발견한 오비탈 기반을 통한 FeMoCo의 새로운 변분 에너지 신기록 증명"
+   },
+   {
+    "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
+    "first_author": "Lennart Röstel",
+    "n_authors": 4,
+    "cat": "cs.RO",
+    "url": "https://arxiv.org/abs/2612.39744v1",
+    "title_ko": "Belief in Hand: 알 수 없는 초기 자세로부터 순수 촉각 기반 물체 방향 재정렬"
+   },
+   {
+    "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+    "first_author": "Hongbo Zhao",
+    "n_authors": 8,
+    "cat": "cs.LG",
+    "url": "https://arxiv.org/abs/2612.39741v1",
+    "title_ko": "DESA: Reinforced Experts 병합을 위한 전달 에너지 스펙트럼 할당"
+   },
+   {
+    "title": "The Harness: One Agent Harness for Anything that Acts",
+    "first_author": "Sihan Xu",
+    "n_authors": 14,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.39739v1",
+    "title_ko": "The Harness: 행동하는 모든 것을 위한 단 하나의 Agent Harness"
+   },
+   {
+    "title": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal",
+    "first_author": "Yosef Sokol",
+    "n_authors": 1,
+    "cat": "cs.LG",
+    "url": "https://arxiv.org/abs/2612.39708v1",
+    "title_ko": "자신의 행동을 부인하도록 훈련된 언어 모델 감사하기: 진술 가능성(statement likelihoods)이 밝혀내는 것"
+   },
+   {
+    "title": "EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback",
+    "first_author": "Vijayaraghavan Murali",
+    "n_authors": 4,
+    "cat": "cs.SE",
+    "url": "https://arxiv.org/abs/2612.39703v1",
+    "title_ko": "EditRL: 정적 분석과 실행 피드백을 통해 코딩 Agent를 독자적 코드에 적응시키기"
+   },
+   {
+    "title": "ResearchTree: Measuring the Research Horizon of Language Models",
+    "first_author": "Zechen Zhang",
+    "n_authors": 26,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.39702v1",
+    "title_ko": "ResearchTree: 언어 모델의 연구 지평 측정하기"
+   }
+  ]
+ }
+}
