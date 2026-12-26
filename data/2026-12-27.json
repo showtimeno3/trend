@@ -1,0 +1,320 @@
+{
+ "date": "2026-12-27",
+ "github": {
+  "repos": [
+   {
+    "rank": 1,
+    "name": "google/GNM",
+    "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "lang": "Python",
+    "stars": 10165,
+    "stars_week": 7767,
+    "desc_ko": "GNM Head를 시작으로 하는 파라메트릭 인체 모델 및 인지 스택의 개방형 생태계입니다."
+   },
+   {
+    "rank": 2,
+    "name": "Leonxlnx/cinetic",
+    "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "lang": "TypeScript",
+    "stars": 13693,
+    "stars_week": 9306,
+    "desc_ko": "코딩 에이전트가 디렉팅하는, 코드로 만든 시네마틱 런칭 필름 및 모션 디자인."
+   },
+   {
+    "rank": 3,
+    "name": "kalil0321/reverse-api-engineer",
+    "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "lang": "Python",
+    "stars": 12825,
+    "stars_week": 4978,
+    "desc_ko": "어떤 웹사이트든 타입이 지정된 API 클라이언트로 리버스 엔지니어링합니다. Claude Code, Codex, Cursor, OpenCode에서 작동합니다."
+   },
+   {
+    "rank": 4,
+    "name": "deepseek-ai/3FS",
+    "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+    "lang": "C++",
+    "stars": 12885,
+    "stars_week": 2137,
+    "desc_ko": "AI 학습 및 추론 워크로드의 과제를 해결하기 위해 설계된 고성능 분산 파일 시스템."
+   },
+   {
+    "rank": 5,
+    "name": "fastrepl/anarlog",
+    "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "lang": "Rust",
+    "stars": 14660,
+    "stars_week": 4169,
+    "desc_ko": "비공개 회의를 위한 오픈소스, 로컬 우선 AI 메모장. 봇 불필요, 로컬 SQLite, BYOK 및 Granola의 네이티브 Rust/GPUI 대안."
+   },
+   {
+    "rank": 6,
+    "name": "NVIDIA/garak",
+    "desc": "the LLM vulnerability scanner",
+    "lang": "Python",
+    "stars": 13358,
+    "stars_week": 2675,
+    "desc_ko": "LLM 취약점 스캐너"
+   },
+   {
+    "rank": 7,
+    "name": "HKUDS/Vibe-Trading",
+    "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "lang": "Python",
+    "stars": 43945,
+    "stars_week": 3482,
+    "desc_ko": "\"Vibe-Trading: 나만의 개인 트레이딩 에이전트\""
+   },
+   {
+    "rank": 8,
+    "name": "sickn33/agentic-awesome-skills",
+    "desc": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "lang": "Python",
+    "stars": 55208,
+    "stars_week": 3351,
+    "desc_ko": "Claude Code, Codex, Cursor 및 Gemini CLI를 위한 3,978개 이상의 재사용 가능한 AI 에이전트 스킬입니다. AAS Core는 로컬 카탈로그 탐색, 에이전트 소유 선택 및 계획 미리보기 기능을 추가합니다. CLI, MCP 및 플러그인을 지원합니다."
+   },
+   {
+    "rank": 9,
+    "name": "Thysrael/Horizon",
+    "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+    "lang": "Python",
+    "stars": 19540,
+    "stars_week": 2685,
+    "desc_ko": "📡 나만의 AI 기반 뉴스 레이더. 영어 및 중국어로 매일 브리핑을 생성합니다. | AI로 나만의 뉴스 레이더 구축하기"
+   },
+   {
+    "rank": 10,
+    "name": "immich-app/immich",
+    "desc": "High performance self-hosted photo and video management solution.",
+    "lang": "TypeScript",
+    "stars": 124291,
+    "stars_week": 2295,
+    "desc_ko": "고성능 셀프 호스팅 사진 및 비디오 관리 솔루션."
+   },
+   {
+    "rank": 11,
+    "name": "shanraisshan/claude-code-best-practice",
+    "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "lang": "HTML",
+    "stars": 76148,
+    "stars_week": 2788,
+    "desc_ko": "vibe coding에서 agentic engineering까지 - 연습이 Claude를 완벽하게 만든다"
+   },
+   {
+    "rank": 12,
+    "name": "Ray-lea/Argus",
+    "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+    "lang": "Rust",
+    "stars": 38634,
+    "stars_week": 11506,
+    "desc_ko": "최신 Windows 작업 관리자 · Rust와 GPUI Kit으로 구축된 Windows용 최신 작업 관리자."
+   },
+   {
+    "rank": 13,
+    "name": "hacksider/Deep-Live-Cam",
+    "desc": "real time face swap and one-click video deepfake with only a single image",
+    "lang": "Python",
+    "stars": 102439,
+    "stars_week": 2749,
+    "desc_ko": "단 한 장의 이미지만으로 구현하는 실시간 페이스 스왑 및 원클릭 비디오 딥페이크"
+   },
+   {
+    "rank": 14,
+    "name": "mlflow/mlflow",
+    "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+    "lang": "Python",
+    "stars": 30527,
+    "stars_week": 934,
+    "desc_ko": "에이전트, LLM, ML 모델을 위한 오픈 소스 AI 엔지니어링 플랫폼입니다. MLflow는 모든 규모의 팀이 비용을 제어하고 모델 및 데이터 접근 권한을 관리하면서 프로덕션 품질의 AI 애플리케이션을 디버그, 평가, 모니터링 및 최적화할 수 있도록 지원합니다."
+   },
+   {
+    "rank": 15,
+    "name": "Jakubantalik/transitions.dev",
+    "desc": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
+    "lang": "HTML",
+    "stars": 8167,
+    "stars_week": 1047,
+    "desc_ko": "UI motion agent: 66개 이상의 정교한 트랜지션 라이브러리와 워크플로에 맞는 스킬 모음."
+   }
+  ]
+ },
+ "hn": {
+  "items": [
+   {
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "domain": "epoch.ai",
+    "points": 667,
+    "comments": 279,
+    "hn_url": "https://news.ycombinator.com/item?id=51062875",
+    "title_ko": "프론티어 AI가 약 11개월 만에 노트북 크기의 오픈 모델로 도달했습니다."
+   },
+   {
+    "title": "UK Pirate Radio – Archive of British pirate radio stations",
+    "url": "https://ukpirateradio.co.uk/",
+    "domain": "ukpirateradio.co.uk",
+    "points": 98,
+    "comments": 22,
+    "hn_url": "https://news.ycombinator.com/item?id=51066416",
+    "title_ko": "UK Pirate Radio – 영국 해적 라디오 방송국 아카이브"
+   },
+   {
+    "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
+    "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+    "domain": "lesswrong.com",
+    "points": 83,
+    "comments": 14,
+    "hn_url": "https://news.ycombinator.com/item?id=51066798",
+    "title_ko": "Qwen3-32B에서 단 56개의 뉴런만으로 버퍼 오버플로 감지를 구동"
+   },
+   {
+    "title": "Tell HN: Everyone is building something and no one is using anything",
+    "url": "https://news.ycombinator.com/item?id=51061881",
+    "domain": "news.ycombinator.com",
+    "points": 1144,
+    "comments": 833,
+    "hn_url": "https://news.ycombinator.com/item?id=51061881",
+    "title_ko": "Tell HN: 모두가 무언가를 만들고 있지만 아무도 아무것도 사용하지 않는다"
+   },
+   {
+    "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+    "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+    "domain": "michiganmedicine.org",
+    "points": 212,
+    "comments": 51,
+    "hn_url": "https://news.ycombinator.com/item?id=51055663",
+    "title_ko": "방사성 금속을 제거하도록 설계된 알약이 첫 인체 임상시험에서 뛰어난 내약성을 보임"
+   },
+   {
+    "title": "C/C++: Faster Than Light Compiler",
+    "url": "https://rysana.com/ftlc",
+    "domain": "rysana.com",
+    "points": 66,
+    "comments": 44,
+    "hn_url": "https://news.ycombinator.com/item?id=51066178",
+    "title_ko": "C/C++: Faster Than Light 컴파일러"
+   },
+   {
+    "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+    "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+    "domain": "stepsecurity.io",
+    "points": 127,
+    "comments": 49,
+    "hn_url": "https://news.ycombinator.com/item?id=51063954",
+    "title_ko": "Proxmox VE 결함으로 인해 컨테이너 콘솔 사용자가 호스트에서 root 권한으로 명령어를 실행할 수 있음"
+   },
+   {
+    "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+    "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+    "domain": "archaeologymag.com",
+    "points": 137,
+    "comments": 24,
+    "hn_url": "https://news.ycombinator.com/item?id=51057952",
+    "title_ko": "아리스토텔레스가 알렉산더 대왕을 가르쳤던 학교에서 발견된 조약돌 모자이크"
+   },
+   {
+    "title": "We Built the Saturn V",
+    "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
+    "domain": "smithsonianmag.com",
+    "points": 92,
+    "comments": 26,
+    "hn_url": "https://news.ycombinator.com/item?id=51032454",
+    "title_ko": "우리가 Saturn V를 만들었다"
+   },
+   {
+    "title": "The bitter lesson of biology: Compute doesn’t always win",
+    "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+    "domain": "aaronfeller.substack.com",
+    "points": 222,
+    "comments": 249,
+    "hn_url": "https://news.ycombinator.com/item?id=51061657",
+    "title_ko": "생물학의 씁쓸한 교훈: 컴퓨팅이 항상 승리하는 것은 아니다"
+   }
+  ]
+ },
+ "arxiv": {
+  "papers": [
+   {
+    "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+    "first_author": "Kiymet Akdemir",
+    "n_authors": 3,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.41455v1",
+    "title_ko": "WorldShop: 인터랙티브 월드 모델을 위한 학습이 필요 없는 씬 편집"
+   },
+   {
+    "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+    "first_author": "Ying Wu",
+    "n_authors": 9,
+    "cat": "cs.RO",
+    "url": "https://arxiv.org/abs/2612.41454v1",
+    "title_ko": "통제된 비교 실험에서 WAM이 대부분의 작업에 대해 VLA를 능가하다"
+   },
+   {
+    "title": "Strongly Language-Centric Causal World Models",
+    "first_author": "Shengqu Cai",
+    "n_authors": 11,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.41447v1",
+    "title_ko": "강력한 언어 중심의 인과적 월드 모델"
+   },
+   {
+    "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+    "first_author": "Zhexuan Xu",
+    "n_authors": 31,
+    "cat": "cs.RO",
+    "url": "https://arxiv.org/abs/2612.41437v1",
+    "title_ko": "RUA-R1: 로봇 활용 에이전트를 위한 이종 시뮬레이터 전반의 강화학습 스케일링"
+   },
+   {
+    "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+    "first_author": "Guanlin Mo",
+    "n_authors": 3,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.41435v1",
+    "title_ko": "Ramulus: 첫 아이디어부터 매듭까지 지속적인 연구를 위한 멀티 에이전트 시스템"
+   },
+   {
+    "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+    "first_author": "Abdelrahman Elsayed",
+    "n_authors": 5,
+    "cat": "cs.LG",
+    "url": "https://arxiv.org/abs/2612.41432v1",
+    "title_ko": "Looped Weight-Space Programming: 긴 알고리즘 추론을 위해 LLM이 작성한 트랜스포머"
+   },
+   {
+    "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+    "first_author": "Shabnam Hassani",
+    "n_authors": 3,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.41428v1",
+    "title_ko": "MO-GEPA: 반사적 텍스트 진화에서의 파레토 인식 다목적 탐색"
+   },
+   {
+    "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+    "first_author": "Mika Littor",
+    "n_authors": 4,
+    "cat": "cs.CL",
+    "url": "https://arxiv.org/abs/2612.41423v1",
+    "title_ko": "의학적 이해의 경계에서: 이례적 사례에 대한 예측 및 인사이트 생성을 위한 벤치마크"
+   },
+   {
+    "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+    "first_author": "Hazel Mak",
+    "n_authors": 1,
+    "cat": "math.GR",
+    "url": "https://arxiv.org/abs/2612.41408v1",
+    "title_ko": "유한군은 자명하지 않은 주기적 자기동형탑을 갖지 않는다"
+   },
+   {
+    "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+    "first_author": "Mehmet Iscan",
+    "n_authors": 1,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.41406v1",
+    "title_ko": "Memory in the Last Place: 유계 순손실을 가진 코딩 에이전트를 위한 저장된 기록"
+   }
+  ]
+ }
+}
