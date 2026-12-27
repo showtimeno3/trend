@@ -7,8 +7,8 @@
     "name": "google/GNM",
     "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
     "lang": "Python",
-    "stars": 10165,
-    "stars_week": 7767,
+    "stars": 10208,
+    "stars_week": 7764,
     "desc_ko": "GNM Head를 시작으로 하는 파라메트릭 인체 모델 및 인지 스택의 개방형 생태계입니다."
    },
    {
@@ -16,8 +16,8 @@
     "name": "Leonxlnx/cinetic",
     "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
     "lang": "TypeScript",
-    "stars": 13693,
-    "stars_week": 9306,
+    "stars": 13781,
+    "stars_week": 8807,
     "desc_ko": "코딩 에이전트가 디렉팅하는, 코드로 만든 시네마틱 런칭 필름 및 모션 디자인."
    },
    {
@@ -25,8 +25,8 @@
     "name": "kalil0321/reverse-api-engineer",
     "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
     "lang": "Python",
-    "stars": 12825,
-    "stars_week": 4978,
+    "stars": 13001,
+    "stars_week": 6164,
     "desc_ko": "어떤 웹사이트든 타입이 지정된 API 클라이언트로 리버스 엔지니어링합니다. Claude Code, Codex, Cursor, OpenCode에서 작동합니다."
    },
    {
@@ -34,8 +34,8 @@
     "name": "deepseek-ai/3FS",
     "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
     "lang": "C++",
-    "stars": 12885,
-    "stars_week": 2137,
+    "stars": 12889,
+    "stars_week": 2021,
     "desc_ko": "AI 학습 및 추론 워크로드의 과제를 해결하기 위해 설계된 고성능 분산 파일 시스템."
    },
    {
@@ -43,8 +43,8 @@
     "name": "fastrepl/anarlog",
     "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
     "lang": "Rust",
-    "stars": 14660,
-    "stars_week": 4169,
+    "stars": 14680,
+    "stars_week": 3827,
     "desc_ko": "비공개 회의를 위한 오픈소스, 로컬 우선 AI 메모장. 봇 불필요, 로컬 SQLite, BYOK 및 Granola의 네이티브 Rust/GPUI 대안."
    },
    {
@@ -52,8 +52,8 @@
     "name": "NVIDIA/garak",
     "desc": "the LLM vulnerability scanner",
     "lang": "Python",
-    "stars": 13358,
-    "stars_week": 2675,
+    "stars": 13373,
+    "stars_week": 2811,
     "desc_ko": "LLM 취약점 스캐너"
    },
    {
@@ -61,8 +61,8 @@
     "name": "HKUDS/Vibe-Trading",
     "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
     "lang": "Python",
-    "stars": 43945,
-    "stars_week": 3482,
+    "stars": 43989,
+    "stars_week": 3586,
     "desc_ko": "\"Vibe-Trading: 나만의 개인 트레이딩 에이전트\""
    },
    {
@@ -70,8 +70,8 @@
     "name": "sickn33/agentic-awesome-skills",
     "desc": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
     "lang": "Python",
-    "stars": 55208,
-    "stars_week": 3351,
+    "stars": 55228,
+    "stars_week": 3392,
     "desc_ko": "Claude Code, Codex, Cursor 및 Gemini CLI를 위한 3,978개 이상의 재사용 가능한 AI 에이전트 스킬입니다. AAS Core는 로컬 카탈로그 탐색, 에이전트 소유 선택 및 계획 미리보기 기능을 추가합니다. CLI, MCP 및 플러그인을 지원합니다."
    },
    {
@@ -79,8 +79,8 @@
     "name": "Thysrael/Horizon",
     "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
     "lang": "Python",
-    "stars": 19540,
-    "stars_week": 2685,
+    "stars": 19709,
+    "stars_week": 2691,
     "desc_ko": "📡 나만의 AI 기반 뉴스 레이더. 영어 및 중국어로 매일 브리핑을 생성합니다. | AI로 나만의 뉴스 레이더 구축하기"
    },
    {
@@ -88,8 +88,8 @@
     "name": "immich-app/immich",
     "desc": "High performance self-hosted photo and video management solution.",
     "lang": "TypeScript",
-    "stars": 124291,
-    "stars_week": 2295,
+    "stars": 124317,
+    "stars_week": 2331,
     "desc_ko": "고성능 셀프 호스팅 사진 및 비디오 관리 솔루션."
    },
    {
@@ -97,8 +97,8 @@
     "name": "shanraisshan/claude-code-best-practice",
     "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
     "lang": "HTML",
-    "stars": 76148,
-    "stars_week": 2788,
+    "stars": 76180,
+    "stars_week": 2180,
     "desc_ko": "vibe coding에서 agentic engineering까지 - 연습이 Claude를 완벽하게 만든다"
    },
    {
@@ -106,8 +106,8 @@
     "name": "Ray-lea/Argus",
     "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
     "lang": "Rust",
-    "stars": 38634,
-    "stars_week": 11506,
+    "stars": 38763,
+    "stars_week": 11333,
     "desc_ko": "최신 Windows 작업 관리자 · Rust와 GPUI Kit으로 구축된 Windows용 최신 작업 관리자."
    },
    {
@@ -115,8 +115,8 @@
     "name": "hacksider/Deep-Live-Cam",
     "desc": "real time face swap and one-click video deepfake with only a single image",
     "lang": "Python",
-    "stars": 102439,
-    "stars_week": 2749,
+    "stars": 102467,
+    "stars_week": 2782,
     "desc_ko": "단 한 장의 이미지만으로 구현하는 실시간 페이스 스왑 및 원클릭 비디오 딥페이크"
    },
    {
@@ -124,8 +124,8 @@
     "name": "mlflow/mlflow",
     "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
     "lang": "Python",
-    "stars": 30527,
-    "stars_week": 934,
+    "stars": 30538,
+    "stars_week": 1207,
     "desc_ko": "에이전트, LLM, ML 모델을 위한 오픈 소스 AI 엔지니어링 플랫폼입니다. MLflow는 모든 규모의 팀이 비용을 제어하고 모델 및 데이터 접근 권한을 관리하면서 프로덕션 품질의 AI 애플리케이션을 디버그, 평가, 모니터링 및 최적화할 수 있도록 지원합니다."
    },
    {
@@ -133,8 +133,8 @@
     "name": "Jakubantalik/transitions.dev",
     "desc": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
     "lang": "HTML",
-    "stars": 8167,
-    "stars_week": 1047,
+    "stars": 8191,
+    "stars_week": 1165,
     "desc_ko": "UI motion agent: 66개 이상의 정교한 트랜지션 라이브러리와 워크플로에 맞는 스킬 모음."
    }
   ]
@@ -145,35 +145,35 @@
     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
     "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
     "domain": "epoch.ai",
-    "points": 667,
-    "comments": 279,
+    "points": 806,
+    "comments": 339,
     "hn_url": "https://news.ycombinator.com/item?id=51062875",
     "title_ko": "프론티어 AI가 약 11개월 만에 노트북 크기의 오픈 모델로 도달했습니다."
+   },
+   {
+    "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+    "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+    "domain": "lesswrong.com",
+    "points": 122,
+    "comments": 27,
+    "hn_url": "https://news.ycombinator.com/item?id=51066798",
+    "title_ko": "Qwen3-32B에서 버퍼 오버플로우 탐지는 이미 깔끔하게 처리되었나요?"
    },
    {
     "title": "UK Pirate Radio – Archive of British pirate radio stations",
     "url": "https://ukpirateradio.co.uk/",
     "domain": "ukpirateradio.co.uk",
-    "points": 98,
-    "comments": 22,
+    "points": 133,
+    "comments": 41,
     "hn_url": "https://news.ycombinator.com/item?id=51066416",
     "title_ko": "UK Pirate Radio – 영국 해적 라디오 방송국 아카이브"
-   },
-   {
-    "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
-    "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-    "domain": "lesswrong.com",
-    "points": 83,
-    "comments": 14,
-    "hn_url": "https://news.ycombinator.com/item?id=51066798",
-    "title_ko": "Qwen3-32B에서 단 56개의 뉴런만으로 버퍼 오버플로 감지를 구동"
    },
    {
     "title": "Tell HN: Everyone is building something and no one is using anything",
     "url": "https://news.ycombinator.com/item?id=51061881",
     "domain": "news.ycombinator.com",
-    "points": 1144,
-    "comments": 833,
+    "points": 1351,
+    "comments": 979,
     "hn_url": "https://news.ycombinator.com/item?id=51061881",
     "title_ko": "Tell HN: 모두가 무언가를 만들고 있지만 아무도 아무것도 사용하지 않는다"
    },
@@ -181,55 +181,55 @@
     "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
     "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
     "domain": "michiganmedicine.org",
-    "points": 212,
-    "comments": 51,
+    "points": 263,
+    "comments": 60,
     "hn_url": "https://news.ycombinator.com/item?id=51055663",
     "title_ko": "방사성 금속을 제거하도록 설계된 알약이 첫 인체 임상시험에서 뛰어난 내약성을 보임"
    },
    {
-    "title": "C/C++: Faster Than Light Compiler",
-    "url": "https://rysana.com/ftlc",
-    "domain": "rysana.com",
-    "points": 66,
-    "comments": 44,
-    "hn_url": "https://news.ycombinator.com/item?id=51066178",
-    "title_ko": "C/C++: Faster Than Light 컴파일러"
+    "title": "The Art of the Holzhausen",
+    "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+    "domain": "slate.com",
+    "points": 33,
+    "comments": 6,
+    "hn_url": "https://news.ycombinator.com/item?id=51068052",
+    "title_ko": "홀츠하우젠의 기술"
    },
    {
-    "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-    "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-    "domain": "stepsecurity.io",
-    "points": 127,
-    "comments": 49,
-    "hn_url": "https://news.ycombinator.com/item?id=51063954",
-    "title_ko": "Proxmox VE 결함으로 인해 컨테이너 콘솔 사용자가 호스트에서 root 권한으로 명령어를 실행할 수 있음"
+    "title": "Rethinking the Linux desktop as a terminal multiplexer",
+    "url": "https://ratspace.io/",
+    "domain": "ratspace.io",
+    "points": 30,
+    "comments": 7,
+    "hn_url": "https://news.ycombinator.com/item?id=51047491",
+    "title_ko": "Linux 데스크톱을 터미널 멀티플렉서로 다시 생각하기"
    },
    {
     "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
     "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
     "domain": "archaeologymag.com",
-    "points": 137,
-    "comments": 24,
+    "points": 176,
+    "comments": 44,
     "hn_url": "https://news.ycombinator.com/item?id=51057952",
     "title_ko": "아리스토텔레스가 알렉산더 대왕을 가르쳤던 학교에서 발견된 조약돌 모자이크"
-   },
-   {
-    "title": "We Built the Saturn V",
-    "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
-    "domain": "smithsonianmag.com",
-    "points": 92,
-    "comments": 26,
-    "hn_url": "https://news.ycombinator.com/item?id=51032454",
-    "title_ko": "우리가 Saturn V를 만들었다"
    },
    {
     "title": "The bitter lesson of biology: Compute doesn’t always win",
     "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
     "domain": "aaronfeller.substack.com",
-    "points": 222,
-    "comments": 249,
+    "points": 286,
+    "comments": 324,
     "hn_url": "https://news.ycombinator.com/item?id=51061657",
     "title_ko": "생물학의 씁쓸한 교훈: 컴퓨팅이 항상 승리하는 것은 아니다"
+   },
+   {
+    "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+    "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+    "domain": "stepsecurity.io",
+    "points": 148,
+    "comments": 74,
+    "hn_url": "https://news.ycombinator.com/item?id=51063954",
+    "title_ko": "Proxmox VE 결함으로 인해 컨테이너 콘솔 사용자가 호스트에서 root 권한으로 명령어를 실행할 수 있음"
    }
   ]
  },
