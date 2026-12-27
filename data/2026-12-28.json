@@ -1,0 +1,320 @@
+{
+ "date": "2026-12-28",
+ "github": {
+  "repos": [
+   {
+    "rank": 1,
+    "name": "google/GNM",
+    "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "lang": "Python",
+    "stars": 10569,
+    "stars_week": 7764,
+    "desc_ko": "GNM Head를 시작으로 하는 파라메트릭 인체 모델 및 인지 스택의 개방형 생태계입니다."
+   },
+   {
+    "rank": 2,
+    "name": "openhackai/OpenHack",
+    "desc": "The #1 Open Source Pentest Harness",
+    "lang": "TypeScript",
+    "stars": 6209,
+    "stars_week": 3738,
+    "desc_ko": "1위 오픈소스 Pentest Harness"
+   },
+   {
+    "rank": 3,
+    "name": "Leonxlnx/cinetic",
+    "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "lang": "TypeScript",
+    "stars": 14345,
+    "stars_week": 8807,
+    "desc_ko": "코딩 에이전트가 디렉팅하는, 코드로 만든 시네마틱 런칭 필름 및 모션 디자인."
+   },
+   {
+    "rank": 4,
+    "name": "Thysrael/Horizon",
+    "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+    "lang": "Python",
+    "stars": 20970,
+    "stars_week": 2691,
+    "desc_ko": "📡 나만의 AI 기반 뉴스 레이더. 영어 및 중국어로 매일 브리핑을 생성합니다. | AI로 나만의 뉴스 레이더 구축하기"
+   },
+   {
+    "rank": 5,
+    "name": "deepseek-ai/3FS",
+    "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+    "lang": "C++",
+    "stars": 12959,
+    "stars_week": 2021,
+    "desc_ko": "AI 학습 및 추론 워크로드의 과제를 해결하기 위해 설계된 고성능 분산 파일 시스템."
+   },
+   {
+    "rank": 6,
+    "name": "kalil0321/reverse-api-engineer",
+    "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "lang": "Python",
+    "stars": 13870,
+    "stars_week": 6164,
+    "desc_ko": "어떤 웹사이트든 타입이 지정된 API 클라이언트로 리버스 엔지니어링합니다. Claude Code, Codex, Cursor, OpenCode에서 작동합니다."
+   },
+   {
+    "rank": 7,
+    "name": "fastrepl/anarlog",
+    "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "lang": "Rust",
+    "stars": 14889,
+    "stars_week": 3827,
+    "desc_ko": "비공개 회의를 위한 오픈소스, 로컬 우선 AI 메모장. 봇 불필요, 로컬 SQLite, BYOK 및 Granola의 네이티브 Rust/GPUI 대안."
+   },
+   {
+    "rank": 8,
+    "name": "sickn33/agentic-awesome-skills",
+    "desc": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "lang": "Python",
+    "stars": 55432,
+    "stars_week": 3392,
+    "desc_ko": "Claude Code, Codex, Cursor 및 Gemini CLI를 위한 4,009개 이상의 재사용 가능한 AI agent 스킬. AAS Core는 로컬 카탈로그 탐색, agent 주도 선택 및 플랜 미리보기 기능을 추가합니다. CLI, MCP 및 플러그인 지원."
+   },
+   {
+    "rank": 9,
+    "name": "HKUDS/Vibe-Trading",
+    "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "lang": "Python",
+    "stars": 44290,
+    "stars_week": 3586,
+    "desc_ko": "\"Vibe-Trading: 나만의 개인 트레이딩 에이전트\""
+   },
+   {
+    "rank": 10,
+    "name": "mlflow/mlflow",
+    "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+    "lang": "Python",
+    "stars": 30627,
+    "stars_week": 1207,
+    "desc_ko": "에이전트, LLM, ML 모델을 위한 오픈 소스 AI 엔지니어링 플랫폼입니다. MLflow는 모든 규모의 팀이 비용을 제어하고 모델 및 데이터 접근 권한을 관리하면서 프로덕션 품질의 AI 애플리케이션을 디버그, 평가, 모니터링 및 최적화할 수 있도록 지원합니다."
+   },
+   {
+    "rank": 11,
+    "name": "hacksider/Deep-Live-Cam",
+    "desc": "real time face swap and one-click video deepfake with only a single image",
+    "lang": "Python",
+    "stars": 102644,
+    "stars_week": 2782,
+    "desc_ko": "단 한 장의 이미지만으로 구현하는 실시간 페이스 스왑 및 원클릭 비디오 딥페이크"
+   },
+   {
+    "rank": 12,
+    "name": "NVIDIA/garak",
+    "desc": "the LLM vulnerability scanner",
+    "lang": "Python",
+    "stars": 13487,
+    "stars_week": 2811,
+    "desc_ko": "LLM 취약점 스캐너"
+   },
+   {
+    "rank": 13,
+    "name": "immich-app/immich",
+    "desc": "High performance self-hosted photo and video management solution.",
+    "lang": "TypeScript",
+    "stars": 124478,
+    "stars_week": 2331,
+    "desc_ko": "고성능 셀프 호스팅 사진 및 비디오 관리 솔루션."
+   },
+   {
+    "rank": 14,
+    "name": "Ray-lea/Argus",
+    "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+    "lang": "Rust",
+    "stars": 39896,
+    "stars_week": 11333,
+    "desc_ko": "최신 Windows 작업 관리자 · Rust와 GPUI Kit으로 구축된 Windows용 최신 작업 관리자."
+   },
+   {
+    "rank": 15,
+    "name": "Jakubantalik/transitions.dev",
+    "desc": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
+    "lang": "HTML",
+    "stars": 8360,
+    "stars_week": 1165,
+    "desc_ko": "UI motion agent, 정교하게 제작된 66개의 트랜지션 라이브러리, 그리고 워크플로우에 맞는 스킬."
+   }
+  ]
+ },
+ "hn": {
+  "items": [
+   {
+    "title": "Pulling Up the Ladder, Locking Down the Future",
+    "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+    "domain": "joshstrange.com",
+    "points": 766,
+    "comments": 361,
+    "hn_url": "https://news.ycombinator.com/item?id=51074546",
+    "title_ko": "사다리 걷어차기, 미래 잠그기"
+   },
+   {
+    "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+    "url": "http://chunkofcoal.com/posts/gpu-json/",
+    "domain": "chunkofcoal.com",
+    "points": 399,
+    "comments": 78,
+    "hn_url": "https://news.ycombinator.com/item?id=51075712",
+    "title_ko": "JSON Huang: GPU에서 JSON을 파싱하기 위한 알고리즘"
+   },
+   {
+    "title": "Everything I know about arithmetic tensor geometry",
+    "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+    "domain": "blog.sigfpe.com",
+    "points": 78,
+    "comments": 21,
+    "hn_url": "https://news.ycombinator.com/item?id=51045308",
+    "title_ko": "산술 텐서 기하학에 대해 내가 아는 모든 것"
+   },
+   {
+    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "domain": "epoch.ai",
+    "points": 328,
+    "comments": 245,
+    "hn_url": "https://news.ycombinator.com/item?id=51073598",
+    "title_ko": "Nvidia의 AI 칩, 전 세계 EUV 생산 용량의 6~9% 점유... 2023년 1%에서 증가"
+   },
+   {
+    "title": "New Collision Attacks on SHA-512",
+    "url": "https://eprint.iacr.org/2026/3595",
+    "domain": "eprint.iacr.org",
+    "points": 517,
+    "comments": 164,
+    "hn_url": "https://news.ycombinator.com/item?id=51072633",
+    "title_ko": "SHA-512에 대한 새로운 충돌 공격"
+   },
+   {
+    "title": "Model_Citizens: 40th Chaos Communication Congress",
+    "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+    "domain": "events.ccc.de",
+    "points": 202,
+    "comments": 97,
+    "hn_url": "https://news.ycombinator.com/item?id=51074580",
+    "title_ko": "Model_Citizens: 제40회 Chaos Communication Congress"
+   },
+   {
+    "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+    "url": "https://tinyapps.org/",
+    "domain": "tinyapps.org",
+    "points": 289,
+    "comments": 56,
+    "hn_url": "https://news.ycombinator.com/item?id=51073734",
+    "title_ko": "Tinyapps.org: Windows 및 Mac용 1.44MB 미만 소프트웨어 카탈로그"
+   },
+   {
+    "title": "US AI Compute to More Than Quintuple by 2028",
+    "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+    "domain": "apollo.com",
+    "points": 35,
+    "comments": 29,
+    "hn_url": "https://news.ycombinator.com/item?id=51078365",
+    "title_ko": "미국의 AI 연산 용량, 2028년까지 5배 이상 증가할 전망"
+   },
+   {
+    "title": "Asahi Linux Progress Linux 7.4",
+    "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+    "domain": "asahilinux.org",
+    "points": 432,
+    "comments": 178,
+    "hn_url": "https://news.ycombinator.com/item?id=51072336",
+    "title_ko": "Asahi Linux 진전 상황: Linux 7.4"
+   },
+   {
+    "title": "New stool test detects 90% of colorectal cancer cases",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+    "domain": "sciencedaily.com",
+    "points": 199,
+    "comments": 71,
+    "hn_url": "https://news.ycombinator.com/item?id=51076855",
+    "title_ko": "새로운 분변 검사로 대장암 사례의 90%를 진단"
+   }
+  ]
+ },
+ "arxiv": {
+  "papers": [
+   {
+    "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+    "first_author": "Kiymet Akdemir",
+    "n_authors": 3,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.41455v1",
+    "title_ko": "WorldShop: 인터랙티브 월드 모델을 위한 학습이 필요 없는 씬 편집"
+   },
+   {
+    "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+    "first_author": "Ying Wu",
+    "n_authors": 9,
+    "cat": "cs.RO",
+    "url": "https://arxiv.org/abs/2612.41454v1",
+    "title_ko": "통제된 비교 실험에서 WAM이 대부분의 작업에 대해 VLA를 능가하다"
+   },
+   {
+    "title": "Strongly Language-Centric Causal World Models",
+    "first_author": "Shengqu Cai",
+    "n_authors": 11,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.41447v1",
+    "title_ko": "강력한 언어 중심의 인과적 월드 모델"
+   },
+   {
+    "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+    "first_author": "Zhexuan Xu",
+    "n_authors": 31,
+    "cat": "cs.RO",
+    "url": "https://arxiv.org/abs/2612.41437v1",
+    "title_ko": "RUA-R1: 로봇 활용 에이전트를 위한 이종 시뮬레이터 전반의 강화학습 스케일링"
+   },
+   {
+    "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+    "first_author": "Guanlin Mo",
+    "n_authors": 3,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.41435v1",
+    "title_ko": "Ramulus: 첫 아이디어부터 매듭까지 지속적인 연구를 위한 멀티 에이전트 시스템"
+   },
+   {
+    "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+    "first_author": "Abdelrahman Elsayed",
+    "n_authors": 5,
+    "cat": "cs.LG",
+    "url": "https://arxiv.org/abs/2612.41432v1",
+    "title_ko": "Looped Weight-Space Programming: 긴 알고리즘 추론을 위해 LLM이 작성한 트랜스포머"
+   },
+   {
+    "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+    "first_author": "Shabnam Hassani",
+    "n_authors": 3,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.41428v1",
+    "title_ko": "MO-GEPA: 반사적 텍스트 진화에서의 파레토 인식 다목적 탐색"
+   },
+   {
+    "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+    "first_author": "Mika Littor",
+    "n_authors": 4,
+    "cat": "cs.CL",
+    "url": "https://arxiv.org/abs/2612.41423v1",
+    "title_ko": "의학적 이해의 경계에서: 이례적 사례에 대한 예측 및 인사이트 생성을 위한 벤치마크"
+   },
+   {
+    "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+    "first_author": "Hazel Mak",
+    "n_authors": 1,
+    "cat": "math.GR",
+    "url": "https://arxiv.org/abs/2612.41408v1",
+    "title_ko": "유한군은 자명하지 않은 주기적 자기동형탑을 갖지 않는다"
+   },
+   {
+    "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+    "first_author": "Mehmet Iscan",
+    "n_authors": 1,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.41406v1",
+    "title_ko": "Memory in the Last Place: 유계 순손실을 가진 코딩 에이전트를 위한 저장된 기록"
+   }
+  ]
+ }
+}
