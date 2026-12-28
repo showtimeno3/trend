@@ -1,0 +1,338 @@
+{
+ "date": "2026-12-29",
+ "github": {
+  "repos": [
+   {
+    "rank": 1,
+    "name": "Thysrael/Horizon",
+    "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+    "lang": "Python",
+    "stars": 22607,
+    "stars_week": 4365,
+    "desc_ko": "📡 나만의 개인 AI 뉴스 레이더. 소음은 줄이고, 알짜배기 정보만. | 用 AI 构建你专属的新闻雷达"
+   },
+   {
+    "rank": 2,
+    "name": "google/GNM",
+    "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "lang": "Python",
+    "stars": 11027,
+    "stars_week": 6797,
+    "desc_ko": "GNM Head를 시작으로 하는 파라메트릭 인체 모델 및 인지 스택의 개방형 생태계입니다."
+   },
+   {
+    "rank": 3,
+    "name": "kalil0321/reverse-api-engineer",
+    "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "lang": "Python",
+    "stars": 14665,
+    "stars_week": 7331,
+    "desc_ko": "어떤 웹사이트든 타입이 지정된 API 클라이언트로 리버스 엔지니어링합니다. Claude Code, Codex, Cursor, OpenCode에서 작동합니다."
+   },
+   {
+    "rank": 4,
+    "name": "Leonxlnx/cinetic",
+    "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "lang": "TypeScript",
+    "stars": 15173,
+    "stars_week": 8024,
+    "desc_ko": "코딩 에이전트가 디렉팅하는, 코드로 만든 시네마틱 런칭 필름 및 모션 디자인."
+   },
+   {
+    "rank": 5,
+    "name": "deepseek-ai/3FS",
+    "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+    "lang": "C++",
+    "stars": 13047,
+    "stars_week": 2004,
+    "desc_ko": "AI 학습 및 추론 워크로드의 과제를 해결하기 위해 설계된 고성능 분산 파일 시스템."
+   },
+   {
+    "rank": 6,
+    "name": "openhackai/OpenHack",
+    "desc": "The #1 Open Source Pentest Harness",
+    "lang": "TypeScript",
+    "stars": 6471,
+    "stars_week": 3707,
+    "desc_ko": "1위 오픈소스 Pentest Harness"
+   },
+   {
+    "rank": 7,
+    "name": "fastrepl/anarlog",
+    "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "lang": "Rust",
+    "stars": 15153,
+    "stars_week": 3474,
+    "desc_ko": "비공개 회의를 위한 오픈소스, 로컬 우선 AI 메모장. 봇 불필요, 로컬 SQLite, BYOK 및 Granola의 네이티브 Rust/GPUI 대안."
+   },
+   {
+    "rank": 8,
+    "name": "HKUDS/Vibe-Trading",
+    "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "lang": "Python",
+    "stars": 44601,
+    "stars_week": 3217,
+    "desc_ko": "\"Vibe-Trading: 나만의 개인 트레이딩 에이전트\""
+   },
+   {
+    "rank": 9,
+    "name": "hacksider/Deep-Live-Cam",
+    "desc": "real time face swap and one-click video deepfake with only a single image",
+    "lang": "Python",
+    "stars": 102953,
+    "stars_week": 2940,
+    "desc_ko": "단 한 장의 이미지만으로 구현하는 실시간 페이스 스왑 및 원클릭 비디오 딥페이크"
+   },
+   {
+    "rank": 10,
+    "name": "mlflow/mlflow",
+    "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+    "lang": "Python",
+    "stars": 30758,
+    "stars_week": 1320,
+    "desc_ko": "에이전트, LLM, ML 모델을 위한 오픈 소스 AI 엔지니어링 플랫폼입니다. MLflow는 모든 규모의 팀이 비용을 제어하고 모델 및 데이터 접근 권한을 관리하면서 프로덕션 품질의 AI 애플리케이션을 디버그, 평가, 모니터링 및 최적화할 수 있도록 지원합니다."
+   },
+   {
+    "rank": 11,
+    "name": "0x0funky/agent-sprite-forge",
+    "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "lang": "Python",
+    "stars": 10651,
+    "stars_week": 1780,
+    "desc_ko": "요청을 2D 게임 아트(캐릭터, 동작, 맵, 그리고 이제 브라우저에서 플레이할 수 있는 전체 게임까지)로 변환해 주는 Agent 스킬."
+   },
+   {
+    "rank": 12,
+    "name": "Jakubantalik/transitions.dev",
+    "desc": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
+    "lang": "HTML",
+    "stars": 8572,
+    "stars_week": 1326,
+    "desc_ko": "UI motion agent, 정교하게 제작된 66개의 트랜지션 라이브러리, 그리고 워크플로우에 맞는 스킬."
+   },
+   {
+    "rank": 13,
+    "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "lang": "Python",
+    "stars": 174763,
+    "stars_week": 7935,
+    "desc_ko": "여러 플랫폼에 걸쳐 전문적인 UI/UX를 구축하기 위한 디자인 지능을 제공하는 AI 스킬."
+   },
+   {
+    "rank": 14,
+    "name": "sickn33/agentic-awesome-skills",
+    "desc": "4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "lang": "Python",
+    "stars": 55730,
+    "stars_week": 2930,
+    "desc_ko": "Claude Code, Codex, Cursor, Gemini CLI를 위한 4,028개 이상의 재사용 가능한 AI Agent 스킬. AAS Core는 로컬 카탈로그 검색, Agent 주도 선택 및 계획 미리보기를 추가합니다. CLI, MCP 및 플러그인을 지원합니다."
+   },
+   {
+    "rank": 15,
+    "name": "NVIDIA/garak",
+    "desc": "the LLM vulnerability scanner",
+    "lang": "Python",
+    "stars": 13633,
+    "stars_week": 2921,
+    "desc_ko": "LLM 취약점 스캐너"
+   },
+   {
+    "rank": 16,
+    "name": "Gamer92000/echo-dot-assist",
+    "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+    "lang": "C",
+    "stars": 4377,
+    "stars_week": 1523,
+    "desc_ko": "Amazon Echo(Echo Dot 3, Echo Dot 2, Echo 2)를 로컬 Home Assistant 음성 위성으로 변환합니다. Amazon의 마이크 처리 및 호출어 엔진을 유지하면서 Alexa를 ESPHome이나 Wyoming을 사용하는 소형 C 데몬으로 대체합니다. Music Assistant, 블루투스 스피커 및 프록시를 통한 멀티룸 음악을 지원하며 클라우드를 사용하지 않습니다."
+   },
+   {
+    "rank": 17,
+    "name": "Ray-lea/Argus",
+    "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+    "lang": "Rust",
+    "stars": 41739,
+    "stars_week": 11111,
+    "desc_ko": "최신 Windows 작업 관리자 · Rust와 GPUI Kit으로 구축된 Windows용 최신 작업 관리자."
+   }
+  ]
+ },
+ "hn": {
+  "items": [
+   {
+    "title": "Time to DeClaude",
+    "url": "https://de-claude.net/",
+    "domain": "de-claude.net",
+    "points": 756,
+    "comments": 154,
+    "hn_url": "https://news.ycombinator.com/item?id=51093837",
+    "title_ko": "DeClaude를 할 시간"
+   },
+   {
+    "title": "Linux man-pages are no longer maintained due to lack of funding",
+    "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+    "domain": "lwn.net",
+    "points": 442,
+    "comments": 206,
+    "hn_url": "https://news.ycombinator.com/item?id=51093501",
+    "title_ko": "Linux man-pages가 자금 부족으로 인해 더 이상 유지보수되지 않습니다."
+   },
+   {
+    "title": "Check if Claude's trojan ran on your device",
+    "url": "https://github.com/LayoutXML/Umber-Finch-check",
+    "domain": "github.com",
+    "points": 426,
+    "comments": 139,
+    "hn_url": "https://news.ycombinator.com/item?id=51093851",
+    "title_ko": "Claude의 트로이 목마가 기기에서 실행되었는지 확인하세요"
+   },
+   {
+    "title": "Fraude – Anthropic Wall of Shame",
+    "url": "https://edison-land.github.io/fraude/?lang=en",
+    "domain": "edison-land.github.io",
+    "points": 159,
+    "comments": 18,
+    "hn_url": "https://news.ycombinator.com/item?id=51093899",
+    "title_ko": "Fraude – Anthropic 불명예의 전당"
+   },
+   {
+    "title": "What will enter the public domain in 2027?",
+    "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+    "domain": "publicdomainreview.org",
+    "points": 213,
+    "comments": 54,
+    "hn_url": "https://news.ycombinator.com/item?id=51092981",
+    "title_ko": "2027년에 퍼블릭 도메인에 진입하는 것은 무엇인가요?"
+   },
+   {
+    "title": "Claymation with Three.js",
+    "url": "https://github.com/fournarin/claymation",
+    "domain": "github.com",
+    "points": 524,
+    "comments": 94,
+    "hn_url": "https://news.ycombinator.com/item?id=51090336",
+    "title_ko": "Three.js를 활용한 클레이메이션"
+   },
+   {
+    "title": "Major breach of Ansible's official registry",
+    "url": "https://lava.security/blog/ansible-galaxy-compromise",
+    "domain": "lava.security",
+    "points": 392,
+    "comments": 88,
+    "hn_url": "https://news.ycombinator.com/item?id=51090466",
+    "title_ko": "Ansible 공식 레지스트리의 주요 보안 침해 사고"
+   },
+   {
+    "title": "The Mind of a DeepSeek Engineer",
+    "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "domain": "fredgao.com",
+    "points": 178,
+    "comments": 78,
+    "hn_url": "https://news.ycombinator.com/item?id=51093131",
+    "title_ko": "DeepSeek 엔지니어의 사고방식"
+   },
+   {
+    "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
+    "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+    "domain": "lamaterial.com",
+    "points": 78,
+    "comments": 16,
+    "hn_url": "https://news.ycombinator.com/item?id=51093891",
+    "title_ko": "규제 당국, 식스 플래그스 롤러코스터 관련 뇌 손상의 원인을 탑승자 탓으로 돌려"
+   },
+   {
+    "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
+    "url": "https://www.petervijeh.com/projects/cuba-strike",
+    "domain": "petervijeh.com",
+    "points": 17,
+    "comments": 1,
+    "hn_url": "https://news.ycombinator.com/item?id=51095595",
+    "title_ko": "쿠바 공습 전 새로운 Polymarket 계정이 YES 구매자의 32.5%로 3배 급증"
+   }
+  ]
+ },
+ "arxiv": {
+  "papers": [
+   {
+    "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+    "first_author": "Kiymet Akdemir",
+    "n_authors": 3,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.41455v1",
+    "title_ko": "WorldShop: 인터랙티브 월드 모델을 위한 학습이 필요 없는 씬 편집"
+   },
+   {
+    "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+    "first_author": "Ying Wu",
+    "n_authors": 9,
+    "cat": "cs.RO",
+    "url": "https://arxiv.org/abs/2612.41454v1",
+    "title_ko": "통제된 비교 실험에서 WAM이 대부분의 작업에 대해 VLA를 능가하다"
+   },
+   {
+    "title": "Strongly Language-Centric Causal World Models",
+    "first_author": "Shengqu Cai",
+    "n_authors": 11,
+    "cat": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.41447v1",
+    "title_ko": "강력한 언어 중심의 인과적 월드 모델"
+   },
+   {
+    "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+    "first_author": "Zhexuan Xu",
+    "n_authors": 31,
+    "cat": "cs.RO",
+    "url": "https://arxiv.org/abs/2612.41437v1",
+    "title_ko": "RUA-R1: 로봇 활용 에이전트를 위한 이종 시뮬레이터 전반의 강화학습 스케일링"
+   },
+   {
+    "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+    "first_author": "Guanlin Mo",
+    "n_authors": 3,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.41435v1",
+    "title_ko": "Ramulus: 첫 아이디어부터 매듭까지 지속적인 연구를 위한 멀티 에이전트 시스템"
+   },
+   {
+    "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+    "first_author": "Abdelrahman Elsayed",
+    "n_authors": 5,
+    "cat": "cs.LG",
+    "url": "https://arxiv.org/abs/2612.41432v1",
+    "title_ko": "Looped Weight-Space Programming: 긴 알고리즘 추론을 위해 LLM이 작성한 트랜스포머"
+   },
+   {
+    "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+    "first_author": "Shabnam Hassani",
+    "n_authors": 3,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.41428v1",
+    "title_ko": "MO-GEPA: 반사적 텍스트 진화에서의 파레토 인식 다목적 탐색"
+   },
+   {
+    "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+    "first_author": "Mika Littor",
+    "n_authors": 4,
+    "cat": "cs.CL",
+    "url": "https://arxiv.org/abs/2612.41423v1",
+    "title_ko": "의학적 이해의 경계에서: 이례적 사례에 대한 예측 및 인사이트 생성을 위한 벤치마크"
+   },
+   {
+    "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+    "first_author": "Hazel Mak",
+    "n_authors": 1,
+    "cat": "math.GR",
+    "url": "https://arxiv.org/abs/2612.41408v1",
+    "title_ko": "유한군은 자명하지 않은 주기적 자기동형탑을 갖지 않는다"
+   },
+   {
+    "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+    "first_author": "Mehmet Iscan",
+    "n_authors": 1,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.41406v1",
+    "title_ko": "Memory in the Last Place: 유계 순손실을 가진 코딩 에이전트를 위한 저장된 기록"
+   }
+  ]
+ }
+}
