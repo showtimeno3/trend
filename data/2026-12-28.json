@@ -7,8 +7,8 @@
     "name": "google/GNM",
     "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
     "lang": "Python",
-    "stars": 10569,
-    "stars_week": 7764,
+    "stars": 10648,
+    "stars_week": 6797,
     "desc_ko": "GNM Head를 시작으로 하는 파라메트릭 인체 모델 및 인지 스택의 개방형 생태계입니다."
    },
    {
@@ -16,8 +16,8 @@
     "name": "openhackai/OpenHack",
     "desc": "The #1 Open Source Pentest Harness",
     "lang": "TypeScript",
-    "stars": 6209,
-    "stars_week": 3738,
+    "stars": 6263,
+    "stars_week": 3707,
     "desc_ko": "1위 오픈소스 Pentest Harness"
    },
    {
@@ -25,8 +25,8 @@
     "name": "Leonxlnx/cinetic",
     "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
     "lang": "TypeScript",
-    "stars": 14345,
-    "stars_week": 8807,
+    "stars": 14488,
+    "stars_week": 8024,
     "desc_ko": "코딩 에이전트가 디렉팅하는, 코드로 만든 시네마틱 런칭 필름 및 모션 디자인."
    },
    {
@@ -34,8 +34,8 @@
     "name": "Thysrael/Horizon",
     "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
     "lang": "Python",
-    "stars": 20970,
-    "stars_week": 2691,
+    "stars": 21272,
+    "stars_week": 4365,
     "desc_ko": "📡 나만의 AI 기반 뉴스 레이더. 영어 및 중국어로 매일 브리핑을 생성합니다. | AI로 나만의 뉴스 레이더 구축하기"
    },
    {
@@ -43,8 +43,8 @@
     "name": "deepseek-ai/3FS",
     "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
     "lang": "C++",
-    "stars": 12959,
-    "stars_week": 2021,
+    "stars": 12975,
+    "stars_week": 2004,
     "desc_ko": "AI 학습 및 추론 워크로드의 과제를 해결하기 위해 설계된 고성능 분산 파일 시스템."
    },
    {
@@ -52,8 +52,8 @@
     "name": "kalil0321/reverse-api-engineer",
     "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
     "lang": "Python",
-    "stars": 13870,
-    "stars_week": 6164,
+    "stars": 14007,
+    "stars_week": 7331,
     "desc_ko": "어떤 웹사이트든 타입이 지정된 API 클라이언트로 리버스 엔지니어링합니다. Claude Code, Codex, Cursor, OpenCode에서 작동합니다."
    },
    {
@@ -61,8 +61,8 @@
     "name": "fastrepl/anarlog",
     "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
     "lang": "Rust",
-    "stars": 14889,
-    "stars_week": 3827,
+    "stars": 14956,
+    "stars_week": 3474,
     "desc_ko": "비공개 회의를 위한 오픈소스, 로컬 우선 AI 메모장. 봇 불필요, 로컬 SQLite, BYOK 및 Granola의 네이티브 Rust/GPUI 대안."
    },
    {
@@ -70,8 +70,8 @@
     "name": "sickn33/agentic-awesome-skills",
     "desc": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
     "lang": "Python",
-    "stars": 55432,
-    "stars_week": 3392,
+    "stars": 55484,
+    "stars_week": 2930,
     "desc_ko": "Claude Code, Codex, Cursor 및 Gemini CLI를 위한 4,009개 이상의 재사용 가능한 AI agent 스킬. AAS Core는 로컬 카탈로그 탐색, agent 주도 선택 및 플랜 미리보기 기능을 추가합니다. CLI, MCP 및 플러그인 지원."
    },
    {
@@ -79,8 +79,8 @@
     "name": "HKUDS/Vibe-Trading",
     "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
     "lang": "Python",
-    "stars": 44290,
-    "stars_week": 3586,
+    "stars": 44333,
+    "stars_week": 3217,
     "desc_ko": "\"Vibe-Trading: 나만의 개인 트레이딩 에이전트\""
    },
    {
@@ -88,8 +88,8 @@
     "name": "mlflow/mlflow",
     "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
     "lang": "Python",
-    "stars": 30627,
-    "stars_week": 1207,
+    "stars": 30651,
+    "stars_week": 1320,
     "desc_ko": "에이전트, LLM, ML 모델을 위한 오픈 소스 AI 엔지니어링 플랫폼입니다. MLflow는 모든 규모의 팀이 비용을 제어하고 모델 및 데이터 접근 권한을 관리하면서 프로덕션 품질의 AI 애플리케이션을 디버그, 평가, 모니터링 및 최적화할 수 있도록 지원합니다."
    },
    {
@@ -97,8 +97,8 @@
     "name": "hacksider/Deep-Live-Cam",
     "desc": "real time face swap and one-click video deepfake with only a single image",
     "lang": "Python",
-    "stars": 102644,
-    "stars_week": 2782,
+    "stars": 102680,
+    "stars_week": 2940,
     "desc_ko": "단 한 장의 이미지만으로 구현하는 실시간 페이스 스왑 및 원클릭 비디오 딥페이크"
    },
    {
@@ -106,8 +106,8 @@
     "name": "NVIDIA/garak",
     "desc": "the LLM vulnerability scanner",
     "lang": "Python",
-    "stars": 13487,
-    "stars_week": 2811,
+    "stars": 13512,
+    "stars_week": 2921,
     "desc_ko": "LLM 취약점 스캐너"
    },
    {
@@ -115,8 +115,8 @@
     "name": "immich-app/immich",
     "desc": "High performance self-hosted photo and video management solution.",
     "lang": "TypeScript",
-    "stars": 124478,
-    "stars_week": 2331,
+    "stars": 124502,
+    "stars_week": 1863,
     "desc_ko": "고성능 셀프 호스팅 사진 및 비디오 관리 솔루션."
    },
    {
@@ -124,8 +124,8 @@
     "name": "Ray-lea/Argus",
     "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
     "lang": "Rust",
-    "stars": 39896,
-    "stars_week": 11333,
+    "stars": 40134,
+    "stars_week": 11111,
     "desc_ko": "최신 Windows 작업 관리자 · Rust와 GPUI Kit으로 구축된 Windows용 최신 작업 관리자."
    },
    {
@@ -133,8 +133,8 @@
     "name": "Jakubantalik/transitions.dev",
     "desc": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
     "lang": "HTML",
-    "stars": 8360,
-    "stars_week": 1165,
+    "stars": 8393,
+    "stars_week": 1326,
     "desc_ko": "UI motion agent, 정교하게 제작된 66개의 트랜지션 라이브러리, 그리고 워크플로우에 맞는 스킬."
    }
   ]
@@ -142,94 +142,94 @@
  "hn": {
   "items": [
    {
-    "title": "Pulling Up the Ladder, Locking Down the Future",
+    "title": "M4 Max on Linux: up to 2.8× the battery life",
+    "url": "https://axxzywastaken.github.io/aurora-feed/",
+    "domain": "axxzywastaken.github.io",
+    "points": 137,
+    "comments": 62,
+    "hn_url": "https://news.ycombinator.com/item?id=51080048",
+    "title_ko": "Linux 환경의 M4 Max: 최대 2.8배 길어진 배터리 수명"
+   },
+   {
+    "title": "Pulling up the ladder, locking down the future",
     "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
     "domain": "joshstrange.com",
-    "points": 766,
-    "comments": 361,
+    "points": 1109,
+    "comments": 504,
     "hn_url": "https://news.ycombinator.com/item?id=51074546",
-    "title_ko": "사다리 걷어차기, 미래 잠그기"
+    "title_ko": "사다리를 치우고 미래를 봉쇄하다"
+   },
+   {
+    "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+    "url": "https://status.ansible.community",
+    "domain": "status.ansible.community",
+    "points": 59,
+    "comments": 15,
+    "hn_url": "https://news.ycombinator.com/item?id=51079983",
+    "title_ko": "Ansible Galaxy 24시간 이상 다운, 복구 ETA 없음"
    },
    {
     "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
     "url": "http://chunkofcoal.com/posts/gpu-json/",
     "domain": "chunkofcoal.com",
-    "points": 399,
-    "comments": 78,
+    "points": 475,
+    "comments": 90,
     "hn_url": "https://news.ycombinator.com/item?id=51075712",
     "title_ko": "JSON Huang: GPU에서 JSON을 파싱하기 위한 알고리즘"
    },
    {
-    "title": "Everything I know about arithmetic tensor geometry",
-    "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
-    "domain": "blog.sigfpe.com",
-    "points": 78,
-    "comments": 21,
-    "hn_url": "https://news.ycombinator.com/item?id=51045308",
-    "title_ko": "산술 텐서 기하학에 대해 내가 아는 모든 것"
-   },
-   {
-    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-    "domain": "epoch.ai",
-    "points": 328,
-    "comments": 245,
-    "hn_url": "https://news.ycombinator.com/item?id=51073598",
-    "title_ko": "Nvidia의 AI 칩, 전 세계 EUV 생산 용량의 6~9% 점유... 2023년 1%에서 증가"
+    "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+    "url": "https://echo.ls/smb1-ace/",
+    "domain": "echo.ls",
+    "points": 25,
+    "comments": 10,
+    "hn_url": "https://news.ycombinator.com/item?id=51079811",
+    "title_ko": "임의 코드 실행을 통해 Super Mario Bros.에서 신경망 실행하기"
    },
    {
     "title": "New Collision Attacks on SHA-512",
     "url": "https://eprint.iacr.org/2026/3595",
     "domain": "eprint.iacr.org",
-    "points": 517,
-    "comments": 164,
+    "points": 558,
+    "comments": 174,
     "hn_url": "https://news.ycombinator.com/item?id=51072633",
     "title_ko": "SHA-512에 대한 새로운 충돌 공격"
    },
    {
-    "title": "Model_Citizens: 40th Chaos Communication Congress",
-    "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-    "domain": "events.ccc.de",
-    "points": 202,
-    "comments": 97,
-    "hn_url": "https://news.ycombinator.com/item?id=51074580",
-    "title_ko": "Model_Citizens: 제40회 Chaos Communication Congress"
+    "title": "AI in 2050: Three obsessions and a utopia",
+    "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+    "domain": "royalsociety.org",
+    "points": 29,
+    "comments": 7,
+    "hn_url": "https://news.ycombinator.com/item?id=51079804",
+    "title_ko": "2050년의 AI: 세 가지 집착과 유토피아"
+   },
+   {
+    "title": "Everything I know about arithmetic tensor geometry",
+    "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+    "domain": "blog.sigfpe.com",
+    "points": 138,
+    "comments": 36,
+    "hn_url": "https://news.ycombinator.com/item?id=51045308",
+    "title_ko": "산술 텐서 기하학에 대해 내가 아는 모든 것"
+   },
+   {
+    "title": "I want my MTV Rewind",
+    "url": "https://wantmymtv.org/",
+    "domain": "wantmymtv.org",
+    "points": 14,
+    "comments": 7,
+    "hn_url": "https://news.ycombinator.com/item?id=51080029",
+    "title_ko": "내 MTV Rewind를 원해"
    },
    {
     "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
     "url": "https://tinyapps.org/",
     "domain": "tinyapps.org",
-    "points": 289,
-    "comments": 56,
+    "points": 340,
+    "comments": 68,
     "hn_url": "https://news.ycombinator.com/item?id=51073734",
     "title_ko": "Tinyapps.org: Windows 및 Mac용 1.44MB 미만 소프트웨어 카탈로그"
-   },
-   {
-    "title": "US AI Compute to More Than Quintuple by 2028",
-    "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
-    "domain": "apollo.com",
-    "points": 35,
-    "comments": 29,
-    "hn_url": "https://news.ycombinator.com/item?id=51078365",
-    "title_ko": "미국의 AI 연산 용량, 2028년까지 5배 이상 증가할 전망"
-   },
-   {
-    "title": "Asahi Linux Progress Linux 7.4",
-    "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-    "domain": "asahilinux.org",
-    "points": 432,
-    "comments": 178,
-    "hn_url": "https://news.ycombinator.com/item?id=51072336",
-    "title_ko": "Asahi Linux 진전 상황: Linux 7.4"
-   },
-   {
-    "title": "New stool test detects 90% of colorectal cancer cases",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-    "domain": "sciencedaily.com",
-    "points": 199,
-    "comments": 71,
-    "hn_url": "https://news.ycombinator.com/item?id=51076855",
-    "title_ko": "새로운 분변 검사로 대장암 사례의 90%를 진단"
    }
   ]
  },
