@@ -7,8 +7,8 @@
     "name": "Thysrael/Horizon",
     "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
     "lang": "Python",
-    "stars": 24544,
-    "stars_week": 7285,
+    "stars": 24634,
+    "stars_week": 8288,
     "desc_ko": "📡 나만의 개인 AI 뉴스 레이더. 소음은 줄이고, 알짜배기 정보만. | 用 AI 构建你专属的新闻雷达"
    },
    {
@@ -16,8 +16,8 @@
     "name": "0x0funky/agent-sprite-forge",
     "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
     "lang": "Python",
-    "stars": 14722,
-    "stars_week": 5225,
+    "stars": 14975,
+    "stars_week": 7338,
     "desc_ko": "요청을 2D 게임 아트(캐릭터, 동작, 맵, 그리고 이제 브라우저에서 플레이할 수 있는 전체 게임까지)로 변환해 주는 Agent 스킬."
    },
    {
@@ -25,8 +25,8 @@
     "name": "kalil0321/reverse-api-engineer",
     "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
     "lang": "Python",
-    "stars": 16069,
-    "stars_week": 8120,
+    "stars": 16181,
+    "stars_week": 7506,
     "desc_ko": "어떤 웹사이트든 타입이 지정된 API 클라이언트로 리버스 엔지니어링합니다. Claude Code, Codex, Cursor, OpenCode에서 작동합니다."
    },
    {
@@ -34,8 +34,8 @@
     "name": "NVIDIA/NOCA",
     "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
     "lang": "Python",
-    "stars": 14956,
-    "stars_week": 7007,
+    "stars": 15009,
+    "stars_week": 4788,
     "desc_ko": "NVIDIA Open Computer Agent (NOCA): 격리된 타겟 머신에서 데스크톱, 브라우저, 터미널 작업을 수행하기 위한 컴퓨터 사용 에이전트 및 CLI."
    },
    {
@@ -43,8 +43,8 @@
     "name": "nextlevelbuilder/ui-ux-pro-max-skill",
     "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
     "lang": "Python",
-    "stars": 176608,
-    "stars_week": 8920,
+    "stars": 176752,
+    "stars_week": 8594,
     "desc_ko": "여러 플랫폼에 걸쳐 전문적인 UI/UX를 구축하기 위한 디자인 지능을 제공하는 AI 스킬."
    },
    {
@@ -52,8 +52,8 @@
     "name": "Panniantong/Agent-Reach",
     "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
     "lang": "Python",
-    "stars": 131231,
-    "stars_week": 6938,
+    "stars": 131335,
+    "stars_week": 8092,
     "desc_ko": "AI 에이전트에게 전체 인터넷을 볼 수 있는 눈을 제공하세요. Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu를 읽고 검색하세요. 하나의 CLI, API 수수료 제로."
    },
    {
@@ -61,8 +61,8 @@
     "name": "opendatalab/MinerU",
     "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
     "lang": "Python",
-    "stars": 89669,
-    "stars_week": 3455,
+    "stars": 89880,
+    "stars_week": 3770,
     "desc_ko": "PDF 및 Office 문서 같은 복잡한 문서를 에이전틱 워크플로우에 적합한 LLM 준비 마크다운/JSON으로 변환합니다."
    },
    {
@@ -70,8 +70,8 @@
     "name": "sergebulaev/linkedin-skills",
     "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
     "lang": "Python",
-    "stars": 9603,
-    "stars_week": 2594,
+    "stars": 9639,
+    "stars_week": 2790,
     "desc_ko": "LinkedIn을 위한 Claude 스킬. 터미널에서 바로 사람이 쓴 것 같은 LinkedIn 게시물을 작성하고, 눈에 띄는 댓글을 만들고, 피드를 분석하고, 발행 주기를 구축하는 12가지 Claude Code 및 Codex 스킬. Creative Content Crafts의 콘텐츠 엔지니어링. MIT 라이선스."
    },
    {
@@ -79,8 +79,8 @@
     "name": "hacksider/Deep-Live-Cam",
     "desc": "real time face swap and one-click video deepfake with only a single image",
     "lang": "Python",
-    "stars": 103544,
-    "stars_week": 2906,
+    "stars": 103596,
+    "stars_week": 2399,
     "desc_ko": "단 한 장의 이미지만으로 구현하는 실시간 페이스 스왑 및 원클릭 비디오 딥페이크"
    },
    {
@@ -88,8 +88,8 @@
     "name": "anhao/ai-pose-gallery-zh",
     "desc": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
     "lang": "TypeScript",
-    "stars": 13366,
-    "stars_week": 2195,
+    "stars": 13432,
+    "stars_week": 2377,
     "desc_ko": "오픈소스 AI 캐릭터 레퍼런스 워크벤치 & ComfyUI 플러그인 — 1,000개의 오리지널 캐릭터 시트(3면도 + 의상 분석), 포즈(깊이), 의상 및 인물 사진 + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI 스튜디오를 포함한 4인1 갤러리 (중국어 / 영어 / 태국어)"
    },
    {
@@ -97,8 +97,8 @@
     "name": "Gamer92000/echo-dot-assist",
     "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
     "lang": "C",
-    "stars": 4690,
-    "stars_week": 1641,
+    "stars": 4715,
+    "stars_week": 1662,
     "desc_ko": "Amazon Echo(Echo Dot 3, Echo Dot 2, Echo 2)를 로컬 Home Assistant 음성 위성으로 변환합니다. Amazon의 마이크 처리 및 호출어 엔진을 유지하면서 Alexa를 ESPHome이나 Wyoming을 사용하는 소형 C 데몬으로 대체합니다. Music Assistant, 블루투스 스피커 및 프록시를 통한 멀티룸 음악을 지원하며 클라우드를 사용하지 않습니다."
    },
    {
@@ -106,8 +106,8 @@
     "name": "BitterSecurity/Decepticon",
     "desc": "Autonomous Hacking Agent for Red Team",
     "lang": "Python",
-    "stars": 32011,
-    "stars_week": 7201,
+    "stars": 32280,
+    "stars_week": 8483,
     "desc_ko": "Red Team을 위한 자율 해킹 에이전트"
    },
    {
@@ -115,8 +115,8 @@
     "name": "Leonxlnx/cinetic",
     "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
     "lang": "TypeScript",
-    "stars": 16350,
-    "stars_week": 5743,
+    "stars": 16450,
+    "stars_week": 5078,
     "desc_ko": "코딩 에이전트가 디렉팅하는, 코드로 만든 시네마틱 런칭 필름 및 모션 디자인."
    }
   ]
@@ -127,8 +127,8 @@
     "title": "NIST – Cryptographic Algorithm Transitions",
     "url": "https://csrc.nist.gov/projects/crypto-transitions",
     "domain": "csrc.nist.gov",
-    "points": 63,
-    "comments": 9,
+    "points": 372,
+    "comments": 207,
     "hn_url": "https://news.ycombinator.com/item?id=51125724",
     "title_ko": "NIST – 암호 알고리즘 전환"
    },
@@ -136,166 +136,166 @@
     "title": "Ladybird is now available for Windows",
     "url": "https://ladybird.org/posts/windows-alpha/",
     "domain": "ladybird.org",
-    "points": 810,
-    "comments": 403,
+    "points": 978,
+    "comments": 468,
     "hn_url": "https://news.ycombinator.com/item?id=51120999",
     "title_ko": "이제 Windows에서도 Ladybird를 사용할 수 있습니다"
-   },
-   {
-    "title": "Cryptography's Main-Character-Syndrome Problem",
-    "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
-    "domain": "metzdowd.com",
-    "points": 76,
-    "comments": 12,
-    "hn_url": "https://news.ycombinator.com/item?id=51125003",
-    "title_ko": "암호학의 주인공 증후군 문제"
    },
    {
     "title": "How LLMs work, an intuitive and visual guide",
     "url": "https://www.jonathanlhuang.com/llms/",
     "domain": "jonathanlhuang.com",
-    "points": 612,
-    "comments": 129,
+    "points": 810,
+    "comments": 175,
     "hn_url": "https://news.ycombinator.com/item?id=51120884",
     "title_ko": "LLM이 작동하는 방식: 직관적이고 시각적인 가이드"
    },
    {
-    "title": "BBB(3, 3) > 10 ↑↑↑ 3",
-    "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-    "domain": "nickdrozd.github.io",
-    "points": 38,
-    "comments": 7,
-    "hn_url": "https://news.ycombinator.com/item?id=51125212",
-    "title_ko": "BBB(3, 3) > 10 ↑↑↑ 3"
+    "title": "Vegetables are now half as nutritious than 60 years ago",
+    "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+    "domain": "independent.co.uk",
+    "points": 209,
+    "comments": 94,
+    "hn_url": "https://news.ycombinator.com/item?id=51120890",
+    "title_ko": "채소의 영양가는 이제 60년 전의 절반 수준입니다."
    },
    {
-    "title": "RSS is the best social media network/platform/protocol, here's why",
-    "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-    "domain": "chrs.wales",
-    "points": 252,
-    "comments": 86,
-    "hn_url": "https://news.ycombinator.com/item?id=51123718",
-    "title_ko": "RSS가 최고의 소셜 미디어 네트워크/플랫폼/프로토콜인 이유"
+    "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+    "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+    "domain": "reddit.com",
+    "points": 162,
+    "comments": 33,
+    "hn_url": "https://news.ycombinator.com/item?id=51127182",
+    "title_ko": "Anthropic이 스파이웨어 Umber Finch를 또 다른 스파이웨어인 Glistening Summit으로 교체했습니다."
+   },
+   {
+    "title": "Computer, Please",
+    "url": "https://computerplease.dev/",
+    "domain": "computerplease.dev",
+    "points": 48,
+    "comments": 27,
+    "hn_url": "https://news.ycombinator.com/item?id=51127216",
+    "title_ko": "컴퓨터, 부탁해"
    },
    {
     "title": "Down the USB-C rabbit hole",
     "url": "https://chuck.is/usb-c/",
     "domain": "chuck.is",
-    "points": 267,
-    "comments": 162,
+    "points": 345,
+    "comments": 214,
     "hn_url": "https://news.ycombinator.com/item?id=51121362",
     "title_ko": "끝없는 USB-C 탐구의 세계로"
    },
    {
-    "title": "How to Install Anubis on SteamOS",
-    "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
-    "domain": "xeiaso.net",
-    "points": 8,
-    "comments": 0,
-    "hn_url": "https://news.ycombinator.com/item?id=51125868",
-    "title_ko": "SteamOS에 Anubis을 설치하는 방법"
+    "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+    "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+    "domain": "nickdrozd.github.io",
+    "points": 121,
+    "comments": 39,
+    "hn_url": "https://news.ycombinator.com/item?id=51125212",
+    "title_ko": "BBB(3, 3) > 10 ↑↑↑ 3"
    },
    {
     "title": "Shrooms.md – recreational drugs for your agent",
     "url": "https://github.com/xraymemory/shrooms.md",
     "domain": "github.com",
-    "points": 334,
-    "comments": 111,
+    "points": 437,
+    "comments": 139,
     "hn_url": "https://news.ycombinator.com/item?id=51120843",
     "title_ko": "Shrooms.md – 에이전트를 위한 레크리에이션용 약물"
    },
    {
-    "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
-    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
-    "domain": "nsa.gov",
-    "points": 86,
-    "comments": 20,
-    "hn_url": "https://news.ycombinator.com/item?id=51125217",
-    "title_ko": "포스트 양자 암호화에 관한 USG 후속 공동 성명"
+    "title": "Why I love Julia",
+    "url": "https://blog.ofdisorder.de/blogs/006.html",
+    "domain": "blog.ofdisorder.de",
+    "points": 76,
+    "comments": 27,
+    "hn_url": "https://news.ycombinator.com/item?id=51116563",
+    "title_ko": "내가 Julia를 사랑하는 이유"
    }
   ]
  },
  "arxiv": {
   "papers": [
    {
-    "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
-    "first_author": "Yuxuan Wu",
-    "n_authors": 2,
-    "cat": "cs.LG",
-    "url": "https://arxiv.org/abs/2612.47187v1",
-    "title_ko": "함수 정렬을 통한 지각 및 분석 동역학의 가교"
-   },
-   {
-    "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
-    "first_author": "Dongda Li",
-    "n_authors": 2,
-    "cat": "cs.RO",
-    "url": "https://arxiv.org/abs/2612.47170v1",
-    "title_ko": "선택 후회: 로봇 정책을 위한 자동 평가기 검증"
-   },
-   {
-    "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-    "first_author": "Suhwan Choi",
-    "n_authors": 15,
-    "cat": "cs.RO",
-    "url": "https://arxiv.org/abs/2612.47164v1",
-    "title_ko": "WoRV-0: 시뮬레이션된 시연을 통한 메모리 및 추론 기반의 네이티브 로봇 제어"
-   },
-   {
-    "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
-    "first_author": "Deepti Gupta",
-    "n_authors": 6,
-    "cat": "cs.LG",
-    "url": "https://arxiv.org/abs/2612.47157v1",
-    "title_ko": "LLaVA-Med를 활용한 다중 레이블 흉부 질환 분류를 위한 연합형 멀티모달 학습"
-   },
-   {
-    "title": "Trojan Workers in Decentralized LLM Inference",
-    "first_author": "Niccolò Ronchetti",
-    "n_authors": 1,
-    "cat": "cs.LG",
-    "url": "https://arxiv.org/abs/2612.47153v1",
-    "title_ko": "탈중앙화된 LLM 추론에서의 트로이 목마 워커"
-   },
-   {
-    "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
-    "first_author": "Siyuan Ma",
-    "n_authors": 14,
+    "title": "From $\\mathcal{A}$ to $(\\mathcal{A} \\mid \\boldsymbol{s})$: State-Conditioned Optimization Algorithm Design with Large Language Models",
+    "first_author": "Hao Guo",
+    "n_authors": 5,
     "cat": "cs.AI",
-    "url": "https://arxiv.org/abs/2612.47147v1",
-    "title_ko": "PixelWorld: 픽셀 프로그래밍을 통한 물리적으로 일관된 비디오 생성"
+    "url": "https://arxiv.org/abs/2612.47763v1",
+    "title_ko": "$\\mathcal{A}$에서 $(\\mathcal{A} \\mid \\boldsymbol{s})$로: 대형 언어 모델을 활용한 상태 조건부 최적화 알고리즘 설계"
    },
    {
-    "title": "Grounding Video Understanding in 4D Motion Evidence",
-    "first_author": "Xuejun Zhang",
+    "title": "SQLAct: SQL as the Action Space for Web Agents",
+    "first_author": "Renjie Liu",
     "n_authors": 7,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.47759v1",
+    "title_ko": "SQLAct: 웹 에이전트를 위한 행동 공간으로서의 SQL"
+   },
+   {
+    "title": "AirDive: Selective Corrections for Frozen Robot Policies",
+    "first_author": "Ziying Song",
+    "n_authors": 8,
+    "cat": "cs.RO",
+    "url": "https://arxiv.org/abs/2612.47757v1",
+    "title_ko": "AirDive: 동결된 로봇 정책을 위한 선택적 보정"
+   },
+   {
+    "title": "Predictive Energy-Based Attractors for Open-Ended Streaming Visual Memory",
+    "first_author": "Qing Su",
+    "n_authors": 3,
     "cat": "cs.CV",
-    "url": "https://arxiv.org/abs/2612.47136v1",
-    "title_ko": "4D 모션 증거에 비디오 이해 기반 다지기"
+    "url": "https://arxiv.org/abs/2612.47753v1",
+    "title_ko": "오픈엔드 스트리밍 비주얼 메모리를 위한 예측형 에너지 기반 어트랙터"
    },
    {
-    "title": "Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems",
-    "first_author": "Hamid Saeedi",
+    "title": "Placement, Not Variance: Redefining the Axis of Security for Multi-Agent AI Systems",
+    "first_author": "Zakaria Elghazzali",
     "n_authors": 2,
-    "cat": "cs.DC",
-    "url": "https://arxiv.org/abs/2612.47113v1",
-    "title_ko": "엣지 AI 시스템의 부분 오프로딩 태스크 컴퓨팅을 위한 확률적 기하 기반 모델링"
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.47747v1",
+    "title_ko": "분산이 아닌 배치: 다중 에이전트 AI 시스템의 보안 축 재정의"
    },
    {
-    "title": "Widening Mathematics: On the Two Foci of Mathematics in the Age of AI",
-    "first_author": "Raffaele Marco Carbone",
-    "n_authors": 2,
-    "cat": "math.HO",
-    "url": "https://arxiv.org/abs/2612.47111v1",
-    "title_ko": "수학의 확장: AI 시대 수학의 두 가지 초점에 대하여"
+    "title": "IRL4IDM: Inverse Reinforcement Learning for Inverse Dynamics Model in Video Generative Robot Planner",
+    "first_author": "Lei Huang",
+    "n_authors": 4,
+    "cat": "cs.RO",
+    "url": "https://arxiv.org/abs/2612.47745v1",
+    "title_ko": "IRL4IDM: 비디오 생성 로봇 플래너의 역동학 모델을 위한 역강화학습"
    },
    {
-    "title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
-    "first_author": "Xiangru Jian",
+    "title": "Effect of genuine diversity-driven multiobjectivisation of individual-level operator selection in single-objective SHADE",
+    "first_author": "Mădălina Andreea Mitran-Ene",
+    "n_authors": 4,
+    "cat": "cs.NE",
+    "url": "https://arxiv.org/abs/2612.47740v1",
+    "title_ko": "단일 목적 SHADE에서 개체 수준 연산자 선택의 진정한 다양성 기반 다목적화 효과"
+   },
+   {
+    "title": "SingVL-S1: Unified Multimodal Decision Models with Efficient Shared-Prefix Parallel Inference",
+    "first_author": " SingVL Team",
+    "n_authors": 1,
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.47735v1",
+    "title_ko": "SingVL-S1: 효율적인 공유 접두사 병렬 추론 기반의 통합 멀티모달 의사결정 모델"
+   },
+   {
+    "title": "How Much Speedup Is Left for Speculative Decoding on MoE Models?",
+    "first_author": "Hongyu Li",
     "n_authors": 6,
-    "cat": "cs.CL",
-    "url": "https://arxiv.org/abs/2612.47105v1",
-    "title_ko": "EchoCUA: 토큰 및 스크린샷에 대한 무손실 추측을 통한 컴퓨터 사용 에이전트 가속화"
+    "cat": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.47734v1",
+    "title_ko": "MoE 모델의 추측적 디코딩에는 얼마나 많은 속도 향상 여지가 남아있는가?"
+   },
+   {
+    "title": "P$^{4}$Bench: Proof-Carrying, Publicly Verifiable, and Privacy-Preserving LLM Evaluation via Zero-Knowledge Proofs",
+    "first_author": "Enhan Zhao",
+    "n_authors": 5,
+    "cat": "cs.CR",
+    "url": "https://arxiv.org/abs/2612.47714v1",
+    "title_ko": "P$^{4}$Bench: 영지식 증명을 통한 증명 내장, 공개 검증 가능 및 프라이버시 보호 LLM 평가"
    }
   ]
  }
