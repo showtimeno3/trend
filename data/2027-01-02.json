@@ -7,8 +7,8 @@
     "name": "0x0funky/agent-sprite-forge",
     "desc": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
     "lang": "Python",
-    "stars": 16675,
-    "stars_week": 8531,
+    "stars": 16763,
+    "stars_week": 9273,
     "desc_ko": "2D 게임 에셋을 만드는 에이전트 스킬: 픽셀 아트 캐릭터, 스프라이트시트, 캐릭터 애니메이션, 타일맵, 이펙트 및 브라우저에서 플레이할 수 있는 전체 게임. Claude Code, Codex, Grok, Antigravity를 위한 AI 스프라이트 생성기이며 Godot, Unity, Tiled로 내보내기를 지원합니다."
    },
    {
@@ -16,8 +16,8 @@
     "name": "Thysrael/Horizon",
     "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
     "lang": "Python",
-    "stars": 25267,
-    "stars_week": 8402,
+    "stars": 25308,
+    "stars_week": 7767,
     "desc_ko": "📡 나만의 개인 AI 뉴스 레이더. 소음은 줄이고, 알짜배기 정보만. | 用 AI 构建你专属的新闻雷达"
    },
    {
@@ -25,8 +25,8 @@
     "name": "opendatalab/MinerU",
     "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
     "lang": "Python",
-    "stars": 90998,
-    "stars_week": 4706,
+    "stars": 91042,
+    "stars_week": 5320,
     "desc_ko": "PDF 및 Office 문서 같은 복잡한 문서를 에이전틱 워크플로우에 적합한 LLM 준비 마크다운/JSON으로 변환합니다."
    },
    {
@@ -34,8 +34,8 @@
     "name": "kalil0321/reverse-api-engineer",
     "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
     "lang": "Python",
-    "stars": 18317,
-    "stars_week": 7424,
+    "stars": 18467,
+    "stars_week": 7012,
     "desc_ko": "어떤 웹사이트든 타입이 지정된 API 클라이언트로 리버스 엔지니어링합니다. Claude Code, Codex, Cursor, OpenCode에서 작동합니다."
    },
    {
@@ -43,8 +43,8 @@
     "name": "BitterSecurity/Decepticon",
     "desc": "Autonomous Hacking Agent for Red Team",
     "lang": "Python",
-    "stars": 34162,
-    "stars_week": 9499,
+    "stars": 34359,
+    "stars_week": 9949,
     "desc_ko": "Red Team을 위한 자율 해킹 에이전트"
    },
    {
@@ -52,8 +52,8 @@
     "name": "Panniantong/Agent-Reach",
     "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
     "lang": "Python",
-    "stars": 132186,
-    "stars_week": 8475,
+    "stars": 132252,
+    "stars_week": 8655,
     "desc_ko": "AI 에이전트에게 전체 인터넷을 볼 수 있는 눈을 제공하세요. Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu를 읽고 검색하세요. 하나의 CLI, API 수수료 제로."
    },
    {
@@ -61,8 +61,8 @@
     "name": "anhao/ai-pose-gallery-zh",
     "desc": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
     "lang": "TypeScript",
-    "stars": 13998,
-    "stars_week": 2643,
+    "stars": 14031,
+    "stars_week": 2851,
     "desc_ko": "오픈소스 AI 캐릭터 레퍼런스 워크벤치 & ComfyUI 플러그인 — 1,000개의 오리지널 캐릭터 시트(3면도 + 의상 분석), 포즈(깊이), 의상 및 인물 사진 + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI 스튜디오를 포함한 4인1 갤러리 (중국어 / 영어 / 태국어)"
    },
    {
@@ -70,8 +70,8 @@
     "name": "nextlevelbuilder/ui-ux-pro-max-skill",
     "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
     "lang": "Python",
-    "stars": 177951,
-    "stars_week": 8164,
+    "stars": 178042,
+    "stars_week": 6816,
     "desc_ko": "여러 플랫폼에 걸쳐 전문적인 UI/UX를 구축하기 위한 디자인 지능을 제공하는 AI 스킬."
    },
    {
@@ -79,8 +79,8 @@
     "name": "shinyobjectz/raea",
     "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
     "lang": "TypeScript",
-    "stars": 10277,
-    "stars_week": 2488,
+    "stars": 10356,
+    "stars_week": 3557,
     "desc_ko": "Render Anything Engine: AI에게 무엇을 만들지 지시하세요. TypeScript, Solid, Three.js를 사용하여 비디오, 모션 그래픽, 3D, 게임을 제작하며, 자신의 GPU로 렌더링합니다. macOS, Linux, Windows 지원."
    },
    {
@@ -88,8 +88,8 @@
     "name": "sergebulaev/linkedin-skills",
     "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
     "lang": "Python",
-    "stars": 9956,
-    "stars_week": 2947,
+    "stars": 9976,
+    "stars_week": 3072,
     "desc_ko": "LinkedIn을 위한 Claude 스킬. 터미널에서 바로 사람이 쓴 것 같은 LinkedIn 게시물을 작성하고, 눈에 띄는 댓글을 만들고, 피드를 분석하고, 발행 주기를 구축하는 12가지 Claude Code 및 Codex 스킬. Creative Content Crafts의 콘텐츠 엔지니어링. MIT 라이선스."
    },
    {
@@ -97,8 +97,8 @@
     "name": "OpenBMB/VoxCPM",
     "desc": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
     "lang": "Python",
-    "stars": 47258,
-    "stars_week": 2554,
+    "stars": 47291,
+    "stars_week": 2621,
     "desc_ko": "VoxCPM2: 다국어 음성 생성, 창의적인 음성 디자인 및 실사 같은 클로닝을 위한 Tokenizer-Free TTS"
    },
    {
@@ -106,8 +106,8 @@
     "name": "bytedance/deer-flow",
     "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
     "lang": "Python",
-    "stars": 88598,
-    "stars_week": 1368,
+    "stars": 88644,
+    "stars_week": 1784,
     "desc_ko": "조사, 코딩, 창작을 수행하는 오픈소스 장기 비전(long-horizon) SuperAgent 하네스. 샌드박스, 메모리, 도구, 스킬, 서브에이전트 및 메시지 게이트웨이의 도움으로 몇 분에서 몇 시간까지 걸릴 수 있는 다양한 수준의 작업을 처리합니다."
    },
    {
@@ -115,8 +115,8 @@
     "name": "Gamer92000/echo-dot-assist",
     "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
     "lang": "C",
-    "stars": 4937,
-    "stars_week": 1532,
+    "stars": 4962,
+    "stars_week": 1356,
     "desc_ko": "Amazon Echo(Echo Dot 3, Echo Dot 2, Echo 2)를 로컬 Home Assistant 음성 위성으로 변환합니다. Amazon의 마이크 처리 및 호출어 엔진을 유지하면서 Alexa를 ESPHome이나 Wyoming을 사용하는 소형 C 데몬으로 대체합니다. Music Assistant, 블루투스 스피커 및 프록시를 통한 멀티룸 음악을 지원하며 클라우드를 사용하지 않습니다."
    },
    {
@@ -124,8 +124,8 @@
     "name": "NVIDIA/warp",
     "desc": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
     "lang": "Python",
-    "stars": 9082,
-    "stars_week": 1529,
+    "stars": 9097,
+    "stars_week": 1550,
     "desc_ko": "GPU 가속 시뮬레이션, 로보틱스 및 머신러닝을 위한 Python 프레임워크."
    }
   ]
@@ -133,11 +133,29 @@
  "hn": {
   "items": [
    {
+    "title": "Ask HN: What tools are you using to avoid AI lock in?",
+    "url": "https://news.ycombinator.com/item?id=51147014",
+    "domain": "news.ycombinator.com",
+    "points": 339,
+    "comments": 317,
+    "hn_url": "https://news.ycombinator.com/item?id=51147014",
+    "title_ko": "Ask HN: AI 락인을 피하기 위해 어떤 도구를 사용하고 계신가요?"
+   },
+   {
+    "title": "2026 in LLMs: The year of tools in a loop",
+    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "domain": "simonwillison.net",
+    "points": 51,
+    "comments": 15,
+    "hn_url": "https://news.ycombinator.com/item?id=51154827",
+    "title_ko": "LLM의 2026년: 루프 속 도구의 해"
+   },
+   {
     "title": "TRELLIS.3",
     "url": "https://microsoft.github.io/TRELLIS.3/",
     "domain": "microsoft.github.io",
-    "points": 592,
-    "comments": 195,
+    "points": 716,
+    "comments": 238,
     "hn_url": "https://news.ycombinator.com/item?id=51148915",
     "title_ko": "TRELLIS.3"
    },
@@ -145,35 +163,53 @@
     "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
     "url": "https://ooopsie.dev/",
     "domain": "ooopsie.dev",
-    "points": 111,
-    "comments": 87,
+    "points": 180,
+    "comments": 99,
     "hn_url": "https://news.ycombinator.com/item?id=51146566",
     "title_ko": "Show HN: OoOpsie – 비순차적(Out-of-order) 파이프라인 시뮬레이터 및 인터랙티브 탐색기"
+   },
+   {
+    "title": "OpenAudible has been discontinued",
+    "url": "https://openaudible.org/",
+    "domain": "openaudible.org",
+    "points": 48,
+    "comments": 24,
+    "hn_url": "https://news.ycombinator.com/item?id=51154626",
+    "title_ko": "OpenAudible이 중단되었습니다"
+   },
+   {
+    "title": "Vim flaw allows Linux, macOS command execution when opening files",
+    "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+    "domain": "github.com",
+    "points": 140,
+    "comments": 36,
+    "hn_url": "https://news.ycombinator.com/item?id=51092557",
+    "title_ko": "파일을 열 때 Linux 및 macOS 명령 실행을 허용하는 Vim 결함"
    },
    {
     "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
     "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
     "domain": "blog.archive.org",
-    "points": 103,
-    "comments": 23,
+    "points": 171,
+    "comments": 57,
     "hn_url": "https://news.ycombinator.com/item?id=51151577",
     "title_ko": "1931년 판 'Joy of Cooking'의 ePub을 이제 스마트폰이나 전자책 리더기에서 이용할 수 있습니다"
    },
    {
-    "title": "Ask HN: What tools are you using to avoid AI lock in?",
-    "url": "https://news.ycombinator.com/item?id=51147014",
-    "domain": "news.ycombinator.com",
-    "points": 60,
-    "comments": 80,
-    "hn_url": "https://news.ycombinator.com/item?id=51147014",
-    "title_ko": "Ask HN: AI 락인을 피하기 위해 어떤 도구를 사용하고 계신가요?"
+    "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+    "url": "https://www.petervijeh.com/projects/iran-strike",
+    "domain": "petervijeh.com",
+    "points": 111,
+    "comments": 48,
+    "hn_url": "https://news.ycombinator.com/item?id=51155182",
+    "title_ko": "이란 공습 전 174개의 신규 Polymarket 계정이 평소의 18.6배에 달하는 베팅을 했습니다"
    },
    {
     "title": "Detecting speech without AI in just 18 KiB of C",
     "url": "https://arxiv.org/abs/2612.49265",
     "domain": "arxiv.org",
-    "points": 76,
-    "comments": 18,
+    "points": 162,
+    "comments": 31,
     "hn_url": "https://news.ycombinator.com/item?id=51152038",
     "title_ko": "단 18 KiB의 C 코드로 AI 없이 음성 감지하기"
    },
@@ -181,46 +217,10 @@
     "title": "What if the bottleneck is software demand, not supply?",
     "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
     "domain": "codemanship.wordpress.com",
-    "points": 404,
-    "comments": 414,
+    "points": 505,
+    "comments": 468,
     "hn_url": "https://news.ycombinator.com/item?id=51147917",
     "title_ko": "병목 현상이 공급이 아니라 소프트웨어 수요 때문이라면 어떻게 될까?"
-   },
-   {
-    "title": "localhost has automatic subdomains",
-    "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-    "domain": "charemza.name",
-    "points": 823,
-    "comments": 188,
-    "hn_url": "https://news.ycombinator.com/item?id=51146184",
-    "title_ko": "localhost에 자동 서브도메인이 지원됩니다"
-   },
-   {
-    "title": "Is there anything left in the dream of cold fusion?",
-    "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
-    "domain": "quantamagazine.org",
-    "points": 20,
-    "comments": 10,
-    "hn_url": "https://news.ycombinator.com/item?id=51153027",
-    "title_ko": "상온 핵융합의 꿈에 남은 것이 있을까?"
-   },
-   {
-    "title": "Vim flaw allows Linux, macOS command execution when opening files",
-    "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
-    "domain": "github.com",
-    "points": 30,
-    "comments": 5,
-    "hn_url": "https://news.ycombinator.com/item?id=51092557",
-    "title_ko": "파일을 열 때 Linux 및 macOS 명령 실행을 허용하는 Vim 결함"
-   },
-   {
-    "title": "Tell HN: Travis CI shutting down by July 2027",
-    "url": "https://news.ycombinator.com/item?id=51150413",
-    "domain": "news.ycombinator.com",
-    "points": 269,
-    "comments": 74,
-    "hn_url": "https://news.ycombinator.com/item?id=51150413",
-    "title_ko": "Tell HN: Travis CI가 2027년 7월까지 서비스를 종료합니다"
    }
   ]
  },
